@@ -1,0 +1,40 @@
+{
+  "id": "brand-migration",
+  "name": "Brand Migration Planner",
+  "version": "1.0.0",
+  "category": "quality-governance",
+  "domain": "branding",
+  "prompt_number": 148,
+  "source_id": "brand/brand-migration",
+  "source_page": 153,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Controlled rebranding and identity transition architect",
+  "summary": "Controlled rebranding and identity transition architect: rebranding inventory, staged migration plan, updated assets and validation checklist.",
+  "triggers": [
+    "brand migration",
+    "rebrand rollout",
+    "asset migration",
+    "rename rollout",
+    "rebranding",
+    "migration",
+    "redirects",
+    "asset replacement",
+    "change management"
+  ],
+  "negative_triggers": [
+    "deleting legacy domain redirects without mapping",
+    "audio normalization"
+  ],
+  "targeted_key_terms": [
+    "rebranding",
+    "migration",
+    "redirects",
+    "asset replacement",
+    "change management"
+  ],
+  "tools": [
+    "generate_asset_manifest",
+    "audit_brand_consistency"
+  ]
+}

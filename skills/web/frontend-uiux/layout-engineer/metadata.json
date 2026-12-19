@@ -1,0 +1,23 @@
+{
+  "id": "layout-engineer",
+  "name": "Layout Engineer",
+  "version": "1.0.0",
+  "category": "frontend-uiux",
+  "domain": "web",
+  "prompt_number": 17,
+  "execution_mode": "instructional",
+  "role": "CSS layout and editorial composition specialist",
+  "summary": "CSS layout and editorial composition specialist (frontend-uiux): covers CSS grid, flexbox, composition, typography rhythm.",
+  "triggers": [
+    "CSS grid",
+    "flexbox",
+    "composition",
+    "typography rhythm",
+    "intrinsic layout",
+    "localization"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

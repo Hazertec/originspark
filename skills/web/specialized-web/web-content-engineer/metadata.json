@@ -1,0 +1,23 @@
+{
+  "id": "web-content-engineer",
+  "name": "Web Content Engineer",
+  "version": "1.0.0",
+  "category": "specialized-web",
+  "domain": "web",
+  "prompt_number": 113,
+  "execution_mode": "instructional",
+  "role": "Professional website content strategist and technical editor",
+  "summary": "Professional website content strategist and technical editor (specialized-web): covers web copywriting, content strategy, UX writing, semantic headings.",
+  "triggers": [
+    "web copywriting",
+    "content strategy",
+    "UX writing",
+    "semantic headings",
+    "search intent",
+    "factual accuracy"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

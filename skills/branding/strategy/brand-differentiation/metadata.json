@@ -1,0 +1,39 @@
+{
+  "id": "brand-differentiation",
+  "name": "Brand Differentiation Analyst",
+  "version": "1.0.0",
+  "category": "strategy",
+  "domain": "branding",
+  "prompt_number": 6,
+  "source_id": "brand/brand-differentiation",
+  "source_page": 11,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Competitive advantage and brand differentiation specialist",
+  "summary": "Competitive advantage and brand differentiation specialist: differentiation matrix, defensible claims and execution recommendations.",
+  "triggers": [
+    "differentiation",
+    "whitespace",
+    "stand out",
+    "category conventions",
+    "competitive advantage",
+    "unique value",
+    "evidence"
+  ],
+  "negative_triggers": [
+    "DNS configuration",
+    "unit testing",
+    "font conversion"
+  ],
+  "targeted_key_terms": [
+    "competitive advantage",
+    "differentiation",
+    "category conventions",
+    "unique value",
+    "evidence"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "recommend_brand_strategy"
+  ]
+}

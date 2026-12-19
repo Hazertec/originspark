@@ -1,0 +1,1 @@
+All SVG and dotLottie animations in public/brand/animations/ were generated programmatically by OriginSpark-MCP (Hazer Tec.) with no third-party stock assets.

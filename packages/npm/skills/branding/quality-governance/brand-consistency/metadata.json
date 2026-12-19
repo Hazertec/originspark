@@ -1,0 +1,39 @@
+{
+  "id": "brand-consistency",
+  "name": "Brand Consistency Validator",
+  "version": "1.0.0",
+  "category": "quality-governance",
+  "domain": "branding",
+  "prompt_number": 142,
+  "source_id": "brand/brand-consistency",
+  "source_page": 147,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Cross-platform identity validation and correction specialist",
+  "summary": "Cross-platform identity validation and correction specialist: consistency matrix, corrected asset references and targeted change recommendations.",
+  "triggers": [
+    "brand consistency",
+    "token parity",
+    "manifest check",
+    "cross-asset check",
+    "asset governance",
+    "visual validation",
+    "logo system",
+    "brand voice"
+  ],
+  "negative_triggers": [
+    "modifying third-party external accounts without authorization",
+    "CRM billing"
+  ],
+  "targeted_key_terms": [
+    "brand consistency",
+    "asset governance",
+    "visual validation",
+    "logo system",
+    "brand voice"
+  ],
+  "tools": [
+    "audit_brand_consistency",
+    "generate_asset_manifest"
+  ]
+}

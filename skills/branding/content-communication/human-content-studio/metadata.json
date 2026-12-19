@@ -1,0 +1,40 @@
+{
+  "id": "human-content-studio",
+  "name": "Human Content Studio",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 80,
+  "source_id": "brand/human-content-studio",
+  "source_page": 85,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Senior editorial writer and natural language specialist",
+  "summary": "Senior editorial writer and natural language specialist: original audience-specific content, editorial notes and source checks.",
+  "triggers": [
+    "humanize content",
+    "remove ai tone",
+    "natural writing",
+    "editorial polish",
+    "editorial writing",
+    "natural language",
+    "originality",
+    "content quality",
+    "factual accuracy"
+  ],
+  "negative_triggers": [
+    "optimizing to trick AI detectors instead of factual usefulness",
+    "Dockerfiles",
+    "SQL"
+  ],
+  "targeted_key_terms": [
+    "editorial writing",
+    "natural language",
+    "originality",
+    "content quality",
+    "factual accuracy"
+  ],
+  "tools": [
+    "validate_brand_identity"
+  ]
+}

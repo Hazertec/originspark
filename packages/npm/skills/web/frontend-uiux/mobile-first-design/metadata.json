@@ -1,0 +1,23 @@
+{
+  "id": "mobile-first-design",
+  "name": "Mobile First Design",
+  "version": "1.0.0",
+  "category": "frontend-uiux",
+  "domain": "web",
+  "prompt_number": 15,
+  "execution_mode": "instructional",
+  "role": "Mobile interaction and adaptive visual design specialist",
+  "summary": "Mobile interaction and adaptive visual design specialist (frontend-uiux): covers mobile-first, touch targets, viewport, safe area.",
+  "triggers": [
+    "mobile-first",
+    "touch targets",
+    "viewport",
+    "safe area",
+    "input mode",
+    "adaptive layout"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

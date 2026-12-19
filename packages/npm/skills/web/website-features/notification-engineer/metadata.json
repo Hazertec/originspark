@@ -1,0 +1,23 @@
+{
+  "id": "notification-engineer",
+  "name": "Notification Engineer",
+  "version": "1.0.0",
+  "category": "website-features",
+  "domain": "web",
+  "prompt_number": 37,
+  "execution_mode": "instructional",
+  "role": "Multi-channel notification delivery specialist",
+  "summary": "Multi-channel notification delivery specialist (website-features): covers email, SMS, push notifications, consent.",
+  "triggers": [
+    "email",
+    "SMS",
+    "push notifications",
+    "consent",
+    "message queue",
+    "deliverability"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

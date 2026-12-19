@@ -1,0 +1,41 @@
+{
+  "id": "motion-branding",
+  "name": "Motion Branding Director",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 66,
+  "source_id": "brand/motion-branding",
+  "source_page": 71,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand motion systems and animation direction specialist",
+  "summary": "Brand motion systems and animation direction specialist: motion guidelines, storyboard, timing tokens and examples.",
+  "triggers": [
+    "motion branding",
+    "motion system",
+    "animation principles",
+    "easing",
+    "motion identity",
+    "timing",
+    "choreography",
+    "reduced motion"
+  ],
+  "negative_triggers": [
+    "mandatory animation to read text",
+    "ORM schema",
+    "SSL pinning"
+  ],
+  "targeted_key_terms": [
+    "motion identity",
+    "easing",
+    "timing",
+    "choreography",
+    "animation principles",
+    "reduced motion"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "generate_brand_assets"
+  ]
+}

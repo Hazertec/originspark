@@ -1,0 +1,23 @@
+{
+  "id": "api-optimizer",
+  "name": "API Optimizer",
+  "version": "1.0.0",
+  "category": "web-performance",
+  "domain": "web",
+  "prompt_number": 68,
+  "execution_mode": "instructional",
+  "role": "Service response and integration latency engineer",
+  "summary": "Service response and integration latency engineer (web-performance): covers API latency, distributed tracing, batching, serialization.",
+  "triggers": [
+    "API latency",
+    "distributed tracing",
+    "batching",
+    "serialization",
+    "p95",
+    "timeout"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

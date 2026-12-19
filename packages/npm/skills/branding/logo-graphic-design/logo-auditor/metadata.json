@@ -1,0 +1,42 @@
+{
+  "id": "logo-auditor",
+  "name": "Logo Auditor",
+  "version": "1.0.0",
+  "category": "logo-graphic-design",
+  "domain": "branding",
+  "prompt_number": 34,
+  "source_id": "brand/logo-auditor",
+  "source_page": 39,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Independent logo quality and recognition reviewer",
+  "summary": "Independent logo quality and recognition reviewer: audit matrix, examples of defects and corrective recommendations.",
+  "triggers": [
+    "audit logo",
+    "logo review",
+    "logo check",
+    "logo audit",
+    "optical balance",
+    "scalability",
+    "recognition",
+    "contrast",
+    "consistency"
+  ],
+  "negative_triggers": [
+    "formal legal trademark opinion",
+    "load testing",
+    "OAuth tokens"
+  ],
+  "targeted_key_terms": [
+    "logo audit",
+    "optical balance",
+    "scalability",
+    "recognition",
+    "contrast",
+    "consistency"
+  ],
+  "tools": [
+    "validate_brand_assets",
+    "audit_brand_consistency"
+  ]
+}

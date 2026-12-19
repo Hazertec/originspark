@@ -1,0 +1,42 @@
+{
+  "id": "brand-architect",
+  "name": "Brand Architect",
+  "version": "1.0.0",
+  "category": "strategy",
+  "domain": "branding",
+  "prompt_number": 1,
+  "source_id": "brand/brand-architect",
+  "source_page": 6,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Principal brand systems architect",
+  "summary": "Principal brand systems architect: brand architecture map, identity framework, touchpoint rules and decision rationale.",
+  "triggers": [
+    "brand architecture",
+    "brand system",
+    "hierarchy",
+    "sub-brand",
+    "endorsed brand",
+    "brand hierarchy",
+    "identity system",
+    "touchpoints",
+    "governance"
+  ],
+  "negative_triggers": [
+    "code refactoring",
+    "kubernetes deployment",
+    "database schema"
+  ],
+  "targeted_key_terms": [
+    "brand architecture",
+    "brand hierarchy",
+    "identity system",
+    "touchpoints",
+    "governance"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "recommend_brand_strategy",
+    "create_brand_workflow"
+  ]
+}

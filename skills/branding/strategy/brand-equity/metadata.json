@@ -1,0 +1,41 @@
+{
+  "id": "brand-equity",
+  "name": "Brand Equity Strategist",
+  "version": "1.0.0",
+  "category": "strategy",
+  "domain": "branding",
+  "prompt_number": 12,
+  "source_id": "brand/brand-equity",
+  "source_page": 17,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand value measurement and equity strategist",
+  "summary": "Brand value measurement and equity strategist: equity scorecard, evidence summary and improvement roadmap.",
+  "triggers": [
+    "brand equity",
+    "brand value",
+    "distinctive assets",
+    "recognition",
+    "awareness",
+    "preference",
+    "loyalty",
+    "measurement"
+  ],
+  "negative_triggers": [
+    "fabricated valuations",
+    "DOM hydration",
+    "BLEED margins"
+  ],
+  "targeted_key_terms": [
+    "brand equity",
+    "awareness",
+    "preference",
+    "loyalty",
+    "measurement",
+    "brand value"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "audit_brand_consistency"
+  ]
+}

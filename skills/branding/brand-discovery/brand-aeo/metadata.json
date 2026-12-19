@@ -1,0 +1,41 @@
+{
+  "id": "brand-aeo",
+  "name": "Brand AEO Specialist",
+  "version": "1.0.0",
+  "category": "brand-discovery",
+  "domain": "branding",
+  "prompt_number": 87,
+  "source_id": "brand/brand-aeo",
+  "source_page": 92,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Answer engine content and information retrieval specialist",
+  "summary": "Answer engine content and information retrieval specialist: question map, answer-ready content, schema recommendations and validation cases.",
+  "triggers": [
+    "aeo",
+    "answer engine",
+    "faq schema",
+    "direct answers",
+    "AEO",
+    "answer engine optimization",
+    "question intent",
+    "FAQ",
+    "structured content"
+  ],
+  "negative_triggers": [
+    "hidden FAQ schema for invisible text",
+    "DNS zone transfers",
+    "3D rigging"
+  ],
+  "targeted_key_terms": [
+    "AEO",
+    "answer engine optimization",
+    "question intent",
+    "direct answers",
+    "FAQ",
+    "structured content"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

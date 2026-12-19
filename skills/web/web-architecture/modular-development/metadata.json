@@ -1,0 +1,23 @@
+{
+  "id": "modular-development",
+  "name": "Modular Development",
+  "version": "1.0.0",
+  "category": "web-architecture",
+  "domain": "web",
+  "prompt_number": 7,
+  "execution_mode": "instructional",
+  "role": "Domain modularization specialist",
+  "summary": "Domain modularization specialist (web-architecture): covers modularity, cohesion, loose coupling, domain boundaries.",
+  "triggers": [
+    "modularity",
+    "cohesion",
+    "loose coupling",
+    "domain boundaries",
+    "contract tests",
+    "encapsulation"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

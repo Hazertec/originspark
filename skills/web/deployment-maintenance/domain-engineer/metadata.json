@@ -1,0 +1,24 @@
+{
+  "id": "domain-engineer",
+  "name": "Domain Engineer",
+  "version": "1.0.0",
+  "category": "deployment-maintenance",
+  "domain": "web",
+  "prompt_number": 95,
+  "execution_mode": "instructional",
+  "role": "DNS, hosting, and HTTPS configuration specialist",
+  "summary": "DNS, hosting, and HTTPS configuration specialist (deployment-maintenance): covers DNS, CNAME, A record, TLS.",
+  "triggers": [
+    "DNS",
+    "CNAME",
+    "A record",
+    "TLS",
+    "HTTPS",
+    "reverse proxy",
+    "canonical host"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

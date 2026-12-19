@@ -1,0 +1,23 @@
+{
+  "id": "performance-architect",
+  "name": "Performance Architect",
+  "version": "1.0.0",
+  "category": "web-performance",
+  "domain": "web",
+  "prompt_number": 61,
+  "execution_mode": "instructional",
+  "role": "Principal web performance architect",
+  "summary": "Principal web performance architect (web-performance): covers web performance, performance budget, RUM, TTFB.",
+  "triggers": [
+    "web performance",
+    "performance budget",
+    "RUM",
+    "TTFB",
+    "profiling",
+    "regression monitoring"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

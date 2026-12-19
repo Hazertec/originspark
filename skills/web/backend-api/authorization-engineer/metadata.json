@@ -1,0 +1,23 @@
+{
+  "id": "authorization-engineer",
+  "name": "Authorization Engineer",
+  "version": "1.0.0",
+  "category": "backend-api",
+  "domain": "web",
+  "prompt_number": 26,
+  "execution_mode": "instructional",
+  "role": "Access control and policy specialist",
+  "summary": "Access control and policy specialist (backend-api): covers RBAC, ABAC, least privilege, object authorization.",
+  "triggers": [
+    "RBAC",
+    "ABAC",
+    "least privilege",
+    "object authorization",
+    "tenant isolation",
+    "deny by default"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

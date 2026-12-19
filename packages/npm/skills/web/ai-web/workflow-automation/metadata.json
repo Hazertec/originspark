@@ -1,0 +1,23 @@
+{
+  "id": "workflow-automation",
+  "name": "Workflow Automation",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 46,
+  "execution_mode": "instructional",
+  "role": "Business workflow and integration automation engineer",
+  "summary": "Business workflow and integration automation engineer (ai-web): covers workflow automation, orchestration, triggers, idempotency.",
+  "triggers": [
+    "workflow automation",
+    "orchestration",
+    "triggers",
+    "idempotency",
+    "webhook",
+    "human approval"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

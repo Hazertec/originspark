@@ -1,0 +1,23 @@
+{
+  "id": "form-engineer",
+  "name": "Form Engineer",
+  "version": "1.0.0",
+  "category": "specialized-web",
+  "domain": "web",
+  "prompt_number": 109,
+  "execution_mode": "instructional",
+  "role": "Accessible forms and transaction workflow specialist",
+  "summary": "Accessible forms and transaction workflow specialist (specialized-web): covers forms, validation, accessible labels, autocomplete.",
+  "triggers": [
+    "forms",
+    "validation",
+    "accessible labels",
+    "autocomplete",
+    "idempotency",
+    "error feedback"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

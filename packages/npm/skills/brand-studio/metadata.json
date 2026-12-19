@@ -1,0 +1,26 @@
+{
+  "id": "brand-studio",
+  "name": "Brand Studio",
+  "version": "1.0.0",
+  "category": "brand-identity",
+  "summary": "Universal brand analysis, complete digital asset generation, design tokens, Guidelines PDF, and verified ZIP export.",
+  "triggers": [
+    "brand",
+    "logo",
+    "brand identity",
+    "brand kit",
+    "favicon",
+    "app icons",
+    "banner",
+    "design tokens",
+    "brand guidelines",
+    "lottie",
+    "certificates",
+    "patterns"
+  ],
+  "tools": [
+    "analyze_brand_input",
+    "generate_brand_assets",
+    "package_brand_assets"
+  ]
+}

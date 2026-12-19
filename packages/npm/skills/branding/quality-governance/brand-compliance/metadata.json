@@ -1,0 +1,39 @@
+{
+  "id": "brand-compliance",
+  "name": "Brand Compliance & Security Reviewer",
+  "version": "1.0.0",
+  "category": "quality-governance",
+  "domain": "branding",
+  "prompt_number": 149,
+  "source_id": "brand/brand-compliance",
+  "source_page": 154,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand policy and creative licensing review specialist",
+  "summary": "Brand policy and creative licensing review specialist: compliance checklist, license ledger, exceptions and recommended corrections.",
+  "triggers": [
+    "brand compliance",
+    "svg security",
+    "license review",
+    "security audit",
+    "licensing",
+    "attribution",
+    "policy audit",
+    "rights management"
+  ],
+  "negative_triggers": [
+    "claiming binding legal IP clearance without qualified counsel",
+    "glTF skinning"
+  ],
+  "targeted_key_terms": [
+    "brand compliance",
+    "licensing",
+    "attribution",
+    "policy audit",
+    "rights management"
+  ],
+  "tools": [
+    "audit_plugin_security_tool",
+    "validate_brand_assets"
+  ]
+}

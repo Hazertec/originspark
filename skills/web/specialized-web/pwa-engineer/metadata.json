@@ -1,0 +1,23 @@
+{
+  "id": "pwa-engineer",
+  "name": "PWA Engineer",
+  "version": "1.0.0",
+  "category": "specialized-web",
+  "domain": "web",
+  "prompt_number": 101,
+  "execution_mode": "instructional",
+  "role": "Progressive web app and install experience specialist",
+  "summary": "Progressive web app and install experience specialist (specialized-web): covers PWA, service worker, web app manifest, offline cache.",
+  "triggers": [
+    "PWA",
+    "service worker",
+    "web app manifest",
+    "offline cache",
+    "installability",
+    "update lifecycle"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

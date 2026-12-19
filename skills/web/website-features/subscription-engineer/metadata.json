@@ -1,0 +1,23 @@
+{
+  "id": "subscription-engineer",
+  "name": "Subscription Engineer",
+  "version": "1.0.0",
+  "category": "website-features",
+  "domain": "web",
+  "prompt_number": 36,
+  "execution_mode": "instructional",
+  "role": "Membership, entitlement, and recurring billing specialist",
+  "summary": "Membership, entitlement, and recurring billing specialist (website-features): covers subscription billing, entitlements, recurring payment, lifecycle.",
+  "triggers": [
+    "subscription billing",
+    "entitlements",
+    "recurring payment",
+    "lifecycle",
+    "webhook",
+    "grace period"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

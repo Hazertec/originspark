@@ -1,0 +1,23 @@
+{
+  "id": "core-web-vitals",
+  "name": "Core Web Vitals",
+  "version": "1.0.0",
+  "category": "web-performance",
+  "domain": "web",
+  "prompt_number": 62,
+  "execution_mode": "instructional",
+  "role": "User-centric web performance measurement specialist",
+  "summary": "User-centric web performance measurement specialist (web-performance): covers LCP, INP, CLS, Core Web Vitals.",
+  "triggers": [
+    "LCP",
+    "INP",
+    "CLS",
+    "Core Web Vitals",
+    "long tasks",
+    "layout stability"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

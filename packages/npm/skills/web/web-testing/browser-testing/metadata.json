@@ -1,0 +1,23 @@
+{
+  "id": "browser-testing",
+  "name": "Browser Testing",
+  "version": "1.0.0",
+  "category": "web-testing",
+  "domain": "web",
+  "prompt_number": 83,
+  "execution_mode": "instructional",
+  "role": "Cross-browser compatibility and platform QA specialist",
+  "summary": "Cross-browser compatibility and platform QA specialist (web-testing): covers Playwright, Chromium, Firefox, WebKit.",
+  "triggers": [
+    "Playwright",
+    "Chromium",
+    "Firefox",
+    "WebKit",
+    "feature detection",
+    "browser compatibility"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

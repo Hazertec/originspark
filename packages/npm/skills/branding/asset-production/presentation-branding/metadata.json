@@ -1,0 +1,41 @@
+{
+  "id": "presentation-branding",
+  "name": "Presentation Branding Designer",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 127,
+  "source_id": "brand/presentation-branding",
+  "source_page": 132,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Corporate presentation and visual storytelling designer",
+  "summary": "Corporate presentation and visual storytelling designer: branded slide system, representative examples, master layouts and visual QA.",
+  "triggers": [
+    "presentation",
+    "pitch deck",
+    "slide deck",
+    "keynote",
+    "powerpoint",
+    "presentation branding",
+    "visual storytelling",
+    "slide master",
+    "data visualization",
+    "layout"
+  ],
+  "negative_triggers": [
+    "text-crammed slides or invented chart figures",
+    "favicon sprites",
+    "CSP nonce"
+  ],
+  "targeted_key_terms": [
+    "presentation branding",
+    "visual storytelling",
+    "slide master",
+    "data visualization",
+    "layout"
+  ],
+  "tools": [
+    "generate_brand_assets"
+  ]
+}

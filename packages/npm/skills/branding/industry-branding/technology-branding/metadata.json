@@ -1,0 +1,41 @@
+{
+  "id": "technology-branding",
+  "name": "Technology Branding Specialist",
+  "version": "1.0.0",
+  "category": "industry-branding",
+  "domain": "branding",
+  "prompt_number": 112,
+  "source_id": "brand/technology-branding",
+  "source_page": 117,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Technology company identity and technical positioning specialist",
+  "summary": "Technology company identity and technical positioning specialist: technology brand strategy, visual direction, messaging and touchpoint examples.",
+  "triggers": [
+    "tech branding",
+    "technology company",
+    "engineering brand",
+    "platform brand",
+    "technology branding",
+    "technical positioning",
+    "product value",
+    "developer experience",
+    "evidence"
+  ],
+  "negative_triggers": [
+    "glowing blue circuit-board or generic robot clichés",
+    "packaging dielines",
+    "trademark filing"
+  ],
+  "targeted_key_terms": [
+    "technology branding",
+    "technical positioning",
+    "product value",
+    "developer experience",
+    "evidence"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "generate_brand_assets"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "icon-studio",
+  "name": "Icon Studio",
+  "version": "1.0.0",
+  "category": "logo-graphic-design",
+  "domain": "branding",
+  "prompt_number": 36,
+  "source_id": "brand/icon-studio",
+  "source_page": 41,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Custom iconography and interface symbolism specialist",
+  "summary": "Custom iconography and interface symbolism specialist: custom icon set, SVG masters, naming convention and usage guide.",
+  "triggers": [
+    "custom icons",
+    "iconography",
+    "icon system",
+    "ui icons",
+    "SVG icons",
+    "stroke weight",
+    "optical grid",
+    "semantic icons",
+    "accessibility"
+  ],
+  "negative_triggers": [
+    "generic unedited icon pack dump",
+    "SQL joins",
+    "CDN caching rules"
+  ],
+  "targeted_key_terms": [
+    "iconography",
+    "SVG icons",
+    "stroke weight",
+    "optical grid",
+    "semantic icons",
+    "accessibility"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

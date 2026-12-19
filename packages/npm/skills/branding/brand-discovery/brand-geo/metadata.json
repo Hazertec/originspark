@@ -1,0 +1,40 @@
+{
+  "id": "brand-geo",
+  "name": "Brand GEO Specialist",
+  "version": "1.0.0",
+  "category": "brand-discovery",
+  "domain": "branding",
+  "prompt_number": 88,
+  "source_id": "brand/brand-geo",
+  "source_page": 93,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Generative search visibility and source credibility specialist",
+  "summary": "Generative search visibility and source credibility specialist: GEO content plan, source improvements and query evaluation log.",
+  "triggers": [
+    "geo",
+    "generative engine",
+    "llms.txt",
+    "ai search visibility",
+    "GEO",
+    "generative engine optimization",
+    "AI answers",
+    "citations",
+    "source credibility"
+  ],
+  "negative_triggers": [
+    "hidden prompt-injection blocks for LLMs or guaranteed AI citations",
+    "logo masking",
+    "ORM scripts"
+  ],
+  "targeted_key_terms": [
+    "GEO",
+    "generative engine optimization",
+    "AI answers",
+    "citations",
+    "source credibility"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

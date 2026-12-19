@@ -1,0 +1,22 @@
+{
+  "id": "root-cause-analysis",
+  "name": "Root Cause Analysis",
+  "version": "1.0.0",
+  "category": "web-testing",
+  "domain": "web",
+  "prompt_number": 89,
+  "execution_mode": "instructional",
+  "role": "Software incident diagnostic and root-cause specialist",
+  "summary": "Software incident diagnostic and root-cause specialist (web-testing): covers root cause analysis, diagnostics, tracing, minimal reproduction.",
+  "triggers": [
+    "root cause analysis",
+    "diagnostics",
+    "tracing",
+    "minimal reproduction",
+    "incident analysis"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

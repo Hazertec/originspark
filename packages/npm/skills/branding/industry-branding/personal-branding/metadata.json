@@ -1,0 +1,41 @@
+{
+  "id": "personal-branding",
+  "name": "Personal Branding Strategist",
+  "version": "1.0.0",
+  "category": "industry-branding",
+  "domain": "branding",
+  "prompt_number": 116,
+  "source_id": "brand/personal-branding",
+  "source_page": 121,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Professional personal identity and reputation strategist",
+  "summary": "Professional personal identity and reputation strategist: personal brand guide, biography, profile assets and content plan.",
+  "triggers": [
+    "personal brand",
+    "portfolio brand",
+    "founder profile",
+    "consultant brand",
+    "personal branding",
+    "professional identity",
+    "portfolio",
+    "credibility",
+    "personal positioning"
+  ],
+  "negative_triggers": [
+    "invented speaking engagements or exaggeration",
+    "multi-tenant RBAC",
+    "package dieline"
+  ],
+  "targeted_key_terms": [
+    "personal branding",
+    "professional identity",
+    "portfolio",
+    "credibility",
+    "personal positioning"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "generate_brand_assets"
+  ]
+}

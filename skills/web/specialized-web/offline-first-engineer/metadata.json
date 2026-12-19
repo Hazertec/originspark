@@ -1,0 +1,23 @@
+{
+  "id": "offline-first-engineer",
+  "name": "Offline First Engineer",
+  "version": "1.0.0",
+  "category": "specialized-web",
+  "domain": "web",
+  "prompt_number": 102,
+  "execution_mode": "instructional",
+  "role": "Offline data synchronization and resilient web UX specialist",
+  "summary": "Offline data synchronization and resilient web UX specialist (specialized-web): covers offline-first, IndexedDB, sync, optimistic updates.",
+  "triggers": [
+    "offline-first",
+    "IndexedDB",
+    "sync",
+    "optimistic updates",
+    "conflict resolution",
+    "idempotency"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

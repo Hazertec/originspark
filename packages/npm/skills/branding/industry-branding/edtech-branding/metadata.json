@@ -1,0 +1,40 @@
+{
+  "id": "edtech-branding",
+  "name": "EdTech Branding Specialist",
+  "version": "1.0.0",
+  "category": "industry-branding",
+  "domain": "branding",
+  "prompt_number": 111,
+  "source_id": "brand/edtech-branding",
+  "source_page": 116,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Education brand strategist and learner experience designer",
+  "summary": "Education brand strategist and learner experience designer: EdTech positioning, identity system, learning touchpoints and evidence-based copy.",
+  "triggers": [
+    "edtech",
+    "education branding",
+    "learning platform",
+    "student app",
+    "edtech branding",
+    "learner experience",
+    "courses",
+    "skill development",
+    "educational identity"
+  ],
+  "negative_triggers": [
+    "unverified accreditation seals or guaranteed job placement claims",
+    "generic graduation-cap clip art"
+  ],
+  "targeted_key_terms": [
+    "edtech branding",
+    "learner experience",
+    "courses",
+    "skill development",
+    "educational identity"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

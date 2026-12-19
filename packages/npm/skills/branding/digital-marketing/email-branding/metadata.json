@@ -1,0 +1,42 @@
+{
+  "id": "email-branding",
+  "name": "Email Branding Specialist",
+  "version": "1.0.0",
+  "category": "digital-marketing",
+  "domain": "branding",
+  "prompt_number": 107,
+  "source_id": "brand/email-branding",
+  "source_page": 112,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Branded email communication and newsletter design specialist",
+  "summary": "Branded email communication and newsletter design specialist: email templates, header assets, voice examples and rendering checklist.",
+  "triggers": [
+    "email branding",
+    "email header",
+    "email signature",
+    "newsletter visual",
+    "newsletter",
+    "HTML email",
+    "deliverability",
+    "consent",
+    "responsive email"
+  ],
+  "negative_triggers": [
+    "missing unsubscribe links or image-only image emails",
+    "Kubernetes pods",
+    "3D lighting"
+  ],
+  "targeted_key_terms": [
+    "email branding",
+    "newsletter",
+    "HTML email",
+    "deliverability",
+    "consent",
+    "responsive email"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

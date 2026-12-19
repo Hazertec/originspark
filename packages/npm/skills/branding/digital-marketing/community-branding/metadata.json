@@ -1,0 +1,39 @@
+{
+  "id": "community-branding",
+  "name": "Community Branding Specialist",
+  "version": "1.0.0",
+  "category": "digital-marketing",
+  "domain": "branding",
+  "prompt_number": 106,
+  "source_id": "brand/community-branding",
+  "source_page": 111,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Community identity and participation design specialist",
+  "summary": "Community identity and participation design specialist: community identity guide, onboarding assets, communication rules and engagement indicators.",
+  "triggers": [
+    "community branding",
+    "discord branding",
+    "github community",
+    "contributor badges",
+    "community identity",
+    "onboarding",
+    "participation",
+    "moderation"
+  ],
+  "negative_triggers": [
+    "publishing private member quotes without consent",
+    "glTF skinning",
+    "HLS streaming"
+  ],
+  "targeted_key_terms": [
+    "community branding",
+    "community identity",
+    "onboarding",
+    "participation",
+    "moderation"
+  ],
+  "tools": [
+    "generate_brand_assets"
+  ]
+}

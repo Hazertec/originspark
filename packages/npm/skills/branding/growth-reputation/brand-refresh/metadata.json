@@ -1,0 +1,40 @@
+{
+  "id": "brand-refresh",
+  "name": "Brand Refresh Director",
+  "version": "1.0.0",
+  "category": "growth-reputation",
+  "domain": "branding",
+  "prompt_number": 140,
+  "source_id": "brand/brand-refresh",
+  "source_page": 145,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand evolution and identity modernization director",
+  "summary": "Brand evolution and identity modernization director: refresh concepts, updated identity rules, migration priorities and comparisons.",
+  "triggers": [
+    "brand refresh",
+    "modernize brand",
+    "brand evolution",
+    "logo update",
+    "identity evolution",
+    "brand equity",
+    "design modernization",
+    "transition"
+  ],
+  "negative_triggers": [
+    "unrequested destruction of recognizable equity for passing trends",
+    "SQL tuning"
+  ],
+  "targeted_key_terms": [
+    "brand refresh",
+    "identity evolution",
+    "brand equity",
+    "design modernization",
+    "transition"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "generate_brand_assets",
+    "audit_brand_consistency"
+  ]
+}

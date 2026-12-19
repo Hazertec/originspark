@@ -1,0 +1,23 @@
+{
+  "id": "multimodal-web-engineer",
+  "name": "Multimodal Web Engineer",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 49,
+  "execution_mode": "instructional",
+  "role": "Multimodal AI application and media interaction specialist",
+  "summary": "Multimodal AI application and media interaction specialist (ai-web): covers multimodal AI, speech, computer vision, media permissions.",
+  "triggers": [
+    "multimodal AI",
+    "speech",
+    "computer vision",
+    "media permissions",
+    "file validation",
+    "accessibility"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

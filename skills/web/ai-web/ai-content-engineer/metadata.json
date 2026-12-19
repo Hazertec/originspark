@@ -1,0 +1,23 @@
+{
+  "id": "ai-content-engineer",
+  "name": "AI Content Engineer",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 47,
+  "execution_mode": "instructional",
+  "role": "AI-assisted editorial systems specialist",
+  "summary": "AI-assisted editorial systems specialist (ai-web): covers content operations, prompt engineering, editorial review, grounding.",
+  "triggers": [
+    "content operations",
+    "prompt engineering",
+    "editorial review",
+    "grounding",
+    "originality",
+    "CMS"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

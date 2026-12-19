@@ -1,0 +1,38 @@
+{
+  "id": "3d-product-visualization",
+  "name": "3D Product Visualization Director",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 71,
+  "source_id": "brand/3d-product-visualization",
+  "source_page": 76,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Product visualization and interactive 3D experience specialist",
+  "summary": "Product visualization and interactive 3D experience specialist: product scene or render assets, interaction specification and optimization notes.",
+  "triggers": [
+    "3d product",
+    "product render",
+    "product visualization",
+    "PBR materials",
+    "glTF",
+    "camera controls",
+    "responsive 3D"
+  ],
+  "negative_triggers": [
+    "misrepresenting speculative renders as physical photos",
+    "OAuth tokens",
+    "SEO hreflang"
+  ],
+  "targeted_key_terms": [
+    "product visualization",
+    "PBR materials",
+    "glTF",
+    "camera controls",
+    "responsive 3D"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

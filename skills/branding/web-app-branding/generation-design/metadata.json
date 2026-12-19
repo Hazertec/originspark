@@ -1,0 +1,42 @@
+{
+  "id": "generation-design",
+  "name": "Generational UX Brand Specialist",
+  "version": "1.0.0",
+  "category": "web-app-branding",
+  "domain": "branding",
+  "prompt_number": 61,
+  "source_id": "brand/generation-design",
+  "source_page": 66,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Age-inclusive audience and cultural design strategist",
+  "summary": "Age-inclusive audience and cultural design strategist: audience design brief, concept comparisons and inclusive validation plan.",
+  "triggers": [
+    "age group design",
+    "gen alpha",
+    "gen z",
+    "senior accessibility",
+    "youth ux",
+    "generational design",
+    "audience research",
+    "youth UX",
+    "age-inclusive design",
+    "cultural relevance"
+  ],
+  "negative_triggers": [
+    "condescending generational caricatures",
+    "SQL schemas",
+    "favicon ICOs"
+  ],
+  "targeted_key_terms": [
+    "generational design",
+    "audience research",
+    "youth UX",
+    "age-inclusive design",
+    "cultural relevance"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

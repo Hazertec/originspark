@@ -1,0 +1,23 @@
+{
+  "id": "database-optimizer",
+  "name": "Database Optimizer",
+  "version": "1.0.0",
+  "category": "web-performance",
+  "domain": "web",
+  "prompt_number": 67,
+  "execution_mode": "instructional",
+  "role": "Database query and transaction performance engineer",
+  "summary": "Database query and transaction performance engineer (web-performance): covers SQL optimization, EXPLAIN, indexing, N+1.",
+  "triggers": [
+    "SQL optimization",
+    "EXPLAIN",
+    "indexing",
+    "N+1",
+    "pooling",
+    "query latency"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

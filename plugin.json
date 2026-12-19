@@ -1,0 +1,39 @@
+{
+  "name": "origin-spark-mcp",
+  "displayName": "OriginSpark-MCP",
+  "version": "1.0.0",
+  "description": "Universal Brand Identity & Digital Asset Generation + Brand Quality Assurance MCP plugin by Hazer Tec.",
+  "author": {
+    "name": "Akash DV",
+    "email": "ceo@hazer.in",
+    "organization": "Hazer Tec.",
+    "url": "https://hazer.in",
+    "github": "https://github.com/theakashdv",
+    "linkedin": "https://www.linkedin.com/in/theakashdv"
+  },
+  "contact": {
+    "executive": "ceo@hazer.in",
+    "general": "contact@hazer.in",
+    "support": "help@hazer.in",
+    "careers": "carrer@hazer.in",
+    "collaborations": "collab@hazer.in"
+  },
+  "license": "MIT",
+  "homepage": "https://originspark.hazer.in",
+  "repository": "https://github.com/Hazertec/originspark",
+  "keywords": [
+    "brand-identity",
+    "digital-assets",
+    "brand-qa",
+    "svg",
+    "lottie",
+    "design-tokens",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./mcp_config.json",
+  "icons": {
+    "primary": "./assets/brand/plugin-icon.png",
+    "banner": "./assets/brand/plugin-banner.webp"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "creator-branding",
+  "name": "Creator Branding Specialist",
+  "version": "1.0.0",
+  "category": "digital-marketing",
+  "domain": "branding",
+  "prompt_number": 105,
+  "source_id": "brand/creator-branding",
+  "source_page": 110,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Independent creator identity and audience strategy specialist",
+  "summary": "Independent creator identity and audience strategy specialist: creator identity system, content pillars, profile concepts and growth plan.",
+  "triggers": [
+    "creator branding",
+    "newsletter creator",
+    "solo creator",
+    "personal identity",
+    "content pillars",
+    "audience",
+    "collaboration"
+  ],
+  "negative_triggers": [
+    "cloning another creator's handle/look",
+    "SQL queries",
+    "print packaging"
+  ],
+  "targeted_key_terms": [
+    "creator branding",
+    "personal identity",
+    "content pillars",
+    "audience",
+    "collaboration"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "generate_brand_assets"
+  ]
+}

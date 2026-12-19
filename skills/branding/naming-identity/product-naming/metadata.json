@@ -1,0 +1,40 @@
+{
+  "id": "product-naming",
+  "name": "Product Naming Specialist",
+  "version": "1.0.0",
+  "category": "naming-identity",
+  "domain": "branding",
+  "prompt_number": 17,
+  "source_id": "brand/product-naming",
+  "source_page": 22,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Product and service naming systems specialist",
+  "summary": "Product and service naming systems specialist: product naming shortlist, family rules and screening results.",
+  "triggers": [
+    "product name",
+    "feature name",
+    "tier naming",
+    "module naming",
+    "product naming",
+    "naming hierarchy",
+    "service naming",
+    "portfolio",
+    "clarity"
+  ],
+  "negative_triggers": [
+    "TLS cipher suite",
+    "bitmap vectorization",
+    "CI build cache"
+  ],
+  "targeted_key_terms": [
+    "product naming",
+    "naming hierarchy",
+    "service naming",
+    "portfolio",
+    "clarity"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

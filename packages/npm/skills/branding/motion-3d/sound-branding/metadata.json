@@ -1,0 +1,41 @@
+{
+  "id": "sound-branding",
+  "name": "Sound Branding Specialist",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 74,
+  "source_id": "brand/sound-branding",
+  "source_page": 79,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Audio identity and sonic experience designer",
+  "summary": "Audio identity and sonic experience designer: sonic identity brief, original supported audio assets and usage rules.",
+  "triggers": [
+    "sound branding",
+    "sonic identity",
+    "audio logo",
+    "ui sound",
+    "sonic branding",
+    "sound motif",
+    "sound design",
+    "loudness",
+    "accessibility"
+  ],
+  "negative_triggers": [
+    "unconsented autoplay background audio",
+    "CSS typography",
+    "trademark search"
+  ],
+  "targeted_key_terms": [
+    "sonic branding",
+    "audio logo",
+    "sound motif",
+    "sound design",
+    "loudness",
+    "accessibility"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

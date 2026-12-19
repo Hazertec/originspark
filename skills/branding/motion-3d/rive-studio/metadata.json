@@ -1,0 +1,41 @@
+{
+  "id": "rive-studio",
+  "name": "Rive Studio",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 69,
+  "source_id": "brand/rive-studio",
+  "source_page": 74,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Interactive Rive motion and state machine designer",
+  "summary": "Interactive Rive motion and state machine designer: state diagram, interaction design, verified Rive asset if supported and fallback.",
+  "triggers": [
+    "rive",
+    ".riv",
+    "state machine",
+    "interactive animation",
+    "Rive",
+    "artboard",
+    "interactive vector",
+    "event mapping",
+    "canvas"
+  ],
+  "negative_triggers": [
+    "faking native .riv binary without Rive CLI/editor",
+    "PostgreSQL migrations",
+    "print prepress"
+  ],
+  "targeted_key_terms": [
+    "Rive",
+    "state machine",
+    "artboard",
+    "interactive vector",
+    "event mapping",
+    "canvas"
+  ],
+  "tools": [
+    "generate_brand_assets"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "brand-guidelines",
+  "name": "Brand Guidelines Author",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 130,
+  "source_id": "brand/brand-guidelines",
+  "source_page": 135,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand system documentation and governance specialist",
+  "summary": "Brand system documentation and governance specialist: brand guideline document, asset inventory, examples and governance notes.",
+  "triggers": [
+    "brand guidelines",
+    "brand book",
+    "guidelines pdf",
+    "style guide",
+    "brand manual",
+    "logo usage",
+    "visual standards",
+    "verbal identity"
+  ],
+  "negative_triggers": [
+    "static moodboard with no hex values, clear-space, or misuse rules",
+    "SQL triggers"
+  ],
+  "targeted_key_terms": [
+    "brand guidelines",
+    "brand manual",
+    "logo usage",
+    "visual standards",
+    "verbal identity"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "generate_asset_manifest",
+    "validate_brand_assets"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "originspark": {
+      "command": "originspark-mcp",
+      "args": ["serve", "--transport", "stdio"],
+      "env": {
+        "ORIGINSPARK_LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}

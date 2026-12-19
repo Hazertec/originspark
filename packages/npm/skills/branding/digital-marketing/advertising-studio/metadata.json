@@ -1,0 +1,40 @@
+{
+  "id": "advertising-studio",
+  "name": "Advertising Creative Studio",
+  "version": "1.0.0",
+  "category": "digital-marketing",
+  "domain": "branding",
+  "prompt_number": 109,
+  "source_id": "brand/advertising-studio",
+  "source_page": 114,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Advertising creative director and promotional graphic specialist",
+  "summary": "Advertising creative director and promotional graphic specialist: ad creative concepts, channel-ready assets or briefs and test plan.",
+  "triggers": [
+    "ad creative",
+    "advertising",
+    "display ads",
+    "paid social creative",
+    "advertising creative",
+    "promotional design",
+    "ad placement",
+    "copywriting",
+    "creative testing"
+  ],
+  "negative_triggers": [
+    "hidden conditions or unsubstantiated ROI promises",
+    "ORM migrations",
+    "SSL certs"
+  ],
+  "targeted_key_terms": [
+    "advertising creative",
+    "promotional design",
+    "ad placement",
+    "copywriting",
+    "creative testing"
+  ],
+  "tools": [
+    "generate_brand_assets"
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "schemaVersion": "1.0.0",
+  "exact_repeated_raw_ids": [
+    "code-refactoring",
+    "workflow-automation",
+    "browser-testing",
+    "responsive-testing",
+    "api-testing",
+    "load-testing",
+    "accessibility-testing",
+    "root-cause-analysis",
+    "issue-resolution",
+    "brand-storytelling",
+    "creative-direction"
+  ],
+  "aliases": {
+    "3d-web-design": "3d-branding",
+    "admin-dashboard": "admin-panel-engineer",
+    "aeo-optimization": "brand-aeo",
+    "ai-agent-development": "agent-integration",
+    "ai-architecture": "ai-web-engineer",
+    "ai-evaluation": "ai-discoverability",
+    "animation-optimization": "motion-optimization",
+    "api-development": "api-architect",
+    "application-migration": "legacy-modernization",
+    "asset-optimization": "brand-asset-optimizer",
+    "authentication": "authentication-engineer",
+    "backend-development": "backend-engineer",
+    "backend-optimization": "api-optimizer",
+    "brand-architecture": "brand-architect",
+    "brand-asset-generation": "brand-asset-engine",
+    "bundle-optimization": "bundle-optimizer",
+    "caching-architecture": "cache-architect",
+    "cicd-automation": "cicd-engineer",
+    "cms-development": "cms-engineer",
+    "colour-system": "colour-architect",
+    "competitor-analysis": "brand-competitor",
+    "component-design": "component-engineer",
+    "content-audit": "brand-content-audit",
+    "content-verification": "brand-editor",
+    "content-writing": "brand-copywriting",
+    "context-engineering": "rag-engineer",
+    "conversion-copywriting": "brand-copywriting",
+    "conversion-optimization": "conversion-engineer",
+    "database-architecture": "database-architect",
+    "database-optimization": "database-optimizer",
+    "dependency-audit": "dependency-security",
+    "deployment-engineering": "deployment-engineer",
+    "design-audit": "brand-auditor",
+    "design-system": "design-tokens",
+    "design-trend-analysis": "design-language",
+    "ecommerce-development": "ecommerce-engineer",
+    "editorial-strategy": "editorial-branding",
+    "entity-seo": "brand-entity",
+    "frontend-development": "frontend-engineer",
+    "frontend-optimization": "rendering-optimizer",
+    "fullstack-development": "fullstack-engineer",
+    "generation-focused-design": "generation-design",
+    "geo-optimization": "brand-geo",
+    "graphic-design": "graphic-studio",
+    "icon-design": "icon-studio",
+    "infrastructure-architecture": "cloud-architect",
+    "keyword-research": "brand-keyword-research",
+    "layout-design": "layout-engineer",
+    "logo-design": "logo-studio",
+    "mcp-development": "mcp-integration",
+    "motion-design": "motion-branding",
+    "multi-agent-orchestration": "mcp-integration",
+    "multilingual-seo": "multilingual-brand-seo",
+    "network-optimization": "network-optimizer",
+    "observability": "observability-engineer",
+    "organic-growth": "organic-brand-growth",
+    "original-design": "design-originality",
+    "performance-architecture": "performance-architect",
+    "performance-testing": "load-testing",
+    "privacy-engineering": "privacy-engineer",
+    "prompt-engineering": "ai-content-engineer",
+    "realtime-development": "realtime-engineer",
+    "regional-seo": "regional-brand-seo",
+    "reliability-engineering": "production-readiness",
+    "repository-architecture": "monorepo-architect",
+    "responsive-design": "responsive-engineer",
+    "scalability-engineering": "scalability-engineer",
+    "secrets-management": "secrets-manager",
+    "security-architecture": "security-architect",
+    "security-audit": "security-auditor",
+    "semantic-seo": "semantic-branding",
+    "seo-architecture": "brand-seo",
+    "seo-audit": "brand-search-audit",
+    "service-integration": "integration-engineer",
+    "structured-data": "brand-schema",
+    "technical-seo": "brand-seo",
+    "technical-writing": "web-content-engineer",
+    "testing-architecture": "web-test-architect",
+    "typography-design": "typography-studio",
+    "ui-architecture": "ui-architect",
+    "ux-architecture": "ux-architect",
+    "ux-writing": "interface-personality",
+    "visual-regression-testing": "visual-regression",
+    "web-architecture": "web-architect",
+    "web-testing": "web-test-architect",
+    "accessibility-audit": "brand-accessibility",
+    "banner": "banner-studio",
+    "brand-assets": "brand-asset-engine",
+    "certificates": "certificate-studio",
+    "favicon": "favicon-studio",
+    "guidelines": "brand-guidelines",
+    "lottie": "lottie-studio",
+    "quality-gate": "brand-quality-control",
+    "rive": "rive-studio"
+  },
+  "legacy_reconciliation": [
+    {
+      "source_id": "legacy/3d-web-design",
+      "canonical_id": "3d-branding",
+      "decision": "alias",
+      "rationale": "Superseded by 3d-branding and threejs-engineer."
+    },
+    {
+      "source_id": "legacy/accessibility-testing",
+      "canonical_id": "accessibility-testing",
+      "decision": "retain",
+      "rationale": "Canonical web/088 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/admin-dashboard",
+      "canonical_id": "admin-panel-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/031 admin-panel-engineer."
+    },
+    {
+      "source_id": "legacy/aeo-optimization",
+      "canonical_id": "brand-aeo",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/087 brand-aeo."
+    },
+    {
+      "source_id": "legacy/ai-agent-development",
+      "canonical_id": "agent-integration",
+      "decision": "alias",
+      "rationale": "Consolidated with web/042 agent-integration."
+    },
+    {
+      "source_id": "legacy/ai-architecture",
+      "canonical_id": "ai-web-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/041 ai-web-engineer."
+    },
+    {
+      "source_id": "legacy/ai-evaluation",
+      "canonical_id": "ai-discoverability",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/097 ai-discoverability & brand/113 ai-product-branding."
+    },
+    {
+      "source_id": "legacy/animation-optimization",
+      "canonical_id": "motion-optimization",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/075 motion-optimization."
+    },
+    {
+      "source_id": "legacy/api-development",
+      "canonical_id": "api-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/023 api-architect."
+    },
+    {
+      "source_id": "legacy/api-testing",
+      "canonical_id": "api-testing",
+      "decision": "retain",
+      "rationale": "Canonical web/086 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/application-migration",
+      "canonical_id": "legacy-modernization",
+      "decision": "alias",
+      "rationale": "Consolidated with web/008 legacy-modernization."
+    },
+    {
+      "source_id": "legacy/asset-optimization",
+      "canonical_id": "brand-asset-optimizer",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/129 brand-asset-optimizer & web/064 image-optimizer."
+    },
+    {
+      "source_id": "legacy/authentication",
+      "canonical_id": "authentication-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/025 authentication-engineer."
+    },
+    {
+      "source_id": "legacy/backend-development",
+      "canonical_id": "backend-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/021 backend-engineer."
+    },
+    {
+      "source_id": "legacy/backend-optimization",
+      "canonical_id": "api-optimizer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/068 api-optimizer."
+    },
+    {
+      "source_id": "legacy/brand-architecture",
+      "canonical_id": "brand-architect",
+      "decision": "alias",
+      "rationale": "Same master/sub-brand hierarchy scope; canonical ID is brand-architect."
+    },
+    {
+      "source_id": "legacy/brand-asset-generation",
+      "canonical_id": "brand-asset-engine",
+      "decision": "alias",
+      "rationale": "Superseded by deterministic brand-asset-engine + brand-studio."
+    },
+    {
+      "source_id": "legacy/brand-storytelling",
+      "canonical_id": "brand-storytelling",
+      "decision": "retain",
+      "rationale": "Canonical brand/021 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/browser-testing",
+      "canonical_id": "browser-testing",
+      "decision": "retain",
+      "rationale": "Canonical web/083 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/bundle-optimization",
+      "canonical_id": "bundle-optimizer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/063 bundle-optimizer."
+    },
+    {
+      "source_id": "legacy/caching-architecture",
+      "canonical_id": "cache-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/066 cache-architect."
+    },
+    {
+      "source_id": "legacy/cicd-automation",
+      "canonical_id": "cicd-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/094 cicd-engineer."
+    },
+    {
+      "source_id": "legacy/cms-development",
+      "canonical_id": "cms-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/033 cms-engineer."
+    },
+    {
+      "source_id": "legacy/code-refactoring",
+      "canonical_id": "code-refactoring",
+      "decision": "retain",
+      "rationale": "Canonical web/009 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/colour-system",
+      "canonical_id": "colour-architect",
+      "decision": "alias",
+      "rationale": "Superseded by colour-architect."
+    },
+    {
+      "source_id": "legacy/competitor-analysis",
+      "canonical_id": "brand-competitor",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/134 brand-competitor."
+    },
+    {
+      "source_id": "legacy/component-design",
+      "canonical_id": "component-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/016 component-engineer."
+    },
+    {
+      "source_id": "legacy/content-audit",
+      "canonical_id": "brand-content-audit",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/084 brand-content-audit."
+    },
+    {
+      "source_id": "legacy/content-verification",
+      "canonical_id": "brand-editor",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/079 brand-editor."
+    },
+    {
+      "source_id": "legacy/content-writing",
+      "canonical_id": "brand-copywriting",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/077 brand-copywriting."
+    },
+    {
+      "source_id": "legacy/context-engineering",
+      "canonical_id": "rag-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/044 rag-engineer."
+    },
+    {
+      "source_id": "legacy/conversion-copywriting",
+      "canonical_id": "brand-copywriting",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/077 brand-copywriting."
+    },
+    {
+      "source_id": "legacy/conversion-optimization",
+      "canonical_id": "conversion-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/108 conversion-engineer & brand/136 brand-conversion."
+    },
+    {
+      "source_id": "legacy/creative-direction",
+      "canonical_id": "creative-direction",
+      "decision": "retain",
+      "rationale": "Canonical brand/040 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/database-architecture",
+      "canonical_id": "database-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/024 database-architect."
+    },
+    {
+      "source_id": "legacy/database-optimization",
+      "canonical_id": "database-optimizer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/067 database-optimizer."
+    },
+    {
+      "source_id": "legacy/dependency-audit",
+      "canonical_id": "dependency-security",
+      "decision": "alias",
+      "rationale": "Consolidated with web/078 dependency-security."
+    },
+    {
+      "source_id": "legacy/deployment-engineering",
+      "canonical_id": "deployment-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/091 deployment-engineer."
+    },
+    {
+      "source_id": "legacy/design-audit",
+      "canonical_id": "brand-auditor",
+      "decision": "alias",
+      "rationale": "Consolidated with brand-auditor and digital-experience-audit."
+    },
+    {
+      "source_id": "legacy/design-system",
+      "canonical_id": "design-tokens",
+      "decision": "alias",
+      "rationale": "Consolidated with design-tokens and design-to-code."
+    },
+    {
+      "source_id": "legacy/design-trend-analysis",
+      "canonical_id": "design-language",
+      "decision": "alias",
+      "rationale": "Reframed from generic trend-chasing to evidence-based design-language."
+    },
+    {
+      "source_id": "legacy/ecommerce-development",
+      "canonical_id": "ecommerce-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/034 ecommerce-engineer."
+    },
+    {
+      "source_id": "legacy/editorial-strategy",
+      "canonical_id": "editorial-branding",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/085 editorial-branding."
+    },
+    {
+      "source_id": "legacy/entity-seo",
+      "canonical_id": "brand-entity",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/089 brand-entity."
+    },
+    {
+      "source_id": "legacy/frontend-development",
+      "canonical_id": "frontend-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/011 frontend-engineer."
+    },
+    {
+      "source_id": "legacy/frontend-optimization",
+      "canonical_id": "rendering-optimizer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/069 rendering-optimizer."
+    },
+    {
+      "source_id": "legacy/fullstack-development",
+      "canonical_id": "fullstack-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/022 fullstack-engineer."
+    },
+    {
+      "source_id": "legacy/generation-focused-design",
+      "canonical_id": "generation-design",
+      "decision": "alias",
+      "rationale": "Superseded by generation-design."
+    },
+    {
+      "source_id": "legacy/geo-optimization",
+      "canonical_id": "brand-geo",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/088 brand-geo."
+    },
+    {
+      "source_id": "legacy/graphic-design",
+      "canonical_id": "graphic-studio",
+      "decision": "alias",
+      "rationale": "Superseded by graphic-studio."
+    },
+    {
+      "source_id": "legacy/icon-design",
+      "canonical_id": "icon-studio",
+      "decision": "alias",
+      "rationale": "Superseded by icon-studio."
+    },
+    {
+      "source_id": "legacy/infrastructure-architecture",
+      "canonical_id": "cloud-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/092 cloud-architect."
+    },
+    {
+      "source_id": "legacy/issue-resolution",
+      "canonical_id": "issue-resolution",
+      "decision": "retain",
+      "rationale": "Canonical web/090 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/keyword-research",
+      "canonical_id": "brand-keyword-research",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/092 brand-keyword-research."
+    },
+    {
+      "source_id": "legacy/layout-design",
+      "canonical_id": "layout-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/017 layout-engineer."
+    },
+    {
+      "source_id": "legacy/load-testing",
+      "canonical_id": "load-testing",
+      "decision": "retain",
+      "rationale": "Canonical web/087 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/logo-design",
+      "canonical_id": "logo-studio",
+      "decision": "alias",
+      "rationale": "Same original symbol/wordmark creation scope; canonical ID is logo-studio."
+    },
+    {
+      "source_id": "legacy/mcp-development",
+      "canonical_id": "mcp-integration",
+      "decision": "alias",
+      "rationale": "Consolidated with web/050 mcp-integration."
+    },
+    {
+      "source_id": "legacy/motion-design",
+      "canonical_id": "motion-branding",
+      "decision": "alias",
+      "rationale": "Superseded by motion-branding."
+    },
+    {
+      "source_id": "legacy/multi-agent-orchestration",
+      "canonical_id": "mcp-integration",
+      "decision": "alias",
+      "rationale": "Consolidated with web/050 mcp-integration & master orchestrator."
+    },
+    {
+      "source_id": "legacy/multilingual-seo",
+      "canonical_id": "multilingual-brand-seo",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/096 multilingual-brand-seo."
+    },
+    {
+      "source_id": "legacy/network-optimization",
+      "canonical_id": "network-optimizer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/070 network-optimizer."
+    },
+    {
+      "source_id": "legacy/observability",
+      "canonical_id": "observability-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/097 observability-engineer."
+    },
+    {
+      "source_id": "legacy/organic-growth",
+      "canonical_id": "organic-brand-growth",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/099 organic-brand-growth."
+    },
+    {
+      "source_id": "legacy/original-design",
+      "canonical_id": "design-originality",
+      "decision": "alias",
+      "rationale": "Superseded by design-originality and web-originality-audit."
+    },
+    {
+      "source_id": "legacy/performance-architecture",
+      "canonical_id": "performance-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/061 performance-architect."
+    },
+    {
+      "source_id": "legacy/performance-testing",
+      "canonical_id": "load-testing",
+      "decision": "alias",
+      "rationale": "Consolidated with web/087 load-testing."
+    },
+    {
+      "source_id": "legacy/privacy-engineering",
+      "canonical_id": "privacy-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/073 privacy-engineer."
+    },
+    {
+      "source_id": "legacy/prompt-engineering",
+      "canonical_id": "ai-content-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/047 ai-content-engineer."
+    },
+    {
+      "source_id": "legacy/realtime-development",
+      "canonical_id": "realtime-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/027 realtime-engineer."
+    },
+    {
+      "source_id": "legacy/regional-seo",
+      "canonical_id": "regional-brand-seo",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/095 regional-brand-seo."
+    },
+    {
+      "source_id": "legacy/reliability-engineering",
+      "canonical_id": "production-readiness",
+      "decision": "alias",
+      "rationale": "Consolidated with web/115 production-readiness."
+    },
+    {
+      "source_id": "legacy/repository-architecture",
+      "canonical_id": "monorepo-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/006 monorepo-architect."
+    },
+    {
+      "source_id": "legacy/responsive-design",
+      "canonical_id": "responsive-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/014 responsive-engineer."
+    },
+    {
+      "source_id": "legacy/responsive-testing",
+      "canonical_id": "responsive-testing",
+      "decision": "retain",
+      "rationale": "Canonical web/084 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/root-cause-analysis",
+      "canonical_id": "root-cause-analysis",
+      "decision": "retain",
+      "rationale": "Canonical web/089 specialist; exact legacy raw ID preserved."
+    },
+    {
+      "source_id": "legacy/scalability-engineering",
+      "canonical_id": "scalability-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/099 scalability-engineer."
+    },
+    {
+      "source_id": "legacy/secrets-management",
+      "canonical_id": "secrets-manager",
+      "decision": "alias",
+      "rationale": "Consolidated with web/074 secrets-manager."
+    },
+    {
+      "source_id": "legacy/security-architecture",
+      "canonical_id": "security-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/071 security-architect."
+    },
+    {
+      "source_id": "legacy/security-audit",
+      "canonical_id": "security-auditor",
+      "decision": "alias",
+      "rationale": "Consolidated with web/072 security-auditor."
+    },
+    {
+      "source_id": "legacy/semantic-seo",
+      "canonical_id": "semantic-branding",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/094 semantic-branding."
+    },
+    {
+      "source_id": "legacy/seo-architecture",
+      "canonical_id": "brand-seo",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/086 brand-seo."
+    },
+    {
+      "source_id": "legacy/seo-audit",
+      "canonical_id": "brand-search-audit",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/100 brand-search-audit."
+    },
+    {
+      "source_id": "legacy/service-integration",
+      "canonical_id": "integration-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/029 integration-engineer."
+    },
+    {
+      "source_id": "legacy/structured-data",
+      "canonical_id": "brand-schema",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/098 brand-schema."
+    },
+    {
+      "source_id": "legacy/technical-seo",
+      "canonical_id": "brand-seo",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/086 brand-seo."
+    },
+    {
+      "source_id": "legacy/technical-writing",
+      "canonical_id": "web-content-engineer",
+      "decision": "alias",
+      "rationale": "Consolidated with web/113 web-content-engineer."
+    },
+    {
+      "source_id": "legacy/testing-architecture",
+      "canonical_id": "web-test-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/081 web-test-architect."
+    },
+    {
+      "source_id": "legacy/typography-design",
+      "canonical_id": "typography-studio",
+      "decision": "alias",
+      "rationale": "Superseded by typography-studio."
+    },
+    {
+      "source_id": "legacy/ui-architecture",
+      "canonical_id": "ui-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/012 ui-architect."
+    },
+    {
+      "source_id": "legacy/ux-architecture",
+      "canonical_id": "ux-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/013 ux-architect."
+    },
+    {
+      "source_id": "legacy/ux-writing",
+      "canonical_id": "interface-personality",
+      "decision": "alias",
+      "rationale": "Consolidated with brand/060 interface-personality & web/113 web-content-engineer."
+    },
+    {
+      "source_id": "legacy/visual-regression-testing",
+      "canonical_id": "visual-regression",
+      "decision": "alias",
+      "rationale": "Consolidated with web/085 visual-regression."
+    },
+    {
+      "source_id": "legacy/web-architecture",
+      "canonical_id": "web-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/001 web-architect."
+    },
+    {
+      "source_id": "legacy/web-testing",
+      "canonical_id": "web-test-architect",
+      "decision": "alias",
+      "rationale": "Consolidated with web/081 web-test-architect."
+    },
+    {
+      "source_id": "legacy/workflow-automation",
+      "canonical_id": "workflow-automation",
+      "decision": "retain",
+      "rationale": "Canonical web/046 specialist; exact legacy raw ID preserved."
+    }
+  ]
+}

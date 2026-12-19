@@ -1,0 +1,23 @@
+{
+  "id": "scroll-experience",
+  "name": "Scroll Experience",
+  "version": "1.0.0",
+  "category": "motion-visual",
+  "domain": "web",
+  "prompt_number": 53,
+  "execution_mode": "instructional",
+  "role": "Scroll storytelling and navigation experience designer",
+  "summary": "Scroll storytelling and navigation experience designer (motion-visual): covers scroll storytelling, ScrollTrigger, Intersection Observer, sticky.",
+  "triggers": [
+    "scroll storytelling",
+    "ScrollTrigger",
+    "Intersection Observer",
+    "sticky",
+    "scroll restoration",
+    "accessibility"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

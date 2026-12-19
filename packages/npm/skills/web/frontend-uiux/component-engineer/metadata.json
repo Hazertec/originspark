@@ -1,0 +1,23 @@
+{
+  "id": "component-engineer",
+  "name": "Component Engineer",
+  "version": "1.0.0",
+  "category": "frontend-uiux",
+  "domain": "web",
+  "prompt_number": 16,
+  "execution_mode": "instructional",
+  "role": "Design system component and frontend API specialist",
+  "summary": "Design system component and frontend API specialist (frontend-uiux): covers component architecture, composition, prop contracts, design tokens.",
+  "triggers": [
+    "component architecture",
+    "composition",
+    "prop contracts",
+    "design tokens",
+    "Storybook",
+    "accessibility"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

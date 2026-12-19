@@ -1,0 +1,38 @@
+{
+  "id": "brand-symbolism",
+  "name": "Brand Symbolism Specialist",
+  "version": "1.0.0",
+  "category": "naming-identity",
+  "domain": "branding",
+  "prompt_number": 25,
+  "source_id": "brand/brand-symbolism",
+  "source_page": 30,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Visual semiotics and cultural identity specialist",
+  "summary": "Visual semiotics and cultural identity specialist: symbol concept map, interpretation rationale and creative brief.",
+  "triggers": [
+    "symbolism",
+    "visual metaphor",
+    "brand concept",
+    "semiotics",
+    "cultural context",
+    "negative space"
+  ],
+  "negative_triggers": [
+    "API versioning",
+    "cache eviction",
+    "PDF bleed export"
+  ],
+  "targeted_key_terms": [
+    "semiotics",
+    "symbolism",
+    "visual metaphor",
+    "cultural context",
+    "negative space"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "create_brand_brief"
+  ]
+}

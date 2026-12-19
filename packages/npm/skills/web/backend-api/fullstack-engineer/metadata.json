@@ -1,0 +1,23 @@
+{
+  "id": "fullstack-engineer",
+  "name": "Fullstack Engineer",
+  "version": "1.0.0",
+  "category": "backend-api",
+  "domain": "web",
+  "prompt_number": 22,
+  "execution_mode": "instructional",
+  "role": "End-to-end web product engineer",
+  "summary": "End-to-end web product engineer (backend-api): covers full-stack, vertical slice, API contract, persistence.",
+  "triggers": [
+    "full-stack",
+    "vertical slice",
+    "API contract",
+    "persistence",
+    "SSR",
+    "end-to-end"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "logo-system",
+  "name": "Logo System Designer",
+  "version": "1.0.0",
+  "category": "logo-graphic-design",
+  "domain": "branding",
+  "prompt_number": 28,
+  "source_id": "brand/logo-system",
+  "source_page": 33,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Responsive logo identity and lockup system designer",
+  "summary": "Responsive logo identity and lockup system designer: logo family, asset manifest, transparent files and usage matrix.",
+  "triggers": [
+    "logo variants",
+    "responsive logo",
+    "lockups",
+    "monochrome logo",
+    "logo family",
+    "wordmark",
+    "symbol",
+    "monochrome",
+    "asset manifest"
+  ],
+  "negative_triggers": [
+    "ORM pagination",
+    "CRISPR/cloud infra",
+    "unlicensed font bundling"
+  ],
+  "targeted_key_terms": [
+    "responsive logo",
+    "logo family",
+    "wordmark",
+    "symbol",
+    "monochrome",
+    "asset manifest"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "audit_brand_consistency"
+  ]
+}

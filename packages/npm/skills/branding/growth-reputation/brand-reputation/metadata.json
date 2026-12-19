@@ -1,0 +1,37 @@
+{
+  "id": "brand-reputation",
+  "name": "Brand Reputation Analyst",
+  "version": "1.0.0",
+  "category": "growth-reputation",
+  "domain": "branding",
+  "prompt_number": 131,
+  "source_id": "brand/brand-reputation",
+  "source_page": 136,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Reputation research and trust monitoring specialist",
+  "summary": "Reputation research and trust monitoring specialist: reputation audit, issue themes, response guidance and monitoring plan.",
+  "triggers": [
+    "brand reputation",
+    "reputation risk",
+    "public trust",
+    "social listening",
+    "feedback",
+    "reputation management",
+    "sentiment"
+  ],
+  "negative_triggers": [
+    "astroturfing positive reviews or suppressing lawful critiques",
+    "SVG tracing"
+  ],
+  "targeted_key_terms": [
+    "brand reputation",
+    "social listening",
+    "feedback",
+    "reputation management",
+    "sentiment"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

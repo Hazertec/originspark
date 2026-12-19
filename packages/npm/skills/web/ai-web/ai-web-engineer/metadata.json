@@ -1,0 +1,23 @@
+{
+  "id": "ai-web-engineer",
+  "name": "AI Web Engineer",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 41,
+  "execution_mode": "instructional",
+  "role": "Applied AI web product engineer",
+  "summary": "Applied AI web product engineer (ai-web): covers LLM integration, structured outputs, streaming, prompt injection.",
+  "triggers": [
+    "LLM integration",
+    "structured outputs",
+    "streaming",
+    "prompt injection",
+    "model evaluation",
+    "fallback"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

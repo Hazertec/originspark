@@ -1,0 +1,23 @@
+{
+  "id": "webgl-engineer",
+  "name": "WebGL Engineer",
+  "version": "1.0.0",
+  "category": "motion-visual",
+  "domain": "web",
+  "prompt_number": 57,
+  "execution_mode": "instructional",
+  "role": "Browser GPU rendering and shader specialist",
+  "summary": "Browser GPU rendering and shader specialist (motion-visual): covers WebGL, GLSL, GPU rendering, context loss.",
+  "triggers": [
+    "WebGL",
+    "GLSL",
+    "GPU rendering",
+    "context loss",
+    "draw calls",
+    "frame budget"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

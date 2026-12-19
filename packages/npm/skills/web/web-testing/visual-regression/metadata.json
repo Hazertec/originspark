@@ -1,0 +1,22 @@
+{
+  "id": "visual-regression",
+  "name": "Visual Regression",
+  "version": "1.0.0",
+  "category": "web-testing",
+  "domain": "web",
+  "prompt_number": 85,
+  "execution_mode": "instructional",
+  "role": "Visual fidelity and screenshot regression specialist",
+  "summary": "Visual fidelity and screenshot regression specialist (web-testing): covers visual regression, screenshot diff, deterministic fixtures, baseline.",
+  "triggers": [
+    "visual regression",
+    "screenshot diff",
+    "deterministic fixtures",
+    "baseline",
+    "visual QA"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

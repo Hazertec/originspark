@@ -1,0 +1,23 @@
+{
+  "id": "responsive-engineer",
+  "name": "Responsive Engineer",
+  "version": "1.0.0",
+  "category": "frontend-uiux",
+  "domain": "web",
+  "prompt_number": 14,
+  "execution_mode": "instructional",
+  "role": "Responsive layout and adaptive interface engineer",
+  "summary": "Responsive layout and adaptive interface engineer (frontend-uiux): covers responsive design, CSS grid, container queries, intrinsic sizing.",
+  "triggers": [
+    "responsive design",
+    "CSS grid",
+    "container queries",
+    "intrinsic sizing",
+    "fluid layout",
+    "breakpoints"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

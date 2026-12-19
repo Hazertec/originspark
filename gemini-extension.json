@@ -1,0 +1,12 @@
+{
+  "name": "origin-spark-mcp",
+  "version": "1.0.0",
+  "description": "Universal Brand Identity & Digital Asset Generation + Brand Quality Assurance MCP plugin by Hazer Tec.",
+  "contextFileName": "AGENTS.md",
+  "mcpServers": {
+    "originspark": {
+      "command": "originspark-mcp",
+      "args": ["serve", "--transport", "stdio"]
+    }
+  }
+}

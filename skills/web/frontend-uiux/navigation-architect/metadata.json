@@ -1,0 +1,23 @@
+{
+  "id": "navigation-architect",
+  "name": "Navigation Architect",
+  "version": "1.0.0",
+  "category": "frontend-uiux",
+  "domain": "web",
+  "prompt_number": 20,
+  "execution_mode": "instructional",
+  "role": "Information architecture and navigation design specialist",
+  "summary": "Information architecture and navigation design specialist (frontend-uiux): covers information architecture, site map, navigation, breadcrumbs.",
+  "triggers": [
+    "information architecture",
+    "site map",
+    "navigation",
+    "breadcrumbs",
+    "deep links",
+    "findability"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

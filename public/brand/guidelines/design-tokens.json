@@ -1,0 +1,106 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "brand": "OriginSpark",
+  "colors": {
+    "brand": "OriginSpark",
+    "developer": "Hazer Tec.",
+    "lightTheme": {
+      "primary": "#5C056B",
+      "secondary": "#5903AF",
+      "accent": "#F1075D",
+      "background": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "text": "#161822",
+      "border": "#E2E8F0"
+    },
+    "darkTheme": {
+      "primary": "#5C056B",
+      "secondary": "#5903AF",
+      "accent": "#F1075D",
+      "background": "#0F1021",
+      "surface": "#181A33",
+      "text": "#F8FAFC",
+      "border": "#2D2F4A"
+    },
+    "semantic": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    },
+    "extractedSwatches": [
+      "#5C056B",
+      "#5903AF",
+      "#201E2B",
+      "#F1075D",
+      "#100F1D",
+      "#877C93",
+      "#D2B4CF",
+      "#B40073",
+      "#CF73B7",
+      "#3E076B",
+      "#E1CDDE",
+      "#1C1239"
+    ],
+    "accessibility": {
+      "wcagContrastPrimaryOnLight": 12.43,
+      "wcagContrastPrimaryOnDark": 1.51
+    }
+  },
+  "typography": {
+    "display_family": "Space Grotesk, Inter, system-ui, sans-serif",
+    "heading_family": "Space Grotesk, Inter, system-ui, sans-serif",
+    "body_family": "Inter, system-ui, sans-serif",
+    "mono_family": "JetBrains Mono, Fira Code, monospace",
+    "font_license_note": "Typography family is recommended as a geometric sans-serif substitute (Space Grotesk / Inter, OFL-1.1); proprietary wordmark letterforms are preserved as vector outlines without assuming an unverified commercial font license.",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "line_heights": {
+      "tight": 1.15,
+      "snug": 1.3,
+      "normal": 1.5,
+      "relaxed": 1.65
+    },
+    "letter_spacing": {
+      "tight": "-0.025em",
+      "normal": "0em",
+      "wide": "0.04em"
+    }
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px"
+  },
+  "radius": {
+    "sm": "6px",
+    "md": "12px",
+    "lg": "18px",
+    "pill": "9999px"
+  },
+  "breakpoints": {
+    "sm": "480px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1440px"
+  },
+  "motion": {
+    "durationFast": "180ms",
+    "durationReveal": "1400ms",
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+  },
+  "assetPaths": {
+    "logoLight": "/brand/logos/logo-light.svg",
+    "logoDark": "/brand/logos/logo-dark.svg",
+    "symbol": "/brand/logos/logo-symbol.svg",
+    "faviconSvg": "/brand/icons/favicon.svg",
+    "heroDesktop": "/brand/banners/hero-banner.webp",
+    "heroMobile": "/brand/banners/hero-banner-mobile.webp"
+  }
+}

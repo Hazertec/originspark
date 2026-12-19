@@ -1,0 +1,41 @@
+{
+  "id": "knowledge-graph",
+  "name": "Knowledge Graph Architect",
+  "version": "1.0.0",
+  "category": "brand-discovery",
+  "domain": "branding",
+  "prompt_number": 90,
+  "source_id": "brand/knowledge-graph",
+  "source_page": 95,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Semantic entity modeling and knowledge representation specialist",
+  "summary": "Semantic entity modeling and knowledge representation specialist: entity graph, schema mapping, provenance notes and validation report.",
+  "triggers": [
+    "knowledge graph",
+    "linked data",
+    "entity graph",
+    "rdf",
+    "entities",
+    "RDF",
+    "JSON-LD",
+    "semantic relationships",
+    "provenance"
+  ],
+  "negative_triggers": [
+    "exposing private records in public JSON-LD",
+    "logo kerning",
+    "CSS transitions"
+  ],
+  "targeted_key_terms": [
+    "knowledge graph",
+    "entities",
+    "RDF",
+    "JSON-LD",
+    "semantic relationships",
+    "provenance"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

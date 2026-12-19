@@ -1,0 +1,23 @@
+{
+  "id": "privacy-engineer",
+  "name": "Privacy Engineer",
+  "version": "1.0.0",
+  "category": "web-security",
+  "domain": "web",
+  "prompt_number": 73,
+  "execution_mode": "instructional",
+  "role": "Privacy-by-design and user data governance specialist",
+  "summary": "Privacy-by-design and user data governance specialist (web-security): covers privacy by design, data minimization, consent, retention.",
+  "triggers": [
+    "privacy by design",
+    "data minimization",
+    "consent",
+    "retention",
+    "deletion",
+    "PII"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

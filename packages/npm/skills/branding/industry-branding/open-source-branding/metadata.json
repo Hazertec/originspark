@@ -1,0 +1,45 @@
+{
+  "id": "open-source-branding",
+  "name": "Open-Source & MCP Branding Specialist",
+  "version": "1.0.0",
+  "category": "industry-branding",
+  "domain": "branding",
+  "prompt_number": 120,
+  "source_id": "brand/open-source-branding",
+  "source_page": 125,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Developer-product and open-source identity specialist",
+  "summary": "Developer-product and open-source identity specialist: open-source identity, README direction, registry assets and documentation rules.",
+  "triggers": [
+    "open source branding",
+    "github branding",
+    "mcp plugin",
+    "npm package",
+    "pypi branding",
+    "open-source branding",
+    "developer tools",
+    "MCP",
+    "GitHub",
+    "package identity",
+    "README"
+  ],
+  "negative_triggers": [
+    "fabricated download badges or unverified PyPI/npm commands",
+    "luxury packaging",
+    "patient forms"
+  ],
+  "targeted_key_terms": [
+    "open-source branding",
+    "developer tools",
+    "MCP",
+    "GitHub",
+    "package identity",
+    "README"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets",
+    "audit_plugin_security_tool"
+  ]
+}

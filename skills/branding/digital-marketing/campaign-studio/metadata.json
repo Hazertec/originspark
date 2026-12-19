@@ -1,0 +1,41 @@
+{
+  "id": "campaign-studio",
+  "name": "Campaign Studio",
+  "version": "1.0.0",
+  "category": "digital-marketing",
+  "domain": "branding",
+  "prompt_number": 108,
+  "source_id": "brand/campaign-studio",
+  "source_page": 113,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Senior campaign creative and marketing strategy specialist",
+  "summary": "Senior campaign creative and marketing strategy specialist: campaign brief, creative concept, channel asset plan and measurement framework.",
+  "triggers": [
+    "campaign",
+    "launch campaign",
+    "product launch",
+    "integrated campaign",
+    "campaign strategy",
+    "creative concept",
+    "audience",
+    "channel adaptation",
+    "attribution"
+  ],
+  "negative_triggers": [
+    "unapproved ad spend or misleading campaign guarantees",
+    "database indexes",
+    "favicon SVG"
+  ],
+  "targeted_key_terms": [
+    "campaign strategy",
+    "creative concept",
+    "audience",
+    "channel adaptation",
+    "attribution"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "create_brand_workflow"
+  ]
+}

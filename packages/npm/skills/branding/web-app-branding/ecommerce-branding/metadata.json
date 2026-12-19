@@ -1,0 +1,41 @@
+{
+  "id": "ecommerce-branding",
+  "name": "E-Commerce Branding Specialist",
+  "version": "1.0.0",
+  "category": "web-app-branding",
+  "domain": "branding",
+  "prompt_number": 55,
+  "source_id": "brand/ecommerce-branding",
+  "source_page": 60,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Retail brand experience and commerce interface specialist",
+  "summary": "Retail brand experience and commerce interface specialist: commerce identity, catalog rules, product and checkout examples.",
+  "triggers": [
+    "ecommerce branding",
+    "storefront",
+    "retail brand",
+    "checkout trust",
+    "e-commerce branding",
+    "product presentation",
+    "catalog design",
+    "checkout UX",
+    "trust"
+  ],
+  "negative_triggers": [
+    "fake countdown timers or reviews",
+    "raw credit card handling",
+    "3D glTF rigging"
+  ],
+  "targeted_key_terms": [
+    "e-commerce branding",
+    "product presentation",
+    "catalog design",
+    "checkout UX",
+    "trust"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

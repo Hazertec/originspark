@@ -1,0 +1,40 @@
+{
+  "id": "brand-analytics",
+  "name": "Brand Analytics Architect",
+  "version": "1.0.0",
+  "category": "growth-reputation",
+  "domain": "branding",
+  "prompt_number": 137,
+  "source_id": "brand/brand-analytics",
+  "source_page": 142,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Brand measurement and reporting strategist",
+  "summary": "Brand measurement and reporting strategist: brand scorecard, metric dictionary, dashboard specification and review plan.",
+  "triggers": [
+    "brand analytics",
+    "brand kpis",
+    "utm taxonomy",
+    "measurement plan",
+    "KPI",
+    "attribution",
+    "awareness",
+    "engagement",
+    "reporting"
+  ],
+  "negative_triggers": [
+    "fabricating analytics baselines or PII-heavy tracking without consent",
+    "SVG lockups"
+  ],
+  "targeted_key_terms": [
+    "brand analytics",
+    "KPI",
+    "attribution",
+    "awareness",
+    "engagement",
+    "reporting"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

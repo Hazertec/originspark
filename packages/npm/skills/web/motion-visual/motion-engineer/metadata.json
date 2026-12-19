@@ -1,0 +1,23 @@
+{
+  "id": "motion-engineer",
+  "name": "Motion Engineer",
+  "version": "1.0.0",
+  "category": "motion-visual",
+  "domain": "web",
+  "prompt_number": 51,
+  "execution_mode": "instructional",
+  "role": "Digital motion and browser animation specialist",
+  "summary": "Digital motion and browser animation specialist (motion-visual): covers motion design, easing, compositing, reduced motion.",
+  "triggers": [
+    "motion design",
+    "easing",
+    "compositing",
+    "reduced motion",
+    "frame pacing",
+    "interaction feedback"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

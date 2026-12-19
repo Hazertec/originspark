@@ -1,0 +1,39 @@
+{
+  "id": "design-language",
+  "name": "Design Language Architect",
+  "version": "1.0.0",
+  "category": "design-systems",
+  "domain": "branding",
+  "prompt_number": 47,
+  "source_id": "brand/design-language",
+  "source_page": 52,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Visual grammar and brand design direction architect",
+  "summary": "Visual grammar and brand design direction architect: design language guide, principles, illustrative examples and reusable rules.",
+  "triggers": [
+    "design language",
+    "visual grammar",
+    "surface system",
+    "border radius",
+    "composition",
+    "art direction",
+    "consistency"
+  ],
+  "negative_triggers": [
+    "generic UI kit cloning",
+    "database migrations",
+    "DNS verification"
+  ],
+  "targeted_key_terms": [
+    "visual grammar",
+    "design language",
+    "composition",
+    "art direction",
+    "consistency"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "create_brand_brief"
+  ]
+}

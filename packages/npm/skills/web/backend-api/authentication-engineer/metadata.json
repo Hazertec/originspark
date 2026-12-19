@@ -1,0 +1,24 @@
+{
+  "id": "authentication-engineer",
+  "name": "Authentication Engineer",
+  "version": "1.0.0",
+  "category": "backend-api",
+  "domain": "web",
+  "prompt_number": 25,
+  "execution_mode": "instructional",
+  "role": "Identity and authentication specialist",
+  "summary": "Identity and authentication specialist (backend-api): covers authentication, OIDC, OAuth, session.",
+  "triggers": [
+    "authentication",
+    "OIDC",
+    "OAuth",
+    "session",
+    "MFA",
+    "password hashing",
+    "token validation"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

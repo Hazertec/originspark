@@ -1,0 +1,23 @@
+{
+  "id": "integration-engineer",
+  "name": "Integration Engineer",
+  "version": "1.0.0",
+  "category": "backend-api",
+  "domain": "web",
+  "prompt_number": 29,
+  "execution_mode": "instructional",
+  "role": "Third-party service integration specialist",
+  "summary": "Third-party service integration specialist (backend-api): covers third-party API, adapter, webhook, OAuth scopes.",
+  "triggers": [
+    "third-party API",
+    "adapter",
+    "webhook",
+    "OAuth scopes",
+    "retry",
+    "reconciliation"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

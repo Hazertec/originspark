@@ -1,0 +1,38 @@
+{
+  "id": "crisis-branding",
+  "name": "Crisis Communication Strategist",
+  "version": "1.0.0",
+  "category": "growth-reputation",
+  "domain": "branding",
+  "prompt_number": 139,
+  "source_id": "brand/crisis-branding",
+  "source_page": 144,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Crisis communication and reputation response strategist",
+  "summary": "Crisis communication and reputation response strategist: crisis communication brief, approved-ready statements and update workflow.",
+  "triggers": [
+    "crisis communication",
+    "incident advisory",
+    "security disclosure",
+    "outage update",
+    "incident response",
+    "stakeholder messaging",
+    "reputation",
+    "transparency"
+  ],
+  "negative_triggers": [
+    "publishing unapproved crisis statements or blaming unverified parties",
+    "3D scenes"
+  ],
+  "targeted_key_terms": [
+    "crisis communication",
+    "incident response",
+    "stakeholder messaging",
+    "reputation",
+    "transparency"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

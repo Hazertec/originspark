@@ -1,0 +1,24 @@
+{
+  "id": "accessibility-testing",
+  "name": "Accessibility Testing",
+  "version": "1.0.0",
+  "category": "web-testing",
+  "domain": "web",
+  "prompt_number": 88,
+  "execution_mode": "instructional",
+  "role": "Independent accessibility QA specialist",
+  "summary": "Independent accessibility QA specialist (web-testing): covers WCAG, axe, screen reader, keyboard.",
+  "triggers": [
+    "WCAG",
+    "axe",
+    "screen reader",
+    "keyboard",
+    "contrast",
+    "ARIA",
+    "accessibility audit"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

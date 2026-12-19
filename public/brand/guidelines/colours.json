@@ -1,0 +1,45 @@
+{
+  "brand": "OriginSpark",
+  "developer": "Hazer Tec.",
+  "lightTheme": {
+    "primary": "#5C056B",
+    "secondary": "#5903AF",
+    "accent": "#F1075D",
+    "background": "#FFFFFF",
+    "surface": "#F8FAFC",
+    "text": "#161822",
+    "border": "#E2E8F0"
+  },
+  "darkTheme": {
+    "primary": "#5C056B",
+    "secondary": "#5903AF",
+    "accent": "#F1075D",
+    "background": "#0F1021",
+    "surface": "#181A33",
+    "text": "#F8FAFC",
+    "border": "#2D2F4A"
+  },
+  "semantic": {
+    "success": "#10B981",
+    "warning": "#F59E0B",
+    "error": "#EF4444"
+  },
+  "extractedSwatches": [
+    "#5C056B",
+    "#5903AF",
+    "#201E2B",
+    "#F1075D",
+    "#100F1D",
+    "#877C93",
+    "#D2B4CF",
+    "#B40073",
+    "#CF73B7",
+    "#3E076B",
+    "#E1CDDE",
+    "#1C1239"
+  ],
+  "accessibility": {
+    "wcagContrastPrimaryOnLight": 12.43,
+    "wcagContrastPrimaryOnDark": 1.51
+  }
+}

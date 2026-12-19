@@ -1,0 +1,24 @@
+{
+  "id": "accessibility-engineer",
+  "name": "Accessibility Engineer",
+  "version": "1.0.0",
+  "category": "frontend-uiux",
+  "domain": "web",
+  "prompt_number": 19,
+  "execution_mode": "instructional",
+  "role": "Digital accessibility implementation specialist",
+  "summary": "Digital accessibility implementation specialist (frontend-uiux): covers WCAG, semantic HTML, ARIA, keyboard navigation.",
+  "triggers": [
+    "WCAG",
+    "semantic HTML",
+    "ARIA",
+    "keyboard navigation",
+    "contrast",
+    "screen reader",
+    "reflow"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

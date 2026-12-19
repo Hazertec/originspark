@@ -1,0 +1,44 @@
+{
+  "id": "certificate-studio",
+  "name": "Certificate Studio",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 128,
+  "source_id": "brand/certificate-studio",
+  "source_page": 133,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Digital and print certificate identity designer",
+  "summary": "Digital and print certificate identity designer: certificate templates, badge or seal variants and production notes.",
+  "triggers": [
+    "certificate",
+    "verification seal",
+    "badge",
+    "credential",
+    "diploma",
+    "certificate design",
+    "digital badge",
+    "verification",
+    "seal",
+    "PDF",
+    "dynamic fields"
+  ],
+  "negative_triggers": [
+    "invented accreditation bodies or fake verification QR codes",
+    "audio synthesis",
+    "Dockerfiles"
+  ],
+  "targeted_key_terms": [
+    "certificate design",
+    "digital badge",
+    "verification",
+    "seal",
+    "PDF",
+    "dynamic fields"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

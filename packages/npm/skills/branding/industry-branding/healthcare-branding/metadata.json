@@ -1,0 +1,40 @@
+{
+  "id": "healthcare-branding",
+  "name": "Healthcare Branding Specialist",
+  "version": "1.0.0",
+  "category": "industry-branding",
+  "domain": "branding",
+  "prompt_number": 118,
+  "source_id": "brand/healthcare-branding",
+  "source_page": 123,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Healthcare communication and patient experience brand specialist",
+  "summary": "Healthcare communication and patient experience brand specialist: healthcare identity, patient communication guide and claim review checklist.",
+  "triggers": [
+    "healthcare branding",
+    "medical brand",
+    "healthtech",
+    "clinical ux",
+    "patient experience",
+    "accessibility",
+    "trust",
+    "medical claim review"
+  ],
+  "negative_triggers": [
+    "unverified clinical efficacy claims or unconsented patient imagery",
+    "gaming UI",
+    "3D chrome"
+  ],
+  "targeted_key_terms": [
+    "healthcare branding",
+    "patient experience",
+    "accessibility",
+    "trust",
+    "medical claim review"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

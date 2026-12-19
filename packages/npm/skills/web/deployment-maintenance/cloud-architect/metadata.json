@@ -1,0 +1,23 @@
+{
+  "id": "cloud-architect",
+  "name": "Cloud Architect",
+  "version": "1.0.0",
+  "category": "deployment-maintenance",
+  "domain": "web",
+  "prompt_number": 92,
+  "execution_mode": "instructional",
+  "role": "Cloud infrastructure and operations design specialist",
+  "summary": "Cloud infrastructure and operations design specialist (deployment-maintenance): covers cloud architecture, IAM, networking, infrastructure as code.",
+  "triggers": [
+    "cloud architecture",
+    "IAM",
+    "networking",
+    "infrastructure as code",
+    "resilience",
+    "cost optimization"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

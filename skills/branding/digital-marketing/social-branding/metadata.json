@@ -1,0 +1,39 @@
+{
+  "id": "social-branding",
+  "name": "Social Branding Lead",
+  "version": "1.0.0",
+  "category": "digital-marketing",
+  "domain": "branding",
+  "prompt_number": 101,
+  "source_id": "brand/social-branding",
+  "source_page": 106,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Cross-platform social identity and editorial design specialist",
+  "summary": "Cross-platform social identity and editorial design specialist: social identity guide, profile assets, content pillars and platform checklist.",
+  "triggers": [
+    "social branding",
+    "social media kit",
+    "profile branding",
+    "social identity",
+    "profile assets",
+    "content pillars",
+    "platform strategy"
+  ],
+  "negative_triggers": [
+    "fake followers/engagement automation",
+    "database migrations",
+    "CORS policies"
+  ],
+  "targeted_key_terms": [
+    "social branding",
+    "social identity",
+    "profile assets",
+    "content pillars",
+    "platform strategy"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

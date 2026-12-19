@@ -1,0 +1,42 @@
+{
+  "id": "audience-architect",
+  "name": "Audience Architect",
+  "version": "1.0.0",
+  "category": "strategy",
+  "domain": "branding",
+  "prompt_number": 9,
+  "source_id": "brand/audience-architect",
+  "source_page": 14,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Audience segmentation and journey research specialist",
+  "summary": "Audience segmentation and journey research specialist: segmentation map, audience profiles, journey needs and validation plan.",
+  "triggers": [
+    "audience",
+    "segmentation",
+    "persona",
+    "target users",
+    "buyer",
+    "audience segmentation",
+    "jobs to be done",
+    "buyer journey",
+    "personas",
+    "accessibility"
+  ],
+  "negative_triggers": [
+    "CSS animations",
+    "payment gateway keys",
+    "database backups"
+  ],
+  "targeted_key_terms": [
+    "audience segmentation",
+    "jobs to be done",
+    "buyer journey",
+    "personas",
+    "accessibility"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "recommend_brand_strategy"
+  ]
+}

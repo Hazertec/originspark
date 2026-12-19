@@ -1,0 +1,38 @@
+{
+  "id": "brand-usability",
+  "name": "Brand Usability Tester",
+  "version": "1.0.0",
+  "category": "quality-governance",
+  "domain": "branding",
+  "prompt_number": 145,
+  "source_id": "brand/brand-usability",
+  "source_page": 150,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Branded experience usability testing specialist",
+  "summary": "Branded experience usability testing specialist: usability test plan or results, issue register and brand experience improvements.",
+  "triggers": [
+    "brand usability",
+    "legibility check",
+    "small size test",
+    "contact sheet review",
+    "task testing",
+    "user research",
+    "comprehension",
+    "interaction design"
+  ],
+  "negative_triggers": [
+    "inventing synthetic user test transcripts as real participant findings",
+    "CMYK separations"
+  ],
+  "targeted_key_terms": [
+    "brand usability",
+    "task testing",
+    "user research",
+    "comprehension",
+    "interaction design"
+  ],
+  "tools": [
+    "validate_brand_assets"
+  ]
+}

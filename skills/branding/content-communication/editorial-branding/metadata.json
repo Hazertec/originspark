@@ -1,0 +1,40 @@
+{
+  "id": "editorial-branding",
+  "name": "Editorial Branding Specialist",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 85,
+  "source_id": "brand/editorial-branding",
+  "source_page": 90,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Brand publishing system and editorial governance specialist",
+  "summary": "Brand publishing system and editorial governance specialist: editorial guidelines, content calendar, review workflow and metrics.",
+  "triggers": [
+    "editorial standards",
+    "blog branding",
+    "changelog style",
+    "publication guide",
+    "editorial strategy",
+    "content governance",
+    "publishing workflow",
+    "content pillars",
+    "style guide"
+  ],
+  "negative_triggers": [
+    "programmatic thin SEO spam cadence",
+    "Docker networking",
+    "glTF materials"
+  ],
+  "targeted_key_terms": [
+    "editorial strategy",
+    "content governance",
+    "publishing workflow",
+    "content pillars",
+    "style guide"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

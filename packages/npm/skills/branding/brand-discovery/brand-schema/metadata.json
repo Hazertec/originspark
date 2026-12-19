@@ -1,0 +1,41 @@
+{
+  "id": "brand-schema",
+  "name": "Brand Schema Engineer",
+  "version": "1.0.0",
+  "category": "brand-discovery",
+  "domain": "branding",
+  "prompt_number": 98,
+  "source_id": "brand/brand-schema",
+  "source_page": 103,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Structured data and semantic web implementation specialist",
+  "summary": "Structured data and semantic web implementation specialist: structured data implementation, page mapping and validation evidence.",
+  "triggers": [
+    "json-ld",
+    "schema.org",
+    "structured data",
+    "rich snippets",
+    "Schema.org",
+    "JSON-LD",
+    "Organization",
+    "Product",
+    "validation"
+  ],
+  "negative_triggers": [
+    "invented AggregateRating star snippets not present on page",
+    "audio loudness",
+    "CSS grid"
+  ],
+  "targeted_key_terms": [
+    "Schema.org",
+    "JSON-LD",
+    "structured data",
+    "Organization",
+    "Product",
+    "validation"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

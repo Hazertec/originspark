@@ -1,0 +1,42 @@
+{
+  "id": "social-asset-studio",
+  "name": "Social Asset Studio",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 124,
+  "source_id": "brand/social-asset-studio",
+  "source_page": 129,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Cross-channel visual asset production designer",
+  "summary": "Cross-channel visual asset production designer: social asset family, platform dimensions, preview sheet and manifest.",
+  "triggers": [
+    "social assets",
+    "social kit",
+    "linkedin banner",
+    "github social preview",
+    "profile image",
+    "cover image",
+    "story",
+    "square post",
+    "safe area"
+  ],
+  "negative_triggers": [
+    "unlicensed photos in OG/social cards",
+    "Docker images",
+    "database triggers"
+  ],
+  "targeted_key_terms": [
+    "social assets",
+    "profile image",
+    "cover image",
+    "story",
+    "square post",
+    "safe area"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

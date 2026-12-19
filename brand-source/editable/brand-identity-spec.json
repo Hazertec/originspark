@@ -1,0 +1,80 @@
+{
+  "brand_name": "OriginSpark",
+  "developer_or_parent": "Hazer Tec.",
+  "tagline": "Universal Brand Identity & Multi-Studio MCP Plugin",
+  "industry": "AI Developer Tools & Brand Engineering",
+  "source_path": "skills/brand-studio/assets/samples/originspark-sample-logo.jpg",
+  "source_format": "jpeg",
+  "source_width": 2000,
+  "source_height": 666,
+  "aspect_ratio": 3.003,
+  "has_existing_transparency": false,
+  "recommended_orientation": "horizontal",
+  "geometry_summary": "Horizontal lockup (2000x666px, aspect 3.003:1) with dominant foreground palette #5C056B / #5903AF / #F1075D against #FEFEFE backdrop.",
+  "personality_traits": [
+    "precision-engineered",
+    "energetic",
+    "modern-technical",
+    "high-contrast"
+  ],
+  "palette": {
+    "primary": "#5C056B",
+    "secondary": "#5903AF",
+    "accent": "#F1075D",
+    "dark_neutral": "#201E2B",
+    "light_neutral": "#E9DFE9",
+    "background_detected": "#FEFEFE",
+    "surface_light": "#FFFFFF",
+    "surface_dark": "#0F1021",
+    "text_light": "#161822",
+    "text_dark": "#F8FAFC",
+    "border_light": "#E2E8F0",
+    "border_dark": "#2D2F4A",
+    "success": "#10B981",
+    "warning": "#F59E0B",
+    "error": "#EF4444",
+    "extracted_swatches": [
+      "#5C056B",
+      "#5903AF",
+      "#201E2B",
+      "#F1075D",
+      "#100F1D",
+      "#877C93",
+      "#D2B4CF",
+      "#B40073",
+      "#CF73B7",
+      "#3E076B",
+      "#E1CDDE",
+      "#1C1239"
+    ],
+    "contrast_primary_on_light": 12.43,
+    "contrast_primary_on_dark": 1.51
+  },
+  "typography": {
+    "display_family": "Space Grotesk, Inter, system-ui, sans-serif",
+    "heading_family": "Space Grotesk, Inter, system-ui, sans-serif",
+    "body_family": "Inter, system-ui, sans-serif",
+    "mono_family": "JetBrains Mono, Fira Code, monospace",
+    "font_license_note": "Typography family is recommended as a geometric sans-serif substitute (Space Grotesk / Inter, OFL-1.1); proprietary wordmark letterforms are preserved as vector outlines without assuming an unverified commercial font license.",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "line_heights": {
+      "tight": 1.15,
+      "snug": 1.3,
+      "normal": 1.5,
+      "relaxed": 1.65
+    },
+    "letter_spacing": {
+      "tight": "-0.025em",
+      "normal": "0em",
+      "wide": "0.04em"
+    }
+  },
+  "limitations": [
+    "Source logo arrived without an alpha channel; transparent PNG/WebP variants use color-distance alpha matting."
+  ]
+}

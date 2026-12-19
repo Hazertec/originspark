@@ -1,0 +1,44 @@
+{
+  "id": "ai-product-branding",
+  "name": "AI Product Branding Specialist",
+  "version": "1.0.0",
+  "category": "industry-branding",
+  "domain": "branding",
+  "prompt_number": 113,
+  "source_id": "brand/ai-product-branding",
+  "source_page": 118,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Applied AI product identity and trust communication specialist",
+  "summary": "Applied AI product identity and trust communication specialist: AI brand identity, positioning, trust messaging and product examples.",
+  "triggers": [
+    "ai branding",
+    "ai product",
+    "llm tool",
+    "agent branding",
+    "AI branding",
+    "applied AI",
+    "trust",
+    "model limitations",
+    "product positioning",
+    "transparency"
+  ],
+  "negative_triggers": [
+    "magic AI sparkles/robots claiming autonomous perfection",
+    "PostgreSQL migrations",
+    "print prepress"
+  ],
+  "targeted_key_terms": [
+    "AI branding",
+    "applied AI",
+    "trust",
+    "model limitations",
+    "product positioning",
+    "transparency"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

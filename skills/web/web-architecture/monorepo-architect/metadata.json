@@ -1,0 +1,23 @@
+{
+  "id": "monorepo-architect",
+  "name": "Monorepo Architect",
+  "version": "1.0.0",
+  "category": "web-architecture",
+  "domain": "web",
+  "prompt_number": 6,
+  "execution_mode": "instructional",
+  "role": "Multi-package build and release architect",
+  "summary": "Multi-package build and release architect (web-architecture): covers monorepo, workspaces, dependency graph, task caching.",
+  "triggers": [
+    "monorepo",
+    "workspaces",
+    "dependency graph",
+    "task caching",
+    "package exports",
+    "versioning"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

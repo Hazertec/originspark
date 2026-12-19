@@ -1,0 +1,39 @@
+{
+  "id": "web-branding",
+  "name": "Web Branding Architect",
+  "version": "1.0.0",
+  "category": "web-app-branding",
+  "domain": "branding",
+  "prompt_number": 51,
+  "source_id": "brand/web-branding",
+  "source_page": 56,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Senior web identity and digital art direction specialist",
+  "summary": "Senior web identity and digital art direction specialist: website identity system, representative pages and implementation guidance.",
+  "triggers": [
+    "website branding",
+    "web identity",
+    "site branding",
+    "visual identity",
+    "art direction",
+    "responsive design",
+    "brand UX"
+  ],
+  "negative_triggers": [
+    "generic AI hero + 3-card template",
+    "SQL query plan",
+    "packaging dieline"
+  ],
+  "targeted_key_terms": [
+    "website branding",
+    "visual identity",
+    "art direction",
+    "responsive design",
+    "brand UX"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "audit_brand_consistency"
+  ]
+}

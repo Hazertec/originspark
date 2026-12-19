@@ -1,0 +1,39 @@
+{
+  "id": "brand-psychology",
+  "name": "Brand Psychology Specialist",
+  "version": "1.0.0",
+  "category": "strategy",
+  "domain": "branding",
+  "prompt_number": 7,
+  "source_id": "brand/brand-psychology",
+  "source_page": 12,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Customer perception and behavioral research specialist",
+  "summary": "Customer perception and behavioral research specialist: perception analysis, design hypotheses and practical validation plan.",
+  "triggers": [
+    "brand psychology",
+    "perception",
+    "cognitive fluency",
+    "trust cues",
+    "consumer psychology",
+    "cognitive load",
+    "behavioral research"
+  ],
+  "negative_triggers": [
+    "dark-pattern countdown",
+    "API rate limiting",
+    "docker compose"
+  ],
+  "targeted_key_terms": [
+    "consumer psychology",
+    "perception",
+    "trust cues",
+    "cognitive load",
+    "behavioral research"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

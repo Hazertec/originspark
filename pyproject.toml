@@ -1,0 +1,117 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "origin-spark-mcp"
+version = "1.0.0"
+description = "Universal Brand Identity & Digital Asset Generation + Brand Quality Assurance MCP server and CLI by Hazer Tec."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Akash DV", email = "ceo@hazer.in" },
+  { name = "Hazer Tec.", email = "contact@hazer.in" }
+]
+keywords = [
+  "mcp",
+  "model-context-protocol",
+  "brand-identity",
+  "design-system",
+  "svg",
+  "lottie",
+  "brand-qa",
+  "originspark"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Software Development :: Build Tools"
+]
+dependencies = [
+  "defusedxml>=0.7.1",
+  "mcp>=1.25.0",
+  "numpy>=2.0.0",
+  "pillow>=11.0.0",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.7.0",
+  "reportlab>=4.2.5",
+  "starlette>=0.45.0",
+  "uvicorn>=0.34.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "bandit>=1.8.0",
+  "build>=1.2.2",
+  "httpx>=0.28.0",
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.25.0",
+  "ruff>=0.9.0",
+  "twine>=6.1.0"
+]
+
+[project.urls]
+Homepage = "https://originspark.hazer.in"
+Organization = "https://hazer.in"
+Repository = "https://github.com/Hazertec/originspark"
+Issues = "https://github.com/Hazertec/originspark/issues"
+
+[project.scripts]
+originspark-mcp = "originspark_mcp.cli:main"
+origin-spark-mcp = "originspark_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/originspark_mcp"]
+
+[tool.hatch.build.targets.wheel.shared-data]
+"skills" = "share/originspark_mcp/skills"
+"config" = "share/originspark_mcp/config"
+"assets" = "share/originspark_mcp/assets"
+"brand-source" = "share/originspark_mcp/brand-source"
+"integrations" = "share/originspark_mcp/integrations"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/skills",
+  "/config",
+  "/assets",
+  "/brand-source",
+  "/public",
+  "/docs",
+  "/integrations",
+  "/tests",
+  "/AGENTS.md",
+  "/README.md",
+  "/LICENSE",
+  "/pyproject.toml",
+  "/plugin.json",
+  "/mcp_config.json",
+  "/server.json"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "skills"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "S", "SIM"]
+ignore = ["S101", "E501"]
+
+[tool.bandit]
+exclude_dirs = ["tests", ".venv"]
+skips = ["B101"]

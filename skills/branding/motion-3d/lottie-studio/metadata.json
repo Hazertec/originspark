@@ -1,0 +1,43 @@
+{
+  "id": "lottie-studio",
+  "name": "Lottie Studio",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 68,
+  "source_id": "brand/lottie-studio",
+  "source_page": 73,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Lottie animation design and production specialist",
+  "summary": "Lottie animation design and production specialist: Lottie asset or production brief, poster, manifest and playback instructions.",
+  "triggers": [
+    "lottie",
+    "dotlottie",
+    ".lottie",
+    "lottie json",
+    "Lottie",
+    "dotLottie",
+    "vector animation",
+    "keyframes",
+    "player compatibility",
+    "asset optimization"
+  ],
+  "negative_triggers": [
+    "embedding 5MB raster sequences inside Lottie JSON",
+    "JWT auth",
+    "SEO backlinks"
+  ],
+  "targeted_key_terms": [
+    "Lottie",
+    "dotLottie",
+    "vector animation",
+    "keyframes",
+    "player compatibility",
+    "asset optimization"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "semantic-search-engineer",
+  "name": "Semantic Search Engineer",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 48,
+  "execution_mode": "instructional",
+  "role": "Meaning-based search and retrieval specialist",
+  "summary": "Meaning-based search and retrieval specialist (ai-web): covers semantic search, embeddings, hybrid retrieval, reranking.",
+  "triggers": [
+    "semantic search",
+    "embeddings",
+    "hybrid retrieval",
+    "reranking",
+    "relevance",
+    "index freshness"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

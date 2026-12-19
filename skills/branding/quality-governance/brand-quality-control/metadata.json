@@ -1,0 +1,41 @@
+{
+  "id": "brand-quality-control",
+  "name": "Brand Quality Control Gate",
+  "version": "1.0.0",
+  "category": "quality-governance",
+  "domain": "branding",
+  "prompt_number": 150,
+  "source_id": "brand/brand-quality-control",
+  "source_page": 155,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Independent final brand quality assurance director",
+  "summary": "Independent final brand quality assurance director: final quality matrix, defect ledger, release recommendation and evidence summary.",
+  "triggers": [
+    "quality control",
+    "final qa",
+    "release signoff",
+    "brand qa gate",
+    "brand QA",
+    "acceptance criteria",
+    "visual audit",
+    "asset validation",
+    "release readiness"
+  ],
+  "negative_triggers": [
+    "signing off on broken magic-byte formats or untested claims",
+    "database migrations"
+  ],
+  "targeted_key_terms": [
+    "brand QA",
+    "acceptance criteria",
+    "visual audit",
+    "asset validation",
+    "release readiness"
+  ],
+  "tools": [
+    "evaluate_brand_quality",
+    "validate_brand_assets",
+    "audit_brand_consistency"
+  ]
+}

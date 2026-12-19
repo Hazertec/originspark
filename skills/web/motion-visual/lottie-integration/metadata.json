@@ -1,0 +1,23 @@
+{
+  "id": "lottie-integration",
+  "name": "Lottie Integration",
+  "version": "1.0.0",
+  "category": "motion-visual",
+  "domain": "web",
+  "prompt_number": 55,
+  "execution_mode": "instructional",
+  "role": "Lottie and dotLottie web media specialist",
+  "summary": "Lottie and dotLottie web media specialist (motion-visual): covers Lottie, dotLottie, animation player, lazy loading.",
+  "triggers": [
+    "Lottie",
+    "dotLottie",
+    "animation player",
+    "lazy loading",
+    "vector animation",
+    "fallback"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

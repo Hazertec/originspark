@@ -1,0 +1,38 @@
+{
+  "id": "username-studio",
+  "name": "Username Studio",
+  "version": "1.0.0",
+  "category": "naming-identity",
+  "domain": "branding",
+  "prompt_number": 19,
+  "source_id": "brand/username-studio",
+  "source_page": 24,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Social handle and cross-platform naming specialist",
+  "summary": "Social handle and cross-platform naming specialist: handle shortlist, consistency map and dated availability report.",
+  "triggers": [
+    "username",
+    "social handle",
+    "handle consistency",
+    "org slug",
+    "naming consistency",
+    "discoverability",
+    "platform identity"
+  ],
+  "negative_triggers": [
+    "automated social signup",
+    "password storage",
+    "3D scene lighting"
+  ],
+  "targeted_key_terms": [
+    "social handle",
+    "username",
+    "naming consistency",
+    "discoverability",
+    "platform identity"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "wordmark-studio",
+  "name": "Wordmark Studio",
+  "version": "1.0.0",
+  "category": "logo-graphic-design",
+  "domain": "branding",
+  "prompt_number": 29,
+  "source_id": "brand/wordmark-studio",
+  "source_page": 34,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Typographic logo and wordmark designer",
+  "summary": "Typographic logo and wordmark designer: wordmark concepts, refined lettering, vector masters and usage rules.",
+  "triggers": [
+    "wordmark",
+    "logotype",
+    "typographic logo",
+    "kerning",
+    "optical correction",
+    "letterforms",
+    "vector"
+  ],
+  "negative_triggers": [
+    "unlicensed commercial font redistribution",
+    "REST pagination",
+    "glTF skinning"
+  ],
+  "targeted_key_terms": [
+    "wordmark",
+    "logotype",
+    "kerning",
+    "optical correction",
+    "letterforms",
+    "vector"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

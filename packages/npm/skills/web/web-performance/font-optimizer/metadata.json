@@ -1,0 +1,23 @@
+{
+  "id": "font-optimizer",
+  "name": "Font Optimizer",
+  "version": "1.0.0",
+  "category": "web-performance",
+  "domain": "web",
+  "prompt_number": 65,
+  "execution_mode": "instructional",
+  "role": "Web typography delivery specialist",
+  "summary": "Web typography delivery specialist (web-performance): covers WOFF2, font subsetting, font-display, variable fonts.",
+  "triggers": [
+    "WOFF2",
+    "font subsetting",
+    "font-display",
+    "variable fonts",
+    "fallback metrics",
+    "typography performance"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "cicd-engineer",
+  "name": "CI/CD Engineer",
+  "version": "1.0.0",
+  "category": "deployment-maintenance",
+  "domain": "web",
+  "prompt_number": 94,
+  "execution_mode": "instructional",
+  "role": "Continuous integration and release automation specialist",
+  "summary": "Continuous integration and release automation specialist (deployment-maintenance): covers GitHub Actions, CI/CD, build artifacts, protected environments.",
+  "triggers": [
+    "GitHub Actions",
+    "CI/CD",
+    "build artifacts",
+    "protected environments",
+    "trusted publishing"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

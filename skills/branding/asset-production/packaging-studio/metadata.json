@@ -1,0 +1,40 @@
+{
+  "id": "packaging-studio",
+  "name": "Packaging Studio",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 126,
+  "source_id": "brand/packaging-studio",
+  "source_page": 131,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Physical product packaging and brand production designer",
+  "summary": "Physical product packaging and brand production designer: packaging concept, dieline artwork, print specifications and proof notes.",
+  "triggers": [
+    "packaging",
+    "box design",
+    "dieline",
+    "product label",
+    "packaging design",
+    "label hierarchy",
+    "print production",
+    "shelf identity"
+  ],
+  "negative_triggers": [
+    "inventing regulatory certification stamps on packaging",
+    "browser testing",
+    "Lottie export"
+  ],
+  "targeted_key_terms": [
+    "packaging design",
+    "dieline",
+    "label hierarchy",
+    "print production",
+    "shelf identity"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "generate_brand_assets"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "founder-storytelling",
+  "name": "Founder Storytelling Specialist",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 81,
+  "source_id": "brand/founder-storytelling",
+  "source_page": 86,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Founder biography and authentic business storytelling specialist",
+  "summary": "Founder biography and authentic business storytelling specialist: founder biography, about-page narrative and fact ledger.",
+  "triggers": [
+    "founder story",
+    "founder bio",
+    "launch post",
+    "leadership narrative",
+    "biography",
+    "origin story",
+    "authentic narrative",
+    "fact checking"
+  ],
+  "negative_triggers": [
+    "invented garage/epiphany anecdotes or quotes",
+    "XSS filtering",
+    "print bleeds"
+  ],
+  "targeted_key_terms": [
+    "founder story",
+    "biography",
+    "origin story",
+    "authentic narrative",
+    "fact checking"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "abuse-prevention",
+  "name": "Abuse Prevention",
+  "version": "1.0.0",
+  "category": "web-security",
+  "domain": "web",
+  "prompt_number": 80,
+  "execution_mode": "instructional",
+  "role": "Application abuse resistance and rate-limit specialist",
+  "summary": "Application abuse resistance and rate-limit specialist (web-security): covers rate limiting, throttling, abuse prevention, quotas.",
+  "triggers": [
+    "rate limiting",
+    "throttling",
+    "abuse prevention",
+    "quotas",
+    "CAPTCHA alternatives",
+    "backpressure"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

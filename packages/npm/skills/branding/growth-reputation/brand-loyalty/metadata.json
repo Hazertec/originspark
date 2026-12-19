@@ -1,0 +1,38 @@
+{
+  "id": "brand-loyalty",
+  "name": "Brand Loyalty Strategist",
+  "version": "1.0.0",
+  "category": "growth-reputation",
+  "domain": "branding",
+  "prompt_number": 133,
+  "source_id": "brand/brand-loyalty",
+  "source_page": 138,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Customer retention and brand relationship strategist",
+  "summary": "Customer retention and brand relationship strategist: loyalty roadmap, lifecycle messaging and measurement plan.",
+  "triggers": [
+    "brand loyalty",
+    "retention",
+    "advocacy",
+    "customer loyalty",
+    "customer lifecycle",
+    "churn",
+    "relationship marketing"
+  ],
+  "negative_triggers": [
+    "roach-motel cancellation mazes or obscured points expiry",
+    "favicon ICO",
+    "CMYK inks"
+  ],
+  "targeted_key_terms": [
+    "brand loyalty",
+    "retention",
+    "customer lifecycle",
+    "churn",
+    "relationship marketing"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

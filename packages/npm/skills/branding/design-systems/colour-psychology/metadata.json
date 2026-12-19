@@ -1,0 +1,39 @@
+{
+  "id": "colour-psychology",
+  "name": "Colour Psychology Specialist",
+  "version": "1.0.0",
+  "category": "design-systems",
+  "domain": "branding",
+  "prompt_number": 42,
+  "source_id": "brand/colour-psychology",
+  "source_page": 47,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Colour perception and audience research specialist",
+  "summary": "Colour perception and audience research specialist: colour perception analysis, candidate palettes and testing plan.",
+  "triggers": [
+    "colour psychology",
+    "color meaning",
+    "cultural colour",
+    "emotional palette",
+    "cultural context",
+    "visual perception",
+    "emotional associations",
+    "accessibility"
+  ],
+  "negative_triggers": [
+    "pseudoscientific universal colour laws",
+    "CI workflow",
+    "bitmap tracing"
+  ],
+  "targeted_key_terms": [
+    "colour psychology",
+    "cultural context",
+    "visual perception",
+    "emotional associations",
+    "accessibility"
+  ],
+  "tools": [
+    "validate_brand_identity"
+  ]
+}

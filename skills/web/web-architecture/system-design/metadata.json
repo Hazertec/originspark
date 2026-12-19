@@ -1,0 +1,23 @@
+{
+  "id": "system-design",
+  "name": "System Design",
+  "version": "1.0.0",
+  "category": "web-architecture",
+  "domain": "web",
+  "prompt_number": 3,
+  "execution_mode": "instructional",
+  "role": "Distributed systems design specialist",
+  "summary": "Distributed systems design specialist (web-architecture): covers distributed systems, consistency, backpressure, idempotency.",
+  "triggers": [
+    "distributed systems",
+    "consistency",
+    "backpressure",
+    "idempotency",
+    "capacity",
+    "resilience"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

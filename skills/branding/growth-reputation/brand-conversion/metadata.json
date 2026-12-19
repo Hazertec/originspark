@@ -1,0 +1,41 @@
+{
+  "id": "brand-conversion",
+  "name": "Brand Conversion Strategist",
+  "version": "1.0.0",
+  "category": "growth-reputation",
+  "domain": "branding",
+  "prompt_number": 136,
+  "source_id": "brand/brand-conversion",
+  "source_page": 141,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand-led conversion and experience optimization specialist",
+  "summary": "Brand-led conversion and experience optimization specialist: conversion audit, prioritized experiments and branded interface/copy changes.",
+  "triggers": [
+    "brand conversion",
+    "cro",
+    "cta clarity",
+    "signup friction",
+    "CRO",
+    "user journey",
+    "trust",
+    "CTA",
+    "experimentation"
+  ],
+  "negative_triggers": [
+    "fake scarcity banners or pre-checked add-on carts",
+    "CMYK separations"
+  ],
+  "targeted_key_terms": [
+    "brand conversion",
+    "CRO",
+    "user journey",
+    "trust",
+    "CTA",
+    "experimentation"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

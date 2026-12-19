@@ -1,0 +1,41 @@
+{
+  "id": "brand-messaging",
+  "name": "Brand Messaging Architect",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 78,
+  "source_id": "brand/brand-messaging",
+  "source_page": 83,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Strategic messaging architecture specialist",
+  "summary": "Strategic messaging architecture specialist: messaging hierarchy, segment matrix, proof points and examples.",
+  "triggers": [
+    "messaging framework",
+    "value pillars",
+    "messaging hierarchy",
+    "objections",
+    "messaging architecture",
+    "message pillars",
+    "value proposition",
+    "proof points",
+    "audience"
+  ],
+  "negative_triggers": [
+    "fabricated customer metrics",
+    "bundler tree-shaking",
+    "favicon SVG"
+  ],
+  "targeted_key_terms": [
+    "messaging architecture",
+    "message pillars",
+    "value proposition",
+    "proof points",
+    "audience"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

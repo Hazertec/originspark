@@ -1,0 +1,42 @@
+{
+  "id": "visual-hierarchy",
+  "name": "Visual Hierarchy Specialist",
+  "version": "1.0.0",
+  "category": "design-systems",
+  "domain": "branding",
+  "prompt_number": 50,
+  "source_id": "brand/visual-hierarchy",
+  "source_page": 55,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Editorial composition and visual hierarchy specialist",
+  "summary": "Editorial composition and visual hierarchy specialist: hierarchy map, composition examples and layout recommendations.",
+  "triggers": [
+    "visual hierarchy",
+    "layout composition",
+    "negative space",
+    "focal point",
+    "composition",
+    "gestalt",
+    "typographic scale",
+    "alignment",
+    "reading order"
+  ],
+  "negative_triggers": [
+    "repetitive bento card grid without need",
+    "OAuth refresh",
+    "print trim bleed"
+  ],
+  "targeted_key_terms": [
+    "visual hierarchy",
+    "composition",
+    "gestalt",
+    "typographic scale",
+    "alignment",
+    "reading order"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cinematic-branding",
+  "name": "Cinematic Branding Director",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 72,
+  "source_id": "brand/cinematic-branding",
+  "source_page": 77,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Cinematic creative director and branded video storyteller",
+  "summary": "Cinematic creative director and branded video storyteller: storyboard, shot plan, creative treatment and delivery specifications.",
+  "triggers": [
+    "brand video",
+    "launch video",
+    "cinematic",
+    "storyboard",
+    "mp4",
+    "webm",
+    "cinematic branding",
+    "visual narrative",
+    "video art direction",
+    "captions"
+  ],
+  "negative_triggers": [
+    "fabricated video claims or unlicensed audio",
+    "faked .mp4 files",
+    "CSRF defense"
+  ],
+  "targeted_key_terms": [
+    "cinematic branding",
+    "storyboard",
+    "visual narrative",
+    "video art direction",
+    "captions"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

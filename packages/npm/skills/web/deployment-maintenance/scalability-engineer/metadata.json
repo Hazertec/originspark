@@ -1,0 +1,23 @@
+{
+  "id": "scalability-engineer",
+  "name": "Scalability Engineer",
+  "version": "1.0.0",
+  "category": "deployment-maintenance",
+  "domain": "web",
+  "prompt_number": 99,
+  "execution_mode": "instructional",
+  "role": "Capacity planning and scalable systems engineer",
+  "summary": "Capacity planning and scalable systems engineer (deployment-maintenance): covers capacity planning, autoscaling, load balancing, partitioning.",
+  "triggers": [
+    "capacity planning",
+    "autoscaling",
+    "load balancing",
+    "partitioning",
+    "backpressure",
+    "throughput"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mascot-studio",
+  "name": "Mascot Studio",
+  "version": "1.0.0",
+  "category": "logo-graphic-design",
+  "domain": "branding",
+  "prompt_number": 38,
+  "source_id": "brand/mascot-studio",
+  "source_page": 43,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Brand character and mascot design specialist",
+  "summary": "Brand character and mascot design specialist: original mascot concept, character sheet, expressions and asset plan.",
+  "triggers": [
+    "mascot",
+    "brand character",
+    "character design",
+    "mascot design",
+    "character sheet",
+    "silhouette",
+    "expression",
+    "character rig",
+    "brand personality"
+  ],
+  "negative_triggers": [
+    "generic AI robot mascot",
+    "fabricated .riv rig without tooling",
+    "database replication"
+  ],
+  "targeted_key_terms": [
+    "mascot design",
+    "character sheet",
+    "silhouette",
+    "expression",
+    "character rig",
+    "brand personality"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "recommend_brand_strategy"
+  ]
+}

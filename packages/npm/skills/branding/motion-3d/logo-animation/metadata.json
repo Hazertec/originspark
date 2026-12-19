@@ -1,0 +1,42 @@
+{
+  "id": "logo-animation",
+  "name": "Logo Animation Designer",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 67,
+  "source_id": "brand/logo-animation",
+  "source_page": 72,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Animated identity and logo motion designer",
+  "summary": "Animated identity and logo motion designer: logo reveal storyboard, verified animation assets where possible and fallbacks.",
+  "triggers": [
+    "logo animation",
+    "animated logo",
+    "logo reveal",
+    "loading spinner",
+    "motion identity",
+    "vector animation",
+    "keyframes",
+    "transparency",
+    "fallback"
+  ],
+  "negative_triggers": [
+    "fake .riv or .mp4 binary blobs",
+    "API rate limiting",
+    "SQL tuning"
+  ],
+  "targeted_key_terms": [
+    "logo reveal",
+    "motion identity",
+    "vector animation",
+    "keyframes",
+    "transparency",
+    "fallback"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

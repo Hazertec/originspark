@@ -1,0 +1,25 @@
+{
+  "id": "mcp-integration",
+  "name": "MCP Integration",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 50,
+  "execution_mode": "instructional",
+  "role": "Model Context Protocol integration engineer",
+  "summary": "Model Context Protocol integration engineer (ai-web): covers MCP, tool discovery, resources, prompts.",
+  "triggers": [
+    "MCP",
+    "tool discovery",
+    "resources",
+    "prompts",
+    "stdio",
+    "Streamable HTTP",
+    "JSON-RPC"
+  ],
+  "tools": [
+    "list_web_skills",
+    "get_web_prompt",
+    "list_skills"
+  ]
+}

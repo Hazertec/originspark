@@ -1,0 +1,23 @@
+{
+  "id": "rag-engineer",
+  "name": "RAG Engineer",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 44,
+  "execution_mode": "instructional",
+  "role": "Retrieval-augmented generation and knowledge engineer",
+  "summary": "Retrieval-augmented generation and knowledge engineer (ai-web): covers RAG, embeddings, hybrid search, reranking.",
+  "triggers": [
+    "RAG",
+    "embeddings",
+    "hybrid search",
+    "reranking",
+    "provenance",
+    "retrieval evaluation"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

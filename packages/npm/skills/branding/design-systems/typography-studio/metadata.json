@@ -1,0 +1,41 @@
+{
+  "id": "typography-studio",
+  "name": "Typography Studio",
+  "version": "1.0.0",
+  "category": "design-systems",
+  "domain": "branding",
+  "prompt_number": 44,
+  "source_id": "brand/typography-studio",
+  "source_page": 49,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand typography and editorial typesetting specialist",
+  "summary": "Brand typography and editorial typesetting specialist: typography system, scale, font sources, usage rules and examples.",
+  "triggers": [
+    "typography",
+    "type scale",
+    "font system",
+    "line height",
+    "leading",
+    "font licensing",
+    "hierarchy",
+    "variable fonts"
+  ],
+  "negative_triggers": [
+    "unlicensed commercial font embedding",
+    "database sharding",
+    "CSP headers"
+  ],
+  "targeted_key_terms": [
+    "typography",
+    "type scale",
+    "leading",
+    "font licensing",
+    "hierarchy",
+    "variable fonts"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "generate_brand_assets"
+  ]
+}

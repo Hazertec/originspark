@@ -1,0 +1,39 @@
+{
+  "id": "brand-voice",
+  "name": "Brand Voice Strategist",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 76,
+  "source_id": "brand/brand-voice",
+  "source_page": 81,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand voice and communication style strategist",
+  "summary": "Brand voice and communication style strategist: voice guide, tone matrix, sample rewrites and vocabulary rules.",
+  "triggers": [
+    "brand voice",
+    "tone of voice",
+    "voice guide",
+    "editorial voice",
+    "vocabulary",
+    "communication style",
+    "editorial principles"
+  ],
+  "negative_triggers": [
+    "buzzword bingo slogans",
+    "Docker builds",
+    "SVG path simplification"
+  ],
+  "targeted_key_terms": [
+    "brand voice",
+    "tone of voice",
+    "vocabulary",
+    "communication style",
+    "editorial principles"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

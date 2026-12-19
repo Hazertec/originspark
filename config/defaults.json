@@ -1,0 +1,58 @@
+{
+  "plugin": {
+    "name": "origin-spark-mcp",
+    "displayName": "OriginSpark-MCP",
+    "version": "1.0.0",
+    "vendor": "Hazer Tec.",
+    "founder": "Akash DV",
+    "license": "MIT",
+    "homepage": "https://originspark.hazer.in",
+    "organizationUrl": "https://hazer.in",
+    "repository": "https://github.com/Hazertec/originspark"
+  },
+  "server": {
+    "transport": "stdio",
+    "host": "127.0.0.1",
+    "port": 8765,
+    "path": "/mcp",
+    "logLevel": "INFO"
+  },
+  "security": {
+    "maxUploadBytes": 26214400,
+    "allowedExtensions": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".webp",
+      ".avif",
+      ".svg",
+      ".ico",
+      ".icns",
+      ".pdf"
+    ],
+    "enforcePathConfinement": true,
+    "sanitizeSvg": true
+  },
+  "budgets": {
+    "svgSymbol": 10240,
+    "svgHorizontalLogo": 20480,
+    "svgFavicon": 5120,
+    "heroBannerWebp": 204800,
+    "mobileHeroBannerWebp": 102400,
+    "dotLottie": 30720,
+    "lottieJson": 65536,
+    "ogBannerPng": 524288,
+    "guidelinesPdf": 10485760
+  },
+  "quality": {
+    "wcagMinimumContrastAA": 4.5,
+    "wcagLargeTextMinimumContrastAA": 3.0,
+    "antiGenericPolicy": true,
+    "rejectRasterInSvg": true
+  },
+  "workspace": {
+    "defaultOutputSubdir": ".originspark/jobs",
+    "publicBrandDir": "public/brand",
+    "sourceBrandDir": "brand-source"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "web-originality-audit",
+  "name": "Web Originality Audit",
+  "version": "1.0.0",
+  "category": "specialized-web",
+  "domain": "web",
+  "prompt_number": 112,
+  "execution_mode": "instructional",
+  "role": "Independent web design and engineering originality reviewer",
+  "summary": "Independent web design and engineering originality reviewer (specialized-web): covers design originality, design critique, code quality, template audit.",
+  "triggers": [
+    "design originality",
+    "design critique",
+    "code quality",
+    "template audit",
+    "brand specificity"
+  ],
+  "tools": [
+    "validate_brand_identity",
+    "evaluate_brand_quality"
+  ]
+}

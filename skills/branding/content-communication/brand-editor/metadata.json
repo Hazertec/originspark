@@ -1,0 +1,40 @@
+{
+  "id": "brand-editor",
+  "name": "Brand Editor",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 79,
+  "source_id": "brand/brand-editor",
+  "source_page": 84,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Senior brand editor and factual accuracy reviewer",
+  "summary": "Senior brand editor and factual accuracy reviewer: edited copy, change notes, fact-check ledger and open queries.",
+  "triggers": [
+    "copy editing",
+    "brand editor",
+    "proofread",
+    "tighten copy",
+    "brand editing",
+    "proofreading",
+    "fact checking",
+    "style guide",
+    "readability"
+  ],
+  "negative_triggers": [
+    "silently inventing missing citation dates",
+    "Redis clusters",
+    "SVG gradients"
+  ],
+  "targeted_key_terms": [
+    "brand editing",
+    "proofreading",
+    "fact checking",
+    "style guide",
+    "readability"
+  ],
+  "tools": [
+    "validate_brand_identity"
+  ]
+}

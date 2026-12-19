@@ -1,0 +1,23 @@
+{
+  "id": "admin-panel-engineer",
+  "name": "Admin Panel Engineer",
+  "version": "1.0.0",
+  "category": "website-features",
+  "domain": "web",
+  "prompt_number": 31,
+  "execution_mode": "instructional",
+  "role": "Administrative product and secure control-plane engineer",
+  "summary": "Administrative product and secure control-plane engineer (website-features): covers admin panel, RBAC, CMS controls, secret rotation.",
+  "triggers": [
+    "admin panel",
+    "RBAC",
+    "CMS controls",
+    "secret rotation",
+    "audit log",
+    "privacy"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BrandStudioOutput",
+  "type": "object",
+  "required": [
+    "job_id",
+    "job_root",
+    "public_brand_dir",
+    "brand_source_dir",
+    "guidelines_pdf",
+    "asset_manifest",
+    "total_public_files",
+    "spec"
+  ],
+  "properties": {
+    "job_id": { "type": "string" },
+    "job_root": { "type": "string" },
+    "public_brand_dir": { "type": "string" },
+    "brand_source_dir": { "type": "string" },
+    "guidelines_pdf": { "type": "string" },
+    "asset_manifest": { "type": "string" },
+    "total_public_files": { "type": "integer", "minimum": 1 },
+    "spec": { "type": "object" },
+    "zip_archive": { "type": ["object", "null"] },
+    "disclosures": { "type": "array", "items": { "type": "string" } }
+  }
+}

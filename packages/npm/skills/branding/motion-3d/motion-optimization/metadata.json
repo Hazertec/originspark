@@ -1,0 +1,40 @@
+{
+  "id": "motion-optimization",
+  "name": "Motion Optimization Engineer",
+  "version": "1.0.0",
+  "category": "motion-3d",
+  "domain": "branding",
+  "prompt_number": 75,
+  "source_id": "brand/motion-optimization",
+  "source_page": 80,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Web animation performance and accessibility specialist",
+  "summary": "Web animation performance and accessibility specialist: motion optimizations, measured comparison and fallback behavior.",
+  "triggers": [
+    "optimize lottie",
+    "motion performance",
+    "animation budget",
+    "reduced motion",
+    "animation optimization",
+    "compositor",
+    "frame pacing",
+    "asset size"
+  ],
+  "negative_triggers": [
+    "animating layout-thrashing top/left/width properties",
+    "SQL backups",
+    "print bleed"
+  ],
+  "targeted_key_terms": [
+    "animation optimization",
+    "compositor",
+    "frame pacing",
+    "reduced motion",
+    "asset size"
+  ],
+  "tools": [
+    "validate_brand_assets",
+    "evaluate_brand_quality"
+  ]
+}

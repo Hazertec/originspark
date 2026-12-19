@@ -1,0 +1,23 @@
+{
+  "id": "web-maintenance",
+  "name": "Web Maintenance",
+  "version": "1.0.0",
+  "category": "deployment-maintenance",
+  "domain": "web",
+  "prompt_number": 100,
+  "execution_mode": "instructional",
+  "role": "Website lifecycle and reliability maintenance specialist",
+  "summary": "Website lifecycle and reliability maintenance specialist (deployment-maintenance): covers website maintenance, patch management, link audit, uptime.",
+  "triggers": [
+    "website maintenance",
+    "patch management",
+    "link audit",
+    "uptime",
+    "monitoring",
+    "release notes"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

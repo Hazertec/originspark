@@ -1,0 +1,38 @@
+{
+  "id": "brand-localization",
+  "name": "Brand Localization Specialist",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 83,
+  "source_id": "brand/brand-localization",
+  "source_page": 88,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Localization and cross-cultural brand communication specialist",
+  "summary": "Localization and cross-cultural brand communication specialist: localized content, terminology glossary, cultural notes and review register.",
+  "triggers": [
+    "localization",
+    "transcreation",
+    "multilingual brand",
+    "regional adaptation",
+    "cultural adaptation",
+    "terminology",
+    "multilingual branding"
+  ],
+  "negative_triggers": [
+    "unreviewed machine translation of legal terms",
+    "Kubernetes probes",
+    "SVG filters"
+  ],
+  "targeted_key_terms": [
+    "localization",
+    "transcreation",
+    "cultural adaptation",
+    "terminology",
+    "multilingual branding"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

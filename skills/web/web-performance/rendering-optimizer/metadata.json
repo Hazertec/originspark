@@ -1,0 +1,23 @@
+{
+  "id": "rendering-optimizer",
+  "name": "Rendering Optimizer",
+  "version": "1.0.0",
+  "category": "web-performance",
+  "domain": "web",
+  "prompt_number": 69,
+  "execution_mode": "instructional",
+  "role": "Browser rendering and runtime efficiency specialist",
+  "summary": "Browser rendering and runtime efficiency specialist (web-performance): covers browser rendering, hydration, long tasks, virtualization.",
+  "triggers": [
+    "browser rendering",
+    "hydration",
+    "long tasks",
+    "virtualization",
+    "layout thrashing",
+    "main thread"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "banner-studio",
+  "name": "Banner Studio",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 122,
+  "source_id": "brand/banner-studio",
+  "source_page": 127,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Website and promotional banner art director",
+  "summary": "Website and promotional banner art director: banner family, responsive variants, asset exports and usage notes.",
+  "triggers": [
+    "banner",
+    "hero banner",
+    "og image",
+    "social preview banner",
+    "banner design",
+    "hero image",
+    "responsive crops",
+    "safe zone",
+    "WebP",
+    "promotional visual"
+  ],
+  "negative_triggers": [
+    "squashing a 16:9 hero into a mobile square without recomposition",
+    "SQL tuning"
+  ],
+  "targeted_key_terms": [
+    "banner design",
+    "hero image",
+    "responsive crops",
+    "safe zone",
+    "WebP",
+    "promotional visual"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "payment-engineer",
+  "name": "Payment Engineer",
+  "version": "1.0.0",
+  "category": "website-features",
+  "domain": "web",
+  "prompt_number": 35,
+  "execution_mode": "instructional",
+  "role": "Payment integration and transaction integrity specialist",
+  "summary": "Payment integration and transaction integrity specialist (website-features): covers payment gateway, webhook signature, idempotency, reconciliation.",
+  "triggers": [
+    "payment gateway",
+    "webhook signature",
+    "idempotency",
+    "reconciliation",
+    "checkout",
+    "PCI scope"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

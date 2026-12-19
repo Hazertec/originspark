@@ -1,0 +1,15 @@
+{
+  "name": "origin-spark-mcp",
+  "version": "1.0.0",
+  "description": "Universal Brand Identity & Digital Asset Generation + Brand Quality Assurance MCP plugin by Hazer Tec.",
+  "author": {
+    "name": "Akash DV",
+    "email": "ceo@hazer.in",
+    "url": "https://hazer.in"
+  },
+  "homepage": "https://originspark.hazer.in",
+  "repository": "https://github.com/Hazertec/originspark",
+  "license": "MIT",
+  "skills": "./skills",
+  "mcpServers": "../.mcp.json"
+}

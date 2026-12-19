@@ -1,0 +1,41 @@
+{
+  "id": "saas-branding",
+  "name": "SaaS Branding Architect",
+  "version": "1.0.0",
+  "category": "web-app-branding",
+  "domain": "branding",
+  "prompt_number": 56,
+  "source_id": "brand/saas-branding",
+  "source_page": 61,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Software product brand and SaaS experience designer",
+  "summary": "Software product brand and SaaS experience designer: SaaS identity system, website and app examples, messaging rules.",
+  "triggers": [
+    "saas branding",
+    "software branding",
+    "b2b saas",
+    "developer tool branding",
+    "SaaS branding",
+    "product UX",
+    "positioning",
+    "interface identity",
+    "onboarding"
+  ],
+  "negative_triggers": [
+    "glassmorphic fake product mockups",
+    "print substrates",
+    "audio normalization"
+  ],
+  "targeted_key_terms": [
+    "SaaS branding",
+    "product UX",
+    "positioning",
+    "interface identity",
+    "onboarding"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "recommend_brand_strategy"
+  ]
+}

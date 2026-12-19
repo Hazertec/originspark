@@ -1,0 +1,23 @@
+{
+  "id": "agent-integration",
+  "name": "Agent Integration",
+  "version": "1.0.0",
+  "category": "ai-web",
+  "domain": "web",
+  "prompt_number": 42,
+  "execution_mode": "instructional",
+  "role": "Tool-using AI agent integration specialist",
+  "summary": "Tool-using AI agent integration specialist (ai-web): covers agentic AI, tool calling, state machine, orchestration.",
+  "triggers": [
+    "agentic AI",
+    "tool calling",
+    "state machine",
+    "orchestration",
+    "least privilege",
+    "approval"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

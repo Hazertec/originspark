@@ -1,0 +1,43 @@
+{
+  "id": "brand-copywriting",
+  "name": "Brand Copywriter",
+  "version": "1.0.0",
+  "category": "content-communication",
+  "domain": "branding",
+  "prompt_number": 77,
+  "source_id": "brand/brand-copywriting",
+  "source_page": 82,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Senior commercial brand copywriter",
+  "summary": "Senior commercial brand copywriter: original brand copy, headline options, CTA variants and claim notes.",
+  "triggers": [
+    "brand copy",
+    "copywriting",
+    "hero copy",
+    "cta copy",
+    "brand copywriting",
+    "benefit-led copy",
+    "headline",
+    "CTA",
+    "value proposition",
+    "claim verification"
+  ],
+  "negative_triggers": [
+    "AI cliché hype phrases",
+    "TLS handshake tuning",
+    "app icon mask"
+  ],
+  "targeted_key_terms": [
+    "brand copywriting",
+    "benefit-led copy",
+    "headline",
+    "CTA",
+    "value proposition",
+    "claim verification"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

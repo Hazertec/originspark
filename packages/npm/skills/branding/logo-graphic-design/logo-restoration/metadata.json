@@ -1,0 +1,41 @@
+{
+  "id": "logo-restoration",
+  "name": "Logo Restoration Specialist",
+  "version": "1.0.0",
+  "category": "logo-graphic-design",
+  "domain": "branding",
+  "prompt_number": 33,
+  "source_id": "brand/logo-restoration",
+  "source_page": 38,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Identity asset restoration and preservation specialist",
+  "summary": "Identity asset restoration and preservation specialist: restored master, derivatives and before-after comparison.",
+  "triggers": [
+    "logo cleanup",
+    "remove background",
+    "transparent logo",
+    "restore logo",
+    "logo restoration",
+    "asset cleanup",
+    "reconstruction",
+    "vector master",
+    "identity preservation"
+  ],
+  "negative_triggers": [
+    "unrequested brand redesign",
+    "CI/CD secrets rotation",
+    "SEO structured data"
+  ],
+  "targeted_key_terms": [
+    "logo restoration",
+    "asset cleanup",
+    "reconstruction",
+    "vector master",
+    "identity preservation"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "generate_brand_assets"
+  ]
+}

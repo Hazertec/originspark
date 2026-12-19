@@ -1,0 +1,41 @@
+{
+  "id": "dashboard-branding",
+  "name": "Dashboard Branding Designer",
+  "version": "1.0.0",
+  "category": "web-app-branding",
+  "domain": "branding",
+  "prompt_number": 53,
+  "source_id": "brand/dashboard-branding",
+  "source_page": 58,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Data interface designer and dashboard art director",
+  "summary": "Data interface designer and dashboard art director: dashboard identity, visualization rules, layouts and state specifications.",
+  "triggers": [
+    "dashboard branding",
+    "admin ui",
+    "data viz palette",
+    "analytics branding",
+    "dashboard design",
+    "data visualization",
+    "information density",
+    "semantic colour",
+    "responsive tables"
+  ],
+  "negative_triggers": [
+    "fabricated dashboard metrics",
+    "packaging die cuts",
+    "audio logos"
+  ],
+  "targeted_key_terms": [
+    "dashboard design",
+    "data visualization",
+    "information density",
+    "semantic colour",
+    "responsive tables"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_identity"
+  ]
+}

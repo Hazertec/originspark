@@ -1,0 +1,40 @@
+{
+  "id": "brand-auditor",
+  "name": "Brand Auditor",
+  "version": "1.0.0",
+  "category": "quality-governance",
+  "domain": "branding",
+  "prompt_number": 141,
+  "source_id": "brand/brand-auditor",
+  "source_page": 146,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Independent senior brand quality and strategy auditor",
+  "summary": "Independent senior brand quality and strategy auditor: comprehensive brand audit, severity matrix and prioritized remediation roadmap.",
+  "triggers": [
+    "brand audit",
+    "full brand audit",
+    "audit brand",
+    "visual identity",
+    "brand consistency",
+    "content quality",
+    "governance"
+  ],
+  "negative_triggers": [
+    "fabricating arbitrary 98/100 brand health scores",
+    "database migrations",
+    "DNS changes"
+  ],
+  "targeted_key_terms": [
+    "brand audit",
+    "visual identity",
+    "brand consistency",
+    "content quality",
+    "governance"
+  ],
+  "tools": [
+    "evaluate_brand_quality",
+    "audit_brand_consistency",
+    "validate_brand_assets"
+  ]
+}

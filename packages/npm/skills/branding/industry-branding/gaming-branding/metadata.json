@@ -1,0 +1,41 @@
+{
+  "id": "gaming-branding",
+  "name": "Gaming Branding Specialist",
+  "version": "1.0.0",
+  "category": "industry-branding",
+  "domain": "branding",
+  "prompt_number": 117,
+  "source_id": "brand/gaming-branding",
+  "source_page": 122,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Original game and gaming studio identity designer",
+  "summary": "Original game and gaming studio identity designer: original game identity, store asset plan, UI direction and community style.",
+  "triggers": [
+    "gaming brand",
+    "game studio",
+    "esports",
+    "steam capsule",
+    "gaming branding",
+    "game identity",
+    "key art",
+    "store capsule",
+    "UI readability"
+  ],
+  "negative_triggers": [
+    "copying copyrighted AAA game logos or mascots",
+    "medical compliance",
+    "CRM pipeline"
+  ],
+  "targeted_key_terms": [
+    "gaming branding",
+    "game identity",
+    "key art",
+    "store capsule",
+    "UI readability"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "generate_brand_assets"
+  ]
+}

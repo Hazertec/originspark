@@ -1,0 +1,23 @@
+{
+  "id": "rive-integration",
+  "name": "Rive Integration",
+  "version": "1.0.0",
+  "category": "motion-visual",
+  "domain": "web",
+  "prompt_number": 56,
+  "execution_mode": "instructional",
+  "role": "Interactive Rive state machine integration specialist",
+  "summary": "Interactive Rive state machine integration specialist (motion-visual): covers Rive, state machine, artboard, canvas.",
+  "triggers": [
+    "Rive",
+    "state machine",
+    "artboard",
+    "canvas",
+    "event mapping",
+    "resource cleanup"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

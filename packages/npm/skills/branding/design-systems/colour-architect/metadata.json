@@ -1,0 +1,44 @@
+{
+  "id": "colour-architect",
+  "name": "Colour Architect",
+  "version": "1.0.0",
+  "category": "design-systems",
+  "domain": "branding",
+  "prompt_number": 41,
+  "source_id": "brand/colour-architect",
+  "source_page": 46,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Brand colour system and visual token specialist",
+  "summary": "Brand colour system and visual token specialist: colour system, token values, contrast matrix and usage examples.",
+  "triggers": [
+    "colour system",
+    "color palette",
+    "brand colors",
+    "surface tokens",
+    "colour palette",
+    "semantic colour",
+    "design tokens",
+    "contrast",
+    "RGB",
+    "CMYK"
+  ],
+  "negative_triggers": [
+    "hardcoded generic purple-blue AI palette",
+    "ORM migrations",
+    "video encoding"
+  ],
+  "targeted_key_terms": [
+    "colour palette",
+    "semantic colour",
+    "design tokens",
+    "contrast",
+    "RGB",
+    "CMYK"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "validate_brand_identity",
+    "generate_brand_assets"
+  ]
+}

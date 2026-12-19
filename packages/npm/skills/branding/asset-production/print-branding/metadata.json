@@ -1,0 +1,43 @@
+{
+  "id": "print-branding",
+  "name": "Print Branding Specialist",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 125,
+  "source_id": "brand/print-branding",
+  "source_page": 130,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Print identity designer and prepress production specialist",
+  "summary": "Print identity designer and prepress production specialist: print-ready files, production specifications and proof checklist.",
+  "triggers": [
+    "print branding",
+    "print pdf",
+    "bleed",
+    "cmyk",
+    "prepress",
+    "print design",
+    "CMYK",
+    "trim",
+    "PDF",
+    "proofing"
+  ],
+  "negative_triggers": [
+    "72 DPI web PNG sent as print master without disclosure",
+    "REST API design"
+  ],
+  "targeted_key_terms": [
+    "print design",
+    "prepress",
+    "CMYK",
+    "bleed",
+    "trim",
+    "PDF",
+    "proofing"
+  ],
+  "tools": [
+    "generate_brand_assets",
+    "validate_brand_assets"
+  ]
+}

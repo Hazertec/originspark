@@ -1,0 +1,38 @@
+{
+  "id": "interface-personality",
+  "name": "Interface Personality Designer",
+  "version": "1.0.0",
+  "category": "web-app-branding",
+  "domain": "branding",
+  "prompt_number": 60,
+  "source_id": "brand/interface-personality",
+  "source_page": 65,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Interaction identity and digital product character designer",
+  "summary": "Interaction identity and digital product character designer: interface character rules, interaction examples and state copy.",
+  "triggers": [
+    "interface personality",
+    "ui character",
+    "brand feel",
+    "interaction identity",
+    "microcopy",
+    "visual grammar",
+    "motion"
+  ],
+  "negative_triggers": [
+    "sarcastic error messages or joke loading screens",
+    "DNS MX records",
+    "CMYK inks"
+  ],
+  "targeted_key_terms": [
+    "interface personality",
+    "interaction identity",
+    "microcopy",
+    "visual grammar",
+    "motion"
+  ],
+  "tools": [
+    "create_brand_brief"
+  ]
+}

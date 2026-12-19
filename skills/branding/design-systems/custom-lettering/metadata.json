@@ -1,0 +1,41 @@
+{
+  "id": "custom-lettering",
+  "name": "Custom Lettering Designer",
+  "version": "1.0.0",
+  "category": "design-systems",
+  "domain": "branding",
+  "prompt_number": 46,
+  "source_id": "brand/custom-lettering",
+  "source_page": 51,
+  "execution_mode": "instructional",
+  "execution_mechanism": "host-only specialist prompt + shared context validation",
+  "role": "Custom letterform and lettering artist",
+  "summary": "Custom letterform and lettering artist: custom lettering artwork, vector masters and usage specifications.",
+  "triggers": [
+    "custom lettering",
+    "bespoke wordmark",
+    "optical kerning",
+    "ligature",
+    "letterform",
+    "typographic logo",
+    "kerning",
+    "Bézier",
+    "vector art"
+  ],
+  "negative_triggers": [
+    "proprietary font piracy",
+    "Docker build",
+    "API rate limits"
+  ],
+  "targeted_key_terms": [
+    "custom lettering",
+    "letterform",
+    "typographic logo",
+    "kerning",
+    "Bézier",
+    "vector art"
+  ],
+  "tools": [
+    "analyze_brand_assets"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "backend-engineer",
+  "name": "Backend Engineer",
+  "version": "1.0.0",
+  "category": "backend-api",
+  "domain": "web",
+  "prompt_number": 21,
+  "execution_mode": "instructional",
+  "role": "Senior server-side application engineer",
+  "summary": "Senior server-side application engineer (backend-api): covers backend, service layer, transactions, validation.",
+  "triggers": [
+    "backend",
+    "service layer",
+    "transactions",
+    "validation",
+    "authorization",
+    "observability"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

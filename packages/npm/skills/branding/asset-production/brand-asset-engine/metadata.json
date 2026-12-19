@@ -1,0 +1,46 @@
+{
+  "id": "brand-asset-engine",
+  "name": "Brand Asset Engine",
+  "version": "1.0.0",
+  "category": "asset-production",
+  "domain": "branding",
+  "prompt_number": 121,
+  "source_id": "brand/brand-asset-engine",
+  "source_page": 126,
+  "execution_mode": "executable",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Multi-format brand asset production and pipeline specialist",
+  "summary": "Multi-format brand asset production and pipeline specialist: production asset library, manifest, contact sheet and usage notes.",
+  "triggers": [
+    "generate brand assets",
+    "full asset pipeline",
+    "brand kit",
+    "export all",
+    "brand assets",
+    "SVG",
+    "PNG",
+    "WebP",
+    "AVIF",
+    "ICO",
+    "asset manifest"
+  ],
+  "negative_triggers": [
+    "renaming PNG bytes as .ico or .webp",
+    "replacing uploaded mark with random artwork"
+  ],
+  "targeted_key_terms": [
+    "brand assets",
+    "SVG",
+    "PNG",
+    "WebP",
+    "AVIF",
+    "ICO",
+    "asset manifest"
+  ],
+  "tools": [
+    "analyze_brand_assets",
+    "generate_brand_assets",
+    "package_brand_assets",
+    "validate_brand_assets"
+  ]
+}

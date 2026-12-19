@@ -1,0 +1,23 @@
+{
+  "id": "interaction-design",
+  "name": "Interaction Design",
+  "version": "1.0.0",
+  "category": "frontend-uiux",
+  "domain": "web",
+  "prompt_number": 18,
+  "execution_mode": "instructional",
+  "role": "Senior interaction design specialist",
+  "summary": "Senior interaction design specialist (frontend-uiux): covers interaction design, affordance, feedback, state machine.",
+  "triggers": [
+    "interaction design",
+    "affordance",
+    "feedback",
+    "state machine",
+    "focus management",
+    "usability"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}

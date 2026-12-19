@@ -1,0 +1,40 @@
+{
+  "id": "brand-positioning",
+  "name": "Brand Positioning Specialist",
+  "version": "1.0.0",
+  "category": "strategy",
+  "domain": "branding",
+  "prompt_number": 3,
+  "source_id": "brand/brand-positioning",
+  "source_page": 8,
+  "execution_mode": "instructional",
+  "execution_mechanism": "hybrid host+server deterministic tools",
+  "role": "Market positioning and value proposition specialist",
+  "summary": "Market positioning and value proposition specialist: positioning statement, comparison map, proof points and messaging implications.",
+  "triggers": [
+    "positioning",
+    "category framing",
+    "value proposition",
+    "positioning statement",
+    "market positioning",
+    "category",
+    "differentiation",
+    "proof points"
+  ],
+  "negative_triggers": [
+    "CSS flexbox",
+    "SSL certificate",
+    "server monitoring"
+  ],
+  "targeted_key_terms": [
+    "market positioning",
+    "category",
+    "differentiation",
+    "value proposition",
+    "proof points"
+  ],
+  "tools": [
+    "create_brand_brief",
+    "validate_brand_identity"
+  ]
+}

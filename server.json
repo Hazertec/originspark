@@ -1,0 +1,58 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "in.hazer/origin-spark-mcp",
+  "title": "OriginSpark-MCP",
+  "description": "Universal Brand Identity & Digital Asset Generation + Brand Quality Assurance MCP server by Hazer Tec.",
+  "version": "1.0.0",
+  "websiteUrl": "https://originspark.hazer.in",
+  "repository": {
+    "url": "https://github.com/Hazertec/originspark",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "origin-spark-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "serve"
+        },
+        {
+          "type": "named",
+          "name": "--transport",
+          "value": "stdio"
+        }
+      ]
+    },
+    {
+      "registryType": "npm",
+      "identifier": "origin-spark-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "serve"
+        },
+        {
+          "type": "named",
+          "name": "--transport",
+          "value": "stdio"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://originspark.mcp.hazer.in/mcp"
+    }
+  ]
+}

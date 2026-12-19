@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "originspark": {
+      "command": "originspark-mcp",
+      "args": ["serve", "--transport", "stdio"]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "web-architect",
+  "name": "Web Architect",
+  "version": "1.0.0",
+  "category": "web-architecture",
+  "domain": "web",
+  "prompt_number": 1,
+  "execution_mode": "instructional",
+  "role": "Principal web systems architect",
+  "summary": "Principal web systems architect (web-architecture): covers system design, modular architecture, SSR, SSG.",
+  "triggers": [
+    "system design",
+    "modular architecture",
+    "SSR",
+    "SSG",
+    "domain boundaries",
+    "ADR",
+    "scalability"
+  ],
+  "tools": [
+    "recommend_web_strategy",
+    "create_web_workflow"
+  ]
+}
