@@ -66,3 +66,13 @@ def register_prompts(server: MCPServer) -> None:
             "2. Validate supplied assets (`originspark_validate_assets`) and generate `public/brand/` + `brand-source/` + Brand Guidelines PDF (`generate_brand_assets`) if artwork is required.\n"
             "3. Retrieve ready assignments via `originspark_get_assignment`, execute in bounded host subagent batches or sequentially, record evidence via `originspark_record_result`, and run `originspark_review` + `validate_brand_outputs_tool`."
         )
+
+    @server.prompt(
+        name="originspark_engineering_phase",
+        description="Get a read-only development packet for OriginSpark phase 1 through 1008.",
+    )
+    def originspark_engineering_phase(phase: str) -> str:
+        from originspark_mcp.configuration.settings import find_repo_root
+        from originspark_mcp.prompts.engineering import render_phase
+
+        return render_phase(find_repo_root() / "config", phase)

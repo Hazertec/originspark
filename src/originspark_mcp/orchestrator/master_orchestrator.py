@@ -554,7 +554,7 @@ def _load_plan(plan_id: str, workspace_root: Path | None = None) -> tuple[Path, 
 
 
 def _compute_ready_ids(assignments: list[dict[str, Any]]) -> list[str]:
-    done_ok = {"succeeded", "skipped"}
+    done_ok = {"succeeded"}
     status_by_id = {a["assignment_id"]: a["status"] for a in assignments}
     ready: list[str] = []
     for a in assignments:
@@ -849,14 +849,18 @@ def record_result(
     """Record a host-reported execution receipt idempotently with honest status enums."""
     plan_file, plan = _load_plan(plan_id, workspace_root)
     aid = str(result.get("assignment_id", "")).strip()
-    status = str(result.get("status", "succeeded")).strip().lower()
+    status = str(result.get("status", "")).strip().lower()
     allowed_statuses = {"planned", "ready", "running", "succeeded", "failed", "blocked", "skipped", "cancelled"}
     if status not in allowed_statuses:
         raise ValueError(f"Unsupported status '{status}'. Expected one of {sorted(allowed_statuses)}.")
 
     idem_key = str(result.get("idempotency_key", "")).strip()
     agent_run_id = result.get("agent_run_id")
-    evidence_refs = [str(x) for x in result.get("evidence_refs", [])]
+    evidence_refs = result.get("evidence_refs", [])
+    if not isinstance(evidence_refs, list) or not all(
+        isinstance(ref, str) and ref.strip() for ref in evidence_refs
+    ):
+        raise ValueError("evidence_refs must be an array of nonempty file paths.")
     failure_reason = result.get("failure_reason")
 
     target: dict[str, Any] | None = None
@@ -876,6 +880,8 @@ def record_result(
             "verification": target["verification"],
         }
 
+    if target["status"] == "cancelled":
+        raise ValueError("Cancelled assignments cannot accept new receipts.")
     if status == "failed":
         target["retries"] = int(target.get("retries", 0)) + 1
     target["status"] = status
@@ -884,9 +890,8 @@ def record_result(
         target["agent_run_id"] = str(agent_run_id)
     if result.get("host"):
         target["host"] = str(result["host"])
-    if evidence_refs:
-        merged_ev = list(dict.fromkeys([*target.get("evidence_refs", []), *evidence_refs]))
-        target["evidence_refs"] = merged_ev
+    # Each receipt supersedes the previous attempt's artifacts.
+    target["evidence_refs"] = list(dict.fromkeys(evidence_refs))
     if failure_reason:
         target["failure_reason"] = str(failure_reason)
     if idem_key:
@@ -918,6 +923,10 @@ def get_plan_status(
 ) -> dict[str, Any]:
     """Return accurate counts distinguishing planned, started, host-reported, failed, and blocked tasks."""
     _, plan = _load_plan(plan_id, workspace_root)
+    return _summarize_plan(plan_id, plan)
+
+
+def _summarize_plan(plan_id: str, plan: dict[str, Any]) -> dict[str, Any]:
     counts: dict[str, int] = {
         "planned": 0,
         "ready": 0,
@@ -945,12 +954,12 @@ def get_plan_status(
                     "evidence_refs": a["evidence_refs"],
                 }
             )
-        if st in {"failed", "blocked"}:
+        if st in {"failed", "blocked", "skipped", "cancelled"}:
             blockers.append(
                 {
                     "assignment_id": a["assignment_id"],
                     "status": st,
-                    "reason": a.get("failure_reason") or "Blocked by unmet dependency or failure.",
+                    "reason": a.get("failure_reason") or f"Assignment is {st}.",
                 }
             )
 
@@ -980,42 +989,84 @@ def review_plan(
     """Perform independent quality gate review across ledger completeness and workspace artifacts."""
     root = (workspace_root or get_settings().workspace_root).resolve()
     _, plan = _load_plan(plan_id, workspace_root=root)
-    status_snapshot = get_plan_status(plan_id, workspace_root=root)
-
+    status_snapshot = _summarize_plan(plan_id, plan)
+    blockers = status_snapshot["blockers"]
     verified_files: list[dict[str, Any]] = []
     missing_files: list[str] = []
-    for ref in (evidence_refs or []):
+    references: dict[str, Path | None] = {}
+
+    def inspect_file(ref: str) -> Path | None:
+        if ref in references:
+            return references[ref]
         try:
-            safe_p = ensure_safe_path(ref, root, allow_equal=False)
-            if safe_p.is_file():
+            path = ensure_safe_path(ref, root, allow_equal=False)
+            if path.is_file() and (size := path.stat().st_size) > 0:
                 verified_files.append(
                     {
                         "ref": ref,
-                        "signature": detect_file_signature(safe_p),
-                        "size_bytes": safe_p.stat().st_size,
-                        "sha256": sha256_file(safe_p),
+                        "signature": detect_file_signature(path),
+                        "size_bytes": size,
+                        "sha256": sha256_file(path),
                     }
                 )
-            elif safe_p.is_dir():
-                verified_files.append({"ref": ref, "signature": "directory", "entries": len(list(safe_p.iterdir()))})
-            else:
-                missing_files.append(ref)
-        except SecurityError:
-            missing_files.append(ref)
+                references[ref] = path
+                return path
+        except (SecurityError, OSError, RuntimeError, ValueError):
+            pass
+        references[ref] = None
+        missing_files.append(ref)
+        return None
 
-    failed_or_blocked = status_snapshot["blockers"]
-    incomplete = status_snapshot["progress"]["planned"] + status_snapshot["progress"]["ready"] + status_snapshot["progress"]["running"]
-    gate_passed = len(failed_or_blocked) == 0 and len(missing_files) == 0 and incomplete == 0
+    for ref in evidence_refs or []:
+        inspect_file(ref)
+
+    for assignment in plan["assignments"]:
+        if assignment["status"] != "succeeded":
+            continue
+        refs = assignment.get("evidence_refs")
+        paths: set[Path] = set()
+        if isinstance(refs, list):
+            for ref in refs:
+                if not isinstance(ref, str) or not ref.strip():
+                    paths.clear()
+                    break
+                if (path := inspect_file(ref)) is not None:
+                    paths.add(path)
+
+        unmet: list[str] = []
+        for output in assignment.get("output_paths", []):
+            try:
+                expected = ensure_safe_path(output, root, allow_equal=False)
+                if output.endswith("/"):
+                    if any(expected in path.parents for path in paths):
+                        continue
+                elif expected in paths:
+                    continue
+            except (SecurityError, OSError, RuntimeError, ValueError):
+                pass
+            unmet.append(output)
+
+        if not paths or unmet:
+            blockers.append({
+                "assignment_id": assignment["assignment_id"],
+                "status": "unverified",
+                "reason": "Provide nonempty files covering every declared output.",
+                "unverified_outputs": unmet,
+            })
+
+    progress = status_snapshot["progress"]
+    complete = progress["total_assignments"] > 0 and progress["succeeded"] == progress["total_assignments"]
+    gate_passed = complete and not blockers and not missing_files
 
     return {
         "plan_id": plan_id,
         "gate_passed": gate_passed,
-        "classification": "validated" if gate_passed else ("blocked" if failed_or_blocked or missing_files else "incomplete"),
+        "classification": "validated" if gate_passed else ("blocked" if blockers or missing_files else "incomplete"),
         "progress": status_snapshot["progress"],
         "verified_evidence_files": verified_files,
         "missing_or_unsafe_evidence": missing_files,
-        "blockers": failed_or_blocked,
-        "note": "Host-reported completions are distinguished from independently verified artifact files.",
+        "blockers": blockers,
+        "note": "Review checks receipt coverage and file presence. Artifact quality requires separate validation.",
     }
 
 

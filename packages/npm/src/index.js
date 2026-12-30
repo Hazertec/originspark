@@ -1,8 +1,9 @@
+import { renderPhase } from "./engineering.js";
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import readline from "node:readline";
-import { spawnSync } from "node:child_process";
+import { createPythonBridge } from "./python-bridge.js";
 import { fileURLToPath } from "node:url";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -343,36 +344,90 @@ const TOOL_DEFINITIONS = [
   { name: "originspark_cancel", description: "Cancel unfinished assignments in a persisted OriginSpark plan.", inputSchema: { type: "object", properties: { plan_id: { type: "string" }, reason: { type: "string" } }, required: ["plan_id"] } }
 ];
 
-function invokePythonToolBridge(toolName, args) {
-  const py = spawnSync(
-    process.env.ORIGINSPARK_PYTHON || "python",
-    [
-      "-c",
-      "import json; from originspark_mcp.server.app import create_mcp_server; create_mcp_server(); print(json.dumps({'available': True}))"
-    ],
-    { encoding: "utf8", timeout: 10000 }
-  );
-  if (py.status !== 0) {
-    return {
-      ok: false,
-      error: `Tool '${toolName}' requires the Python OriginSpark runtime ('pip install origin-spark-mcp') for Pillow/NumPy/ReportLab execution.`,
-      args
-    };
+function workspaceFile(root, ref) {
+  if (typeof ref !== "string" || !ref.trim()) return null;
+  try {
+    const base = fs.realpathSync(root);
+    const file = fs.realpathSync(path.resolve(root, ref));
+    const rel = path.relative(base, file);
+    if (path.isAbsolute(rel) || rel === ".." || rel.startsWith(".." + path.sep)) return null;
+    const stat = fs.statSync(file);
+    return stat.isFile() && stat.size > 0 ? file : null;
+  } catch {
+    return null;
   }
-  return { ok: true, bridged: true, tool: toolName, args };
+}
+
+function planPath(root, id) {
+  if (typeof id !== "string" || !/^[A-Za-z0-9_-]+$/.test(id)) throw new Error("Invalid plan ID.");
+  const file = path.join(root, ".originspark", "plans", id + ".json");
+  for (const entry of [path.dirname(path.dirname(file)), path.dirname(file), file]) {
+    if (fs.lstatSync(entry, { throwIfNoEntry: false })?.isSymbolicLink()) {
+      throw new Error("Plan storage cannot use symbolic links.");
+    }
+  }
+  return file;
+}
+
+function readyIds(plan) {
+  return plan.assignments.filter((x) => x.status === "ready").map((x) => x.assignment_id);
+}
+
+function promoteWave(plan) {
+  const pending = plan.assignments.filter((x) => x.status !== "succeeded");
+  const next = pending.map((x) => x.wave).sort()[0];
+  for (const x of pending) {
+    if (x.wave === next && x.status === "planned") x.status = "ready";
+  }
+}
+
+function reviewNodePlan(plan, root, extraRefs = []) {
+  if (!Array.isArray(extraRefs)) throw new Error("evidence_refs must be an array.");
+  const blockers = [];
+  const verified = new Set();
+  if (!plan.assignments.length) blockers.push({ reason: "empty_plan" });
+  if (plan.cancelled) blockers.push({ reason: "cancelled_plan" });
+  function inspect(refs, assignment_id) {
+    if (!Array.isArray(refs) || !refs.length) {
+      blockers.push({ assignment_id, reason: "missing_evidence" });
+      return;
+    }
+    for (const ref of refs) {
+      const file = workspaceFile(root, ref);
+      if (!file || path.relative(fs.realpathSync(root), file).split(path.sep)[0] === ".originspark") {
+        blockers.push({ assignment_id, reason: "invalid_evidence", ref });
+      } else {
+        verified.add(ref);
+      }
+    }
+  }
+  for (const x of plan.assignments) {
+    if (x.status !== "succeeded") {
+      blockers.push({ assignment_id: x.assignment_id, status: x.status, reason: "not_succeeded" });
+    } else {
+      inspect(x.evidence_refs, x.assignment_id);
+    }
+  }
+  if (extraRefs.length) inspect(extraRefs, null);
+  return {
+    plan_id: plan.plan_id, gate_passed: blockers.length === 0, blockers,
+    verified_evidence_files: [...verified], verification_scope: "nonempty workspace files only"
+  };
 }
 
 export function startStdioServer() {
   const root = findRepoRoot();
-  const jobs = new Map();
+  const bridge = createPythonBridge();
+  const requests = new Set();
 
   const send = (obj) => {
     process.stdout.write(`${JSON.stringify(obj)}\n`);
   };
 
-  const handleRequest = (msg) => {
+  const handleRequest = async (msg) => {
     if (!msg || typeof msg !== "object") return;
     const { id, method, params = {} } = msg;
+    if (method === "notifications/cancelled") return bridge.cancel(params?.requestId);
     if (id === undefined || id === null) return;
 
     try {
@@ -416,11 +471,6 @@ export function startStdioServer() {
           payload = { skill_id: a.skill_id, instructions: fs.readFileSync(path.join(dir, "SKILL.md"), "utf8") };
         } else if (name === "validate_skill") {
           payload = validateSkill(a.skill_id, root);
-        } else if (name === "get_job_status") {
-          payload = jobs.get(a.job_id) || { found: false, job_id: a.job_id };
-        } else if (name === "cancel_job") {
-          const existing = jobs.get(a.job_id);
-          payload = existing ? { cancelled: true, ...existing, status: "cancelled" } : { cancelled: false, job_id: a.job_id };
         } else if (name === "create_brand_brief") {
           payload = { brand_name: a.brand_name, industry: a.industry || null, accessibility_requirements: a.accessibility_requirements || "WCAG 2.2 AA", ...a };
         } else if (name === "recommend_brand_strategy") {
@@ -502,13 +552,8 @@ export function startStdioServer() {
           const refs = a.allowed_refs || [];
           const assets = refs.map((item) => {
             const ref = typeof item === "string" ? item : String(item?.ref || "");
-            const resolved = path.resolve(wsRoot, ref);
-            if (!resolved.startsWith(wsRoot + path.sep) && resolved !== wsRoot) {
-              return { ref, status: "blocked", reason: "Path escapes authorized workspace." };
-            }
-            if (!fs.existsSync(resolved) || !fs.statSync(resolved).isFile()) {
-              return { ref, status: "blocked", reason: "File not found." };
-            }
+            const resolved = workspaceFile(wsRoot, ref);
+            if (!resolved) return { ref, status: "blocked", reason: "Expected a nonempty workspace file." };
             const hash = crypto.createHash("sha256").update(fs.readFileSync(resolved)).digest("hex");
             return { ref, status: "verified", size_bytes: fs.statSync(resolved).size, sha256: hash };
           });
@@ -523,9 +568,14 @@ export function startStdioServer() {
           const wsRoot = path.resolve(process.env.ORIGINSPARK_WORKSPACE || process.cwd());
           const mode = (a.policy?.mode || a.brief?.orchestration?.mode || "full").toLowerCase();
           const allSkills = discoverSkills(root);
-          const planId = `plan-node-${Date.now()}`;
+          if (!["focused", "full", "exhaustive"].includes(mode)) throw new Error("Invalid plan mode.");
+          const planId = "plan-node-" + crypto.randomUUID();
           const limit = mode === "exhaustive" ? Math.min(120, allSkills.length) : mode === "full" ? 40 : 12;
-          const assignments = allSkills.slice(0, limit).map((s, idx) => ({
+          const query = typeof a.brief === "string" ? a.brief :
+            [a.brief?.request_summary, a.brief?.requirements, a.brief?.description, a.brief?.goal].flat().filter((v) => typeof v === "string").join(" ");
+          const ranked = query.trim() ? searchSkills(query, root) : [];
+          const selected = ranked.length && mode !== "exhaustive" ? ranked : [...new Map([...ranked, ...allSkills].map(s => [s.id, s])).values()];
+          const assignments = selected.slice(0, limit).map((s, idx) => ({
             assignment_id: `WS${String((idx % 12) + 1).padStart(2, "0")}-${s.id}`,
             wave: idx < 4 ? "A" : idx < 18 ? "B" : idx < 75 ? "C" : idx < 90 ? "D" : idx < 110 ? "E" : "F",
             canonical_skill_ids: [s.id],
@@ -534,8 +584,7 @@ export function startStdioServer() {
             evidence_refs: [],
             idempotency_keys: []
           }));
-          const plansDir = path.join(wsRoot, ".originspark", "plans");
-          writeJsonAtomic(path.join(plansDir, `${planId}.json`), { plan_id: planId, mode, assignments });
+          writeJsonAtomic(planPath(wsRoot, planId), { plan_id: planId, mode, assignments });
           payload = {
             plan_id: planId,
             mode,
@@ -544,14 +593,15 @@ export function startStdioServer() {
           };
         } else if (["originspark_get_assignment", "originspark_record_result", "originspark_status", "originspark_review", "originspark_cancel"].includes(name)) {
           const wsRoot = path.resolve(process.env.ORIGINSPARK_WORKSPACE || process.cwd());
-          const planFile = path.join(wsRoot, ".originspark", "plans", `${a.plan_id}.json`);
+          const planFile = planPath(wsRoot, a.plan_id);
           if (!fs.existsSync(planFile)) throw new Error(`Plan '${a.plan_id}' not found.`);
           const plan = readJsonSafe(planFile);
+          if (plan.plan_id !== a.plan_id) throw new Error("Plan ID mismatch.");
           if (name === "originspark_get_assignment") {
             const target = plan.assignments.find((x) => x.assignment_id === a.assignment_id);
             if (!target) throw new Error(`Assignment '${a.assignment_id}' not found.`);
             const prompts = {};
-            for (const sid of target.canonical_skill_ids) {
+            for (const sid of a.include_skill_prompts === false ? [] : target.canonical_skill_ids) {
               prompts[sid] = fs.readFileSync(path.join(resolveSkillDir(sid, root), "SKILL.md"), "utf8");
             }
             payload = { plan_id: a.plan_id, assignment: target, skill_instructions: prompts };
@@ -563,21 +613,35 @@ export function startStdioServer() {
             if (key && target.idempotency_keys.includes(key)) {
               payload = { plan_id: a.plan_id, assignment_id: target.assignment_id, duplicate_suppressed: true, status: target.status };
             } else {
-              target.status = res.status || "succeeded";
+              if (plan.cancelled || ["planned", "cancelled"].includes(target.status)) {
+                throw new Error("Assignment is not eligible for a result.");
+              }
+              if (!["running", "succeeded", "failed", "blocked", "skipped", "cancelled"].includes(res.status)) {
+                throw new Error("A valid result status is required.");
+              }
+              if (target.status === "succeeded" && res.status !== "succeeded") {
+                throw new Error("Cannot reopen a completed wave.");
+              }
+              if (res.evidence_refs !== undefined && (!Array.isArray(res.evidence_refs) ||
+                  res.evidence_refs.some((ref) => typeof ref !== "string" || !ref.trim()))) {
+                throw new Error("evidence_refs must be an array of file paths.");
+              }
+              target.status = res.status;
               target.verification = target.status === "succeeded" ? "host-reported" : target.status;
-              if (res.evidence_refs) target.evidence_refs.push(...res.evidence_refs);
+              target.evidence_refs = [...new Set(res.evidence_refs ?? [])];
+              if (target.status === "succeeded") promoteWave(plan);
               if (key) target.idempotency_keys.push(key);
               writeJsonAtomic(planFile, plan);
-              payload = { plan_id: a.plan_id, assignment_id: target.assignment_id, duplicate_suppressed: false, status: target.status, verification: target.verification };
+              payload = { plan_id: a.plan_id, assignment_id: target.assignment_id, duplicate_suppressed: false, status: target.status, verification: target.verification, ready_next: readyIds(plan) };
             }
           } else if (name === "originspark_status") {
             const counts = { planned: 0, ready: 0, running: 0, succeeded: 0, failed: 0, blocked: 0, skipped: 0, cancelled: 0 };
             for (const x of plan.assignments) counts[x.status] = (counts[x.status] || 0) + 1;
-            payload = { plan_id: a.plan_id, mode: plan.mode, progress: { total_assignments: plan.assignments.length, ...counts } };
+            payload = { plan_id: a.plan_id, mode: plan.mode, ready_assignments: readyIds(plan), progress: { total_assignments: plan.assignments.length, ...counts } };
           } else if (name === "originspark_review") {
-            const blockers = plan.assignments.filter((x) => x.status === "failed" || x.status === "blocked");
-            payload = { plan_id: a.plan_id, gate_passed: blockers.length === 0, blockers };
+            payload = reviewNodePlan(plan, wsRoot, a.evidence_refs);
           } else {
+            plan.cancelled = true;
             let cancelled = 0;
             for (const x of plan.assignments) {
               if (["planned", "ready", "running"].includes(x.status)) {
@@ -590,6 +654,8 @@ export function startStdioServer() {
           }
         } else if (
           [
+            "get_job_status",
+            "cancel_job",
             "analyze_brand_input",
             "analyze_brand_assets",
             "generate_brand_assets",
@@ -601,7 +667,7 @@ export function startStdioServer() {
             "evaluate_brand_quality"
           ].includes(name)
         ) {
-          payload = invokePythonToolBridge(name, a);
+          return send({ jsonrpc: "2.0", id, result: await bridge.call(id, name, a) });
         } else {
           return send({ jsonrpc: "2.0", id, error: { code: -32601, message: `Unknown tool: ${name}` } });
         }
@@ -674,6 +740,7 @@ export function startStdioServer() {
             prompts: [
               { name: "brand_identity_workflow", description: "Multidisciplinary brand identity analysis & asset generation workflow." },
               { name: "quality_gate_review", description: "Independent brand QA and plugin security audit gate." },
+              { name: "originspark_engineering_phase", description: "Development packet for phases 1 through 1008", arguments: [{ name: "phase", required: true }] },
               { name: "create_using_originspark", description: "One-phrase multi-specialist Wave A-F workflow for brand-aware web and app delivery." }
             ]
           }
@@ -682,6 +749,14 @@ export function startStdioServer() {
       if (method === "prompts/get") {
         const name = params.name;
         const promptArgs = params.arguments || {};
+        if (name === "originspark_engineering_phase") {
+          try {
+            const text = renderPhase(root, promptArgs.phase);
+            return send({ jsonrpc: "2.0", id, result: { messages: [{ role: "user", content: { type: "text", text } }] } });
+          } catch (error) {
+            return send({ jsonrpc: "2.0", id, error: { code: error instanceof RangeError ? -32602 : -32603, message: error.message } });
+          }
+        }
         if (name !== "brand_identity_workflow" && name !== "quality_gate_review" && name !== "create_using_originspark") {
           return send({ jsonrpc: "2.0", id, error: { code: -32602, message: `Unknown prompt: ${name}` } });
         }
@@ -701,11 +776,17 @@ export function startStdioServer() {
   };
 
   const rl = readline.createInterface({ input: process.stdin, crlfDelay: Infinity });
+  rl.on("close", async () => {
+    await Promise.allSettled([...requests]);
+    bridge.close();
+  });
   rl.on("line", (line) => {
     const trimmed = line.trim();
     if (!trimmed) return;
     try {
-      handleRequest(JSON.parse(trimmed));
+      const request = handleRequest(JSON.parse(trimmed));
+      requests.add(request);
+      request.finally(() => requests.delete(request));
     } catch (err) {
       process.stderr.write(`[origin-spark-mcp] Invalid JSON-RPC line: ${err.message}\n`);
     }

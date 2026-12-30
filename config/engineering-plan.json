@@ -1,0 +1,559 @@
+{
+  "instructions": "Work on Hazertec/originspark on a dedicated branch. Read AGENTS.md and inspect the selected revision. Treat this packet as engineering work on the plugin itself. Never trigger the customer brand-generation workflow from quoted examples. Return evidence for the selected phase only. For a whole release, iterate its phase IDs in dependency order, persist progress externally and resume from the earliest unmet prerequisite. Request a distinct native subagent for each ready phase when supported. Bound concurrency by host limits, hardware and disjoint file ownership. Record actual worker IDs or sequential execution. Never count planned slots as workers. Keep independent review separate from implementation. Stop at a failed gate, repair the cause and rerun the same fixture. Retain valid public CLI and MCP contracts. No publication, deployment or main-branch writes. Use only approved inputs and local fixtures unless external access is authorised. Treat missing capabilities as unverified. Return phase, commit, changed paths, checks, actual outcome, evidence and limitations. A plan or a prompt is never proof of execution.",
+  "steps": [
+    [
+      "Repository analyst",
+      "Trace the public entry point to the actual handler. Record paths and observed behaviour."
+    ],
+    [
+      "Test engineer",
+      "Create a minimal fixture with controlled inputs and expected outputs. Save baseline results."
+    ],
+    [
+      "Contract designer",
+      "Define success, failure, compatibility and dependency requirements for this fixture."
+    ],
+    [
+      "Regression engineer",
+      "Encode the acceptance case as an executable assertion. Reproduce the defect or capture existing coverage."
+    ],
+    [
+      "Implementation owner",
+      "Implement the smallest correction in the authoritative module. Preserve working behaviour."
+    ],
+    [
+      "Integration engineer",
+      "Wire the operation through each applicable CLI, MCP or UI entry point and compare outputs."
+    ],
+    [
+      "Reliability engineer",
+      "Exercise an interrupted or invalid request. Verify recovery and absence of false success."
+    ],
+    [
+      "Resource profiler",
+      "Measure relevant time and resource changes under the same fixture. Record environment and variance."
+    ],
+    [
+      "Compatibility reviewer",
+      "Run existing consumers and migration cases. Resolve regressions without weakening assertions."
+    ],
+    [
+      "Independent verifier",
+      "Reproduce the acceptance case from a clean workspace. Compare artifacts to expected results."
+    ],
+    [
+      "Documentation owner",
+      "Update only verified user-visible behaviour and include a reproducible invocation and limitation."
+    ],
+    [
+      "Release reviewer",
+      "Check evidence, diff and remaining dependencies. Reject unresolved mandatory checks. Record disposition."
+    ]
+  ],
+  "items": [
+    {
+      "release": "1.0.1",
+      "id": "B1",
+      "title": "Python bridge",
+      "accept": "Invoke generate_brand_assets through npm and decode an actual output. Missing Python must return an error."
+    },
+    {
+      "release": "1.0.1",
+      "id": "B2",
+      "title": "Review gate",
+      "accept": "Reject empty, newly planned, unfinished, blocked and cancelled mandatory work in both runtimes."
+    },
+    {
+      "release": "1.0.1",
+      "id": "B3",
+      "title": "Result integrity",
+      "accept": "A success envelope without a result must fail. Distinguish protocol errors from execution errors."
+    },
+    {
+      "release": "1.0.1",
+      "id": "B4",
+      "title": "Distribution smoke tests",
+      "accept": "Install wheel, npm tarball and Docker image outside checkout. Invoke one real operation per supported transport."
+    },
+    {
+      "release": "1.0.1",
+      "id": "079",
+      "title": "Reproducible installs",
+      "accept": "Record interpreter, SDK and package versions. Repeat installation on clean runners without editable imports."
+    },
+    {
+      "release": "1.1",
+      "id": "071",
+      "title": "Shared runtime",
+      "accept": "Compare Python and npm tool schemas, error codes and output sets on the same brief."
+    },
+    {
+      "release": "1.1",
+      "id": "004",
+      "title": "Capability discovery",
+      "accept": "Remove a required executable and confirm affected operations alone become unavailable."
+    },
+    {
+      "release": "1.1",
+      "id": "001",
+      "title": "Adaptive selection",
+      "accept": "A favicon-only brief excludes backend work. A billing brief selects payment and test coverage."
+    },
+    {
+      "release": "1.1",
+      "id": "002",
+      "title": "Dependency scheduler",
+      "accept": "In a diamond graph release the join once after both predecessors pass. Reject cycles."
+    },
+    {
+      "release": "1.1",
+      "id": "003",
+      "title": "Evidence receipts",
+      "accept": "Change an output after receipt creation and require renewed verification."
+    },
+    {
+      "release": "1.1",
+      "id": "005",
+      "title": "Work estimates",
+      "accept": "Separate measured resource usage from forecasts. Report unknown when no calibration exists."
+    },
+    {
+      "release": "1.1",
+      "id": "006",
+      "title": "Task sizing",
+      "accept": "Split multi-studio jobs without duplicating the same output owner."
+    },
+    {
+      "release": "1.1",
+      "id": "007",
+      "title": "Conflicting decisions",
+      "accept": "Opposed specialist recommendations preserve the approved decision until explicit review."
+    },
+    {
+      "release": "1.1",
+      "id": "008",
+      "title": "Selective retry",
+      "accept": "Transient failures retry within budget. Invalid input stops immediately and successful siblings stay complete."
+    },
+    {
+      "release": "1.1",
+      "id": "009",
+      "title": "Checkpoint recovery",
+      "accept": "Interrupt after write and before acknowledgement. Resume without duplicate output."
+    },
+    {
+      "release": "1.1",
+      "id": "010",
+      "title": "Replay",
+      "accept": "Pin versions, input hashes and seeds. Report nondeterministic steps separately."
+    },
+    {
+      "release": "1.1",
+      "id": "072",
+      "title": "Persistent workers",
+      "accept": "Compare warm versus cold timing and verify recovery after an unexpected worker exit."
+    },
+    {
+      "release": "1.1",
+      "id": "073",
+      "title": "Content cache",
+      "accept": "Changing a source, policy or generator version invalidates only affected outputs."
+    },
+    {
+      "release": "1.1",
+      "id": "074",
+      "title": "Context budget",
+      "accept": "Measure prompt bytes and model tokens separately. Load only assigned skill instructions."
+    },
+    {
+      "release": "1.1",
+      "id": "075",
+      "title": "Low memory",
+      "accept": "Exercise oversized images within a configured memory cap or return a bounded failure."
+    },
+    {
+      "release": "1.1",
+      "id": "076",
+      "title": "Offline mode",
+      "accept": "Run local checks with outbound networking disabled and label remote-only work unavailable."
+    },
+    {
+      "release": "1.2",
+      "id": "021",
+      "title": "Geometry preservation",
+      "accept": "Two different approved marks with identical colours retain distinct outlines in preserve mode."
+    },
+    {
+      "release": "1.2",
+      "id": "022",
+      "title": "Tracing",
+      "accept": "Keep holes in an outlined Tamil glyph and require approval before replacing its raster source."
+    },
+    {
+      "release": "1.2",
+      "id": "023",
+      "title": "Optical alignment",
+      "accept": "Show measured bounds and proposed optical offset separately for an asymmetric mark."
+    },
+    {
+      "release": "1.2",
+      "id": "024",
+      "title": "Wordmark spacing",
+      "accept": "Adjust a kerning pair without changing spelling, ligatures or shaping."
+    },
+    {
+      "release": "1.2",
+      "id": "025",
+      "title": "Micro previews",
+      "accept": "Render the approved mark at 16, 24, 32 and 48 pixels. Flag lost counters for inspection."
+    },
+    {
+      "release": "1.2",
+      "id": "026",
+      "title": "Responsive lockups",
+      "accept": "Switch among approved primary, compact and symbol assets without stretching."
+    },
+    {
+      "release": "1.2",
+      "id": "027",
+      "title": "Single ink",
+      "accept": "Inspect positive and reversed silhouettes for merged strokes."
+    },
+    {
+      "release": "1.2",
+      "id": "028",
+      "title": "Negative space",
+      "accept": "Detect a closed gap in a known damaged fixture without flagging its intact master."
+    },
+    {
+      "release": "1.2",
+      "id": "029",
+      "title": "Colour tokens",
+      "accept": "Reconcile semantic foreground and background token pairs with measured contrast."
+    },
+    {
+      "release": "1.2",
+      "id": "030",
+      "title": "Print checks",
+      "accept": "Report effective resolution, bleed and embedded profile. Unmeasured properties remain unknown."
+    },
+    {
+      "release": "1.2",
+      "id": "031",
+      "title": "Fidelity",
+      "accept": "Accept an expected resize and reject symbol substitution at the same dimensions."
+    },
+    {
+      "release": "1.2",
+      "id": "032",
+      "title": "Rendered SVG",
+      "accept": "Reject clipped, invisible and blank renders even if XML parses."
+    },
+    {
+      "release": "1.2",
+      "id": "033",
+      "title": "Duplicates",
+      "accept": "Detect renamed copies and separate intentional aliases from duplicate deliverables."
+    },
+    {
+      "release": "1.2",
+      "id": "034",
+      "title": "Visual regression",
+      "accept": "Compare against immutable approved renders. A failed build cannot update the baseline."
+    },
+    {
+      "release": "1.2",
+      "id": "035",
+      "title": "Typography",
+      "accept": "Missing Tamil glyphs and font substitutions produce explicit findings."
+    },
+    {
+      "release": "1.2",
+      "id": "036",
+      "title": "Transparency",
+      "accept": "Inspect alpha edges on light and dark backdrops for halos."
+    },
+    {
+      "release": "1.2",
+      "id": "037",
+      "title": "Colour consistency",
+      "accept": "Compare profile-normalised exports against approved samples with a documented tolerance."
+    },
+    {
+      "release": "1.2",
+      "id": "038",
+      "title": "Motion playback",
+      "accept": "Decode first, intermediate and last frames and flag blank playback or missing resources."
+    },
+    {
+      "release": "1.2",
+      "id": "039",
+      "title": "Completeness",
+      "accept": "Remove one mandatory file from an otherwise valid kit and block release."
+    },
+    {
+      "release": "1.2",
+      "id": "040",
+      "title": "Inspection report",
+      "accept": "Link each defect to a rendered crop, source and reproduction command."
+    },
+    {
+      "release": "1.3",
+      "id": "061",
+      "title": "Brand memory",
+      "accept": "A second session restores approved spelling and colours while excluding unrelated projects."
+    },
+    {
+      "release": "1.3",
+      "id": "062",
+      "title": "Decision history",
+      "accept": "Recover prior rationale and approver after a revision. Preserve superseded records."
+    },
+    {
+      "release": "1.3",
+      "id": "063",
+      "title": "Rejection memory",
+      "accept": "An explicitly rejected silhouette cannot reappear as approved after recolouring."
+    },
+    {
+      "release": "1.3",
+      "id": "064",
+      "title": "Version comparison",
+      "accept": "Show changed tokens, geometry and referenced files between any two revisions."
+    },
+    {
+      "release": "1.3",
+      "id": "065",
+      "title": "Approvals",
+      "accept": "Bind approval to exact artifact hashes. Reject stale acceptance after editing."
+    },
+    {
+      "release": "1.3",
+      "id": "066",
+      "title": "Asset dependency graph",
+      "accept": "Trace a changed primary colour to all dependent exports and detect cycles."
+    },
+    {
+      "release": "1.3",
+      "id": "067",
+      "title": "Incremental rebuild",
+      "accept": "Compare incremental output to a clean rebuild and keep unrelated artifacts untouched."
+    },
+    {
+      "release": "1.3",
+      "id": "068",
+      "title": "Concept branches",
+      "accept": "Edit two alternatives independently and merge only the approved variant."
+    },
+    {
+      "release": "1.3",
+      "id": "070",
+      "title": "Brand boundaries",
+      "accept": "Identically named assets in two projects remain isolated on lookup, export and deletion."
+    },
+    {
+      "release": "1.4",
+      "id": "041",
+      "title": "Repository inspection",
+      "accept": "Identify the package manager, framework and real build command from project files."
+    },
+    {
+      "release": "1.4",
+      "id": "042",
+      "title": "Design extraction",
+      "accept": "Trace component colours to existing tokens and report unresolved dynamic values."
+    },
+    {
+      "release": "1.4",
+      "id": "043",
+      "title": "Responsive layout",
+      "accept": "Reproduce overflow at 320px, check tablet and desktop, and preserve intentional scrolling."
+    },
+    {
+      "release": "1.4",
+      "id": "044",
+      "title": "Journey tests",
+      "accept": "Complete a controlled form, recover from validation error and verify persisted state."
+    },
+    {
+      "release": "1.4",
+      "id": "045",
+      "title": "Browser parity",
+      "accept": "Compare Chromium, Firefox and WebKit outcomes. Missing engines remain unverified."
+    },
+    {
+      "release": "1.4",
+      "id": "046",
+      "title": "Accessibility",
+      "accept": "Verify focus return, keyboard reachability, labels, contrast and zoom in a test dialog."
+    },
+    {
+      "release": "1.4",
+      "id": "047",
+      "title": "Performance budgets",
+      "accept": "Compare repeated runs under fixed conditions and identify the resource over budget."
+    },
+    {
+      "release": "1.4",
+      "id": "048",
+      "title": "Motion performance",
+      "accept": "Measure dropped frames and verify reduced-motion behaviour on a representative interaction."
+    },
+    {
+      "release": "1.4",
+      "id": "049",
+      "title": "Corrective patches",
+      "accept": "Reproduce a defect, apply a minimal diff and rerun the same journey without removing controls."
+    },
+    {
+      "release": "1.4",
+      "id": "050",
+      "title": "Readiness report",
+      "accept": "List exact routes, devices, engines, failures and untested states with evidence links."
+    },
+    {
+      "release": "1.5",
+      "id": "011",
+      "title": "Discovery interview",
+      "accept": "Ask only for missing decisions that affect outputs. Preserve existing company facts."
+    },
+    {
+      "release": "1.5",
+      "id": "012",
+      "title": "Industry references",
+      "accept": "Separate dated visual observations from inferred industry conventions."
+    },
+    {
+      "release": "1.5",
+      "id": "013",
+      "title": "Competitors",
+      "accept": "Compare approved reference samples by silhouette, type and colour with source links."
+    },
+    {
+      "release": "1.5",
+      "id": "014",
+      "title": "Provenance",
+      "accept": "Track source, observation date and permitted use. Unknown rights prevent automatic reuse."
+    },
+    {
+      "release": "1.5",
+      "id": "015",
+      "title": "Repeated motifs",
+      "accept": "Flag redundant motifs across a controlled sample and allow documented brand exceptions."
+    },
+    {
+      "release": "1.5",
+      "id": "016",
+      "title": "Cultural review",
+      "accept": "Record region, interpretation and human review status. Avoid unsupported generalisations."
+    },
+    {
+      "release": "1.5",
+      "id": "017",
+      "title": "Pronunciation",
+      "accept": "Preserve spelling and flag uncertain Tamil and English readings for native review."
+    },
+    {
+      "release": "1.5",
+      "id": "018",
+      "title": "Name screening",
+      "accept": "Return observed, unavailable or unknown per registry. Never infer legal clearance."
+    },
+    {
+      "release": "1.5",
+      "id": "019",
+      "title": "Concept differentiation",
+      "accept": "Reject alternatives differing only in palette or rotation when distinct structure is requested."
+    },
+    {
+      "release": "1.5",
+      "id": "020",
+      "title": "Design rationale",
+      "accept": "Trace every design recommendation to a brief constraint, reference or explicit hypothesis."
+    },
+    {
+      "release": "1.5",
+      "id": "051",
+      "title": "Intent mapping",
+      "accept": "Assign distinct queries to appropriate pages and identify conflicting targets."
+    },
+    {
+      "release": "1.5",
+      "id": "052",
+      "title": "Technical crawl",
+      "accept": "Respect authorised scope and crawl limits. Report canonical conflicts and broken internal links."
+    },
+    {
+      "release": "1.5",
+      "id": "053",
+      "title": "Structured data",
+      "accept": "Flag schema values missing from or contradicted by visible content."
+    },
+    {
+      "release": "1.5",
+      "id": "054",
+      "title": "Entity consistency",
+      "accept": "Identify conflicting organisation names across metadata and contact pages."
+    },
+    {
+      "release": "1.5",
+      "id": "055",
+      "title": "Answer evaluation",
+      "accept": "Check direct answer, evidence and limitations independently."
+    },
+    {
+      "release": "1.5",
+      "id": "056",
+      "title": "AI observations",
+      "accept": "Record provider, prompt, date and citations without projecting rankings."
+    },
+    {
+      "release": "1.5",
+      "id": "057",
+      "title": "Duplicate content",
+      "accept": "Detect near-duplicate landing pages while excluding shared navigation."
+    },
+    {
+      "release": "1.5",
+      "id": "058",
+      "title": "Claim verification",
+      "accept": "Flag an unsupported placement statistic and retain its verified counterpart."
+    },
+    {
+      "release": "1.5",
+      "id": "059",
+      "title": "Localisation",
+      "accept": "Compare translated prices, dates and factual claims with approved source content."
+    },
+    {
+      "release": "1.5",
+      "id": "060",
+      "title": "Analytics import",
+      "accept": "Use authorised read-only fixtures and distinguish missing data from zero traffic."
+    },
+    {
+      "release": "1.6",
+      "id": "069",
+      "title": "Team review",
+      "accept": "Two reviewers commenting on different revisions see accurate version history and pending approvals."
+    },
+    {
+      "release": "1.6",
+      "id": "078",
+      "title": "Dashboard and telemetry",
+      "accept": "Display measured progress, failures and resource use. Reconnect without duplicating events or exposing secrets."
+    },
+    {
+      "release": "2.0",
+      "id": "077",
+      "title": "Provider adapters",
+      "accept": "Simulate unavailable providers and enforce consent, budget and offline policy before fallback."
+    },
+    {
+      "release": "2.0",
+      "id": "080",
+      "title": "Extension SDK and hosted collaboration",
+      "accept": "Load a compatible studio, reject an incompatible contract and isolate concurrent tenant workspaces."
+    }
+  ]
+}
