@@ -92,7 +92,7 @@ test("Node Stdio JSON-RPC 2.0 MCP handshake, 40 tools, alias resolution, and ori
   assert.match(responses[0].result.instructions, /Create using OriginSpark/);
   assert.equal(responses[1].result.tools.length, 40);
   assert.equal(responses[2].result.resources.length, 6);
-  assert.equal(responses[3].result.prompts.length, 3);
+  assert.equal(responses[3].result.prompts.length, 4);
   assert.equal(JSON.parse(responses[4].result.content[0].text).count, 15);
   assert.equal(JSON.parse(responses[5].result.content[0].text).count, 10);
   assert.match(JSON.parse(responses[6].result.content[0].text).instructions, /Web Architect/);

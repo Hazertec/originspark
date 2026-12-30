@@ -1,4 +1,4 @@
-"""Register the 2 OriginSpark-MCP workflow prompts."""
+"""Register OriginSpark-MCP workflow and engineering prompts."""
 
 from __future__ import annotations
 

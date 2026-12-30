@@ -25,7 +25,7 @@
   <a href="#one-phrase-create-using-originspark-workflow">Create using OriginSpark</a> ·
   <a href="#architecture--interactive-flow">Architecture &amp; Flows</a> ·
   <a href="#complete-skill-directory-267-canonical-skills">267 Skills</a> ·
-  <a href="#mcp-surface-specification-40-tools--7-resources--3-prompts">40 MCP Tools</a> ·
+  <a href="#mcp-surface-specification-40-tools--7-resources--4-prompts">40 MCP Tools</a> ·
   <a href="docs/OriginSpark-MCP-Complete-Analysis-and-Guide.pdf">Complete PDF Guide</a> ·
   <a href="docs/showcase.html">Interactive Web Explorer</a>
 </p>
@@ -232,7 +232,7 @@ flowchart TD
   subgraph Server["OriginSpark-MCP Server (Python mcp 2.4.0 &amp; Node.js CLI)"]
     T["40 Scoped MCP Tools"]
     R["7 Resources &amp; Templates"]
-    P["3 Workflow Prompts"]
+    P["4 Workflow Prompts"]
     O["120-Slot Wave A-F Orchestrator<br/>config/source-map.json · aliases.json"]
   end
 
@@ -382,7 +382,7 @@ Use `originspark_list_skills` (paginated) or `search_skills_tool` in any MCP cli
 
 ---
 
-## MCP Surface Specification (`40` Tools · `7` Resources · `3` Prompts)
+## MCP Surface Specification (`40` Tools · `7` Resources · `4` Prompts)
 
 | Category | Primitives |
 | --- | --- |
@@ -392,9 +392,13 @@ Use `originspark_list_skills` (paginated) or `search_skills_tool` in any MCP cli
 | **150-Skill Branding Ecosystem (13 Tools)** | `list_brand_skills`, `search_brand_skills`, `get_brand_skill`, `get_brand_prompt`, `analyze_brand_assets`, `create_brand_brief`, `recommend_brand_strategy`, `create_brand_workflow`, `generate_asset_manifest`, `validate_brand_identity`, `audit_brand_consistency`, `validate_brand_assets`, `evaluate_brand_quality` |
 | **115-Skill Web Specialists (5 Tools)** | `list_web_skills`, `search_web_skills`, `get_web_prompt`, `recommend_web_strategy`, `create_web_workflow` |
 | **Resources & Templates (7)** | `originspark://config/defaults`, `originspark://skills/registry`, `originspark://skills/{skill_id}/instructions`, `originspark://brand/manifest`, `originspark://brand/tokens`, `originspark://catalog/summary`, `originspark://catalog/source-map` |
-| **Workflow Prompts (3)** | `brand_identity_workflow`, `quality_gate_review`, `create_using_originspark` |
+| **Workflow Prompts (4)** | `brand_identity_workflow`, `quality_gate_review`, `create_using_originspark`, `originspark_engineering_phase` |
 
 ---
+
+## Engineering mode
+
+For development of OriginSpark itself, see the [engineering coordinator prompt and release map](docs/engineering/implementation.md). Set `policy.mode` to `engineering` for a persisted 1,008-phase plan. The host supplies workers. The default customer workflow retains its 120-slot limit. The npm bridge requires a matching Python package for engineering plans and Python-backed tools.
 
 ## Documentation & Real-World Release Guides
 

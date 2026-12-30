@@ -614,15 +614,65 @@ def _slot_applicable(
     return False, "Not selected."
 
 
+def _engineering_plan(
+    raw_brief: str | dict[str, Any], root: Path, config: Path
+) -> dict[str, Any]:
+    """Persist the release graph without dispatching any host workers."""
+    source = (config / "engineering-plan.json").read_bytes()
+    spec = json.loads(source)
+    plan_id = f"plan-eng-{uuid.uuid4().hex}"
+    assignments = []
+    previous_release = []
+    current_release = []
+    release = None
+    for item in spec["items"]:
+        if release != item["release"]:
+            previous_release = current_release
+            current_release = []
+            release = item["release"]
+        for index, (role, action) in enumerate(spec["steps"]):
+            number = len(assignments) + 1
+            deps = [f"OS-{number - 1:04}"] if index else list(previous_release)
+            aid = f"OS-{number:04}"
+            assignments.append({
+                "assignment_id": aid, "wave": release, "workstream_name": item["title"],
+                "feature": item["id"], "owner_role": role, "objective": action,
+                "acceptance": item["accept"], "dependencies": deps,
+                "canonical_skill_ids": [], "output_paths": [], "evidence_refs": [],
+                "status": "planned" if deps else "ready", "verification": "unstarted",
+                "idempotency_keys": [],
+            })
+        current_release.append(aid)
+    if len(assignments) != 1008:
+        raise ValueError("Unexpected engineering plan size")
+    record = {
+        "plan_id": plan_id, "mode": "engineering", "updated_at": datetime.now(UTC).isoformat(),
+        "brief": {"brand": {}, "request": raw_brief},
+        "brief_hash": hashlib.sha256(json.dumps(raw_brief, sort_keys=True).encode()).hexdigest(),
+        "spec_hash": hashlib.sha256(source).hexdigest(),
+        "instructions": spec["instructions"], "assignments": assignments,
+        "capacity": {"max_roster_capacity": len(assignments), "planned_assignments": len(assignments)},
+    }
+    target = ensure_safe_path(f"{plan_id}.json", _plans_dir(root))
+    write_json_atomic(target, record)
+    return {
+        "plan_id": plan_id, "mode": "engineering", "capacity": record["capacity"],
+        "ready_assignments": _compute_ready_ids(assignments),
+        "instructions": spec["instructions"], "plan_file": target.relative_to(root).as_posix(),
+    }
+
+
 def plan_project(
     raw_brief: str | dict[str, Any],
     *,
     policy: dict[str, Any] | None = None,
     workspace_root: Path | None = None,
 ) -> dict[str, Any]:
-    """Create and persist a deterministic Wave A-F execution plan (up to 120 assignments)."""
+    """Persist a customer wave plan or an explicit engineering release plan."""
     settings = get_settings()
     ws_root = (workspace_root or settings.workspace_root).resolve()
+    if policy and policy.get("mode") == "engineering":
+        return _engineering_plan(raw_brief, ws_root, settings.config_dir)
     brief = parse_universal_brief(raw_brief)
 
     if policy:
@@ -825,6 +875,11 @@ def get_assignment(
     _, plan = _load_plan(plan_id, workspace_root)
     for a in plan["assignments"]:
         if a["assignment_id"] == assignment_id:
+            if plan["mode"] == "engineering":
+                return {
+                    "plan_id": plan_id, "brief": plan["brief"]["request"], "assignment": a,
+                    "instructions": plan["instructions"], "spec_hash": plan["spec_hash"],
+                }
             skill_prompts: dict[str, str] = {}
             if include_skill_prompts:
                 for sid in a["canonical_skill_ids"]:
@@ -880,6 +935,22 @@ def record_result(
             "verification": target["verification"],
         }
 
+    if plan["mode"] == "engineering":
+        if target["status"] not in {"ready", "running", "failed", "blocked"}:
+            raise ValueError("Phase is not eligible for a receipt.")
+        if status not in {"running", "succeeded", "failed", "blocked"}:
+            raise ValueError("Use a running, succeeded, failed or blocked receipt.")
+        if status == "succeeded":
+            root = (workspace_root or get_settings().workspace_root).resolve()
+            if not evidence_refs:
+                raise ValueError("Provide phase evidence before advancing.")
+            hashes = {}
+            for ref in evidence_refs:
+                path = ensure_safe_path(ref, root, allow_equal=False)
+                if not path.is_file() or not path.stat().st_size or _plans_dir(root) in path.parents:
+                    raise ValueError("Evidence must be a nonempty file outside the plan directory.")
+                hashes[ref] = sha256_file(path)
+            target["evidence_hashes"] = hashes
     if target["status"] == "cancelled":
         raise ValueError("Cancelled assignments cannot accept new receipts.")
     if status == "failed":
@@ -1031,6 +1102,11 @@ def review_plan(
                     paths.clear()
                     break
                 if (path := inspect_file(ref)) is not None:
+                    if plan["mode"] == "engineering" and (
+                        assignment.get("evidence_hashes", {}).get(ref) != sha256_file(path)
+                    ):
+                        blockers.append({"assignment_id": assignment["assignment_id"],
+                                         "status": "unverified", "reason": "Evidence changed"})
                     paths.add(path)
 
         unmet: list[str] = []
@@ -1080,7 +1156,9 @@ def cancel_plan(
     plan_file, plan = _load_plan(plan_id, workspace_root)
     cancelled_count = 0
     for a in plan["assignments"]:
-        if a["status"] in {"planned", "ready", "running"}:
+        if a["status"] in {"planned", "ready", "running"} or (
+            plan["mode"] == "engineering" and a["status"] in {"blocked", "failed"}
+        ):
             a["status"] = "cancelled"
             a["verification"] = "cancelled"
             a["failure_reason"] = reason

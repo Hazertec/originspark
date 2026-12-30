@@ -335,7 +335,7 @@ const TOOL_DEFINITIONS = [
   { name: "originspark_info", description: "Return build metadata, canonical/source counts, and declared server capabilities.", inputSchema: { type: "object", properties: {} } },
   { name: "originspark_list_skills", description: "Return paginated canonical skill summaries without dumping full prompt bodies.", inputSchema: { type: "object", properties: { category: { type: "string" }, domain: { type: "string" }, query: { type: "string" }, cursor: { type: "integer" }, limit: { type: "integer" } } } },
   { name: "originspark_get_skill", description: "Resolve a canonical or aliased skill ID and return prompt, metadata, and provenance.", inputSchema: { type: "object", properties: { skill_id: { type: "string" } }, required: ["skill_id"] } },
-  { name: "originspark_plan_project", description: "Create a persisted Wave A-F execution plan from brief & brand assets.", inputSchema: { type: "object", properties: { brief: {}, policy: { type: "object" } }, required: ["brief"] } },
+  { name: "originspark_plan_project", description: "Create a Wave A-F plan or set policy.mode to engineering for 1008 development phases via Python.", inputSchema: { type: "object", properties: { brief: {}, policy: { type: "object" } }, required: ["brief"] } },
   { name: "originspark_get_assignment", description: "Fetch a single bounded assignment handoff packet with lazy skill instructions.", inputSchema: { type: "object", properties: { plan_id: { type: "string" }, assignment_id: { type: "string" }, include_skill_prompts: { type: "boolean" } }, required: ["plan_id", "assignment_id"] } },
   { name: "originspark_validate_assets", description: "Validate supplied logo/banner paths inside the workspace.", inputSchema: { type: "object", properties: { allowed_refs: { type: "array" }, policy: { type: "object" } }, required: ["allowed_refs"] } },
   { name: "originspark_record_result", description: "Record a host execution receipt idempotently.", inputSchema: { type: "object", properties: { plan_id: { type: "string" }, result: { type: "object" } }, required: ["plan_id", "result"] } },
@@ -453,6 +453,13 @@ export function startStdioServer() {
       if (method === "tools/call") {
         const name = params.name;
         const a = params.arguments || {};
+        const engineeringRequest = name === "originspark_plan_project" && a.policy?.mode === "engineering";
+        const engineeringReceipt = ["originspark_get_assignment", "originspark_record_result",
+          "originspark_status", "originspark_review", "originspark_cancel"].includes(name) &&
+          typeof a.plan_id === "string" && a.plan_id.startsWith("plan-eng-");
+        if (engineeringRequest || engineeringReceipt) {
+          return send({ jsonrpc: "2.0", id, result: await bridge.call(id, name, a) });
+        }
         let payload;
         if (name === "list_skills" || name === "list_brand_skills" || name === "list_web_skills") {
           const defaultCat = name === "list_brand_skills" ? "branding" : name === "list_web_skills" ? "web" : null;

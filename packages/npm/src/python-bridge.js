@@ -89,7 +89,7 @@ export function createPythonBridge({ timeoutMs = 120000, launch = spawn } = {}) 
         if (task.cancelled) return toolError("Cancelled before dispatch.");
         const result = await session.request(task.rpcId, "tools/call", { name, arguments: args });
         if (task.cancelled) return toolError("Cancellation requested. Check output before retrying.");
-        if (!Array.isArray(result?.content)) return toolError("Invalid Python MCP tool response.");
+        if (!Array.isArray(result?.content) || (!result.content.length && !result.structuredContent)) return toolError("Invalid Python MCP tool response.");
         return result;
       } catch (error) {
         return toolError(error.message);
