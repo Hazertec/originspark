@@ -15,6 +15,7 @@ COPY config ./config
 COPY skills ./skills
 COPY assets ./assets
 COPY brand-source ./brand-source
+COPY integrations ./integrations
 COPY src ./src
 
 RUN pip install --no-cache-dir --upgrade pip && \

@@ -216,10 +216,6 @@ def test_license_public_brand_qa_and_showcase_html() -> None:
     assert brand_qa["total_files"] == 143
     assert brand_qa["failed_files"] == 0
 
-    zip_path = root / "originspark-complete-digital-assets.zip"
-    assert zip_path.is_file()
-    assert detect_file_signature(zip_path) == "zip"
-
     showcase = (root / "docs" / "showcase.html").read_text(encoding="utf-8")
     assert "public/brand/logos/logo-transparent.png" in showcase
     assert "Create using OriginSpark." in showcase

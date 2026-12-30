@@ -124,8 +124,8 @@ npm install -g origin-spark-mcp
 
 > **Note:** The zero-dependency Node.js CLI supports `--transport stdio` cleanly (handling all 40 MCP tools for discovery, alias resolution, planning, assignment handoffs, and standalone validation) and rejects `--transport streamable-http` with exit code `2` (use the Python server for Pillow/ReportLab raster rendering and Starlette Streamable HTTP + `/health`).
 
-### Option 3 · Download Pre-Generated Brand Deliverables ZIP
-- Download [`originspark-complete-digital-assets.zip`](originspark-complete-digital-assets.zip) (**4,418,636 bytes** · **143 verified deliverables** in `public/brand/` + `brand-source/` masters and QA contact sheets).
+### Option 3 · Generate or Download Verified Brand Deliverables ZIP
+- Browse the verified sample deliverables directly in [`public/brand/`](public/brand/) (`143` deliverables) and [`brand-source/`](brand-source/) (`25` masters & QA contact sheets), download release bundles from [GitHub Releases](https://github.com/Hazertec/originspark/releases), or package a fresh verified ZIP archive via the `package_brand_assets` / `generate_brand_assets` MCP tools.
 
 <details>
 <summary><strong>Option 4 · Complete 13-Command CLI Reference &amp; Docker</strong></summary>

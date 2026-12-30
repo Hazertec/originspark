@@ -17,6 +17,10 @@ htmlcov/
 node_modules/
 packages/npm/dist/
 packages/npm/*.tgz
+packages/npm/skills/
+packages/npm/config/
+packages/npm/integrations/
+packages/npm/LICENSE
 
 # Workspace & generated outputs
 .tmp/
@@ -24,3 +28,6 @@ packages/npm/*.tgz
 *.log
 .DS_Store
 Thumbs.db
+originspark-complete-digital-assets.zip
+audit/
+docs/linkedin/

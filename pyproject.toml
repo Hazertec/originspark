@@ -37,7 +37,7 @@ classifiers = [
 ]
 dependencies = [
   "defusedxml>=0.7.1",
-  "mcp>=1.25.0",
+  "mcp>=2.0.0,<3.0.0",
   "numpy>=2.0.0",
   "pillow>=11.0.0",
   "pydantic>=2.10.0",
